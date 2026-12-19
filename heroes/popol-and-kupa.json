@@ -1,0 +1,276 @@
+{
+ "slug": "popol-and-kupa",
+ "name": "Popol and Kupa",
+ "title": "Icefield Companions",
+ "roles": [
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 52.18,
+ "pickRate": 0.35,
+ "banRate": 0.52,
+ "overview": "Popol and Kupa is a marksman for players who want to decide where the fight can happen before it starts. He wins by shrinking the map with traps, tagging the first target that steps wrong, and cashing that mistake into tower pressure. Pick him when your draft wants controlled corridors, not when you need a free-scaling backline gunner.",
+ "glance": {
+  "durability": 40,
+  "offense": 70,
+  "control": 70,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/popol-and-kupa.webp",
+  "banner": "images/banners/popol-and-kupa.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_f37281ad588cf152cfafdd662f7edc9b.png"
+ },
+ "build": {
+  "name": "Gold Lane Pickoff",
+  "cost": 11780,
+  "items": [
+   {
+    "slug": "swift-boots",
+    "name": "Swift Boots",
+    "icon": "images/items/swift-boots.webp"
+   },
+   {
+    "slug": "windtalker",
+    "name": "Windtalker",
+    "icon": "images/items/windtalker.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   },
+   {
+    "slug": "great-dragon-spear",
+    "name": "Great Dragon Spear",
+    "icon": "images/items/great-dragon-spear.webp"
+   },
+   {
+    "slug": "malefic-gun",
+    "name": "Malefic Gun",
+    "icon": "images/items/malefic-gun.webp"
+   },
+   {
+    "slug": "wind-of-nature",
+    "name": "Wind of Nature",
+    "icon": "images/items/wind-of-nature.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "marksman",
+   "name": "Emblem Marksman Emblem",
+   "icon": "images/emblems/marksman.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "icon": "images/talents/weapon-master.webp"
+   },
+   {
+    "slug": "quantum-charge",
+    "name": "Quantum Charge",
+    "icon": "images/talents/quantum-charge.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Wind Of Nature",
+    "note": "Use against magic or mixed burst when physical immunity will not stop the first dive."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Malefic Gun",
+    "note": "Use when healing, shields, or high-extra-HP front liners keep the first trapped target alive."
+   },
+   {
+    "item": "Immortality",
+    "over": "Wind Of Nature",
+    "note": "Use when the game has reached one-death objective fights and the enemy cannot be answered by a single active immunity."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "natan",
+    "name": "Natan",
+    "delta": 3.0,
+    "role": "Marksman",
+    "tier": "A",
+    "note": "Natan's burst damage can eliminate Popol and Kupa before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "luo-yi",
+    "name": "Luo Yi",
+    "delta": 2.8,
+    "role": "Mage",
+    "tier": "D",
+    "note": null
+   },
+   {
+    "slug": "marcel",
+    "name": "Marcel",
+    "delta": 2.8,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "atlas",
+    "name": "Atlas",
+    "delta": 2.7,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Atlas's durability and kit give them a strong matchup advantage against Popol and Kupa throughout the game."
+   },
+   {
+    "slug": "carmilla",
+    "name": "Carmilla",
+    "delta": 2.7,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Carmilla's durability and kit give them a strong matchup advantage against Popol and Kupa throughout the game."
+   },
+   {
+    "slug": "sora",
+    "name": "Sora",
+    "delta": 2.6,
+    "role": "Fighter/Assassin",
+    "tier": "B",
+    "note": "Sora's burst damage can eliminate Popol and Kupa before they can deal sustained damage in team fights."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.67",
+   "type": "ADJ",
+   "date": "Apr 22, 2026",
+   "summary": "Adjusted the hero to align with Marksman attributes and Mana Cost adjustments."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "ADJ",
+   "date": "Sep 18, 2024",
+   "summary": "Passive Kupa's Extra Damage against Creeps"
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "We're hoping Popol and Kupa can jungle faster and be more powerful in the late game."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "Popol's jungling and early-game farming abilities are greatly restricted because Kupa can't benefit from jungler equipment. We're upping Kupa's damage to Creeps to make up for it. \"Hunters and wolves are both born to hunt, don't ya think?\""
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "We're slightly lowering Popol and Kupa's early game damage to balance out the performance boost from the issue fixes."
+  },
+  {
+   "patch": "1.6.42",
+   "type": "ADJ",
+   "date": "Dec 21, 2021",
+   "summary": "Popol and Kupa are even more in sync."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "We're giving Popol more durability so he can adopt a more aggressive style."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "We want to boost Popol and Kupa's damage and make them not just a foil for their teammates."
+  },
+  {
+   "patch": "1.5.96",
+   "type": "ADJ",
+   "date": "Jul 19, 2021",
+   "summary": "In hopes that this pair could have better performance on their own rather than only assist in other heroes' attacks, so we slightly strengthened their combat ability on single targets and nerfed their support ability."
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "Skill 3 New Effect"
+  },
+  {
+   "patch": "1.5.46",
+   "type": "ADJ",
+   "date": "Jan 12, 2021",
+   "summary": "\"Watch out! Popol's trap will injure you bad.\""
+  },
+  {
+   "patch": "1.5.08",
+   "type": "ADJ",
+   "date": "Aug 25, 2020",
+   "summary": "In the high-rank matches, Popol and Kupa have always been backing up teammates. We decide to reduce their backing up ability and increase their damage."
+  },
+  {
+   "patch": "1.4.76",
+   "type": "ADJ",
+   "date": "May 12, 2020",
+   "summary": "We’ve fixed some issues with the hero. In order to maintain a good hero balance, we adjusted Kupa's HP during the ultimate."
+  },
+  {
+   "patch": "1.4.70",
+   "type": "NEW",
+   "date": "Apr 21, 2020",
+   "summary": "The strongest duo from the northern icefield."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "We Are Friends",
+   "desc": "Popol always fights side by side with his best partner, Kupa. Popol takes good care of Kupa. If Kupa hasn't taken any damage in a few seconds, it will regen certain percentage of the max HP every second. When Kupa is down, Popol can pray to summon it back to the battlefield. After consecutive attacks by Kupa on an enemy, the next attack of Popol will be enhanced. Kupa receives Popol's attributes, as well as his equipment effects (except those of the active, jungling and roaming equipment items)"
+  },
+  {
+   "label": "Skill 1",
+   "name": "Bite 'em, Kupa!",
+   "desc": "Popol throws a spear at the target that deals physical damage, and orders Kupa to bite the target, dealing damage and following up with attacks. Alpha Wolf Form: Kupa strikes ferociously, stunning the target with rapid bites, dealing large amount of damage."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Kupa, Help!",
+   "desc": "Popol summons Kupa to protect him, gaining a shield, dealing damage to the nearby enemies and slowing them. Kupa will assist Popol in attacking nearby enemies. Alpha Wolf Form: Kupa darts back to protect its master and knocks nearby enemies airborne."
+  },
+  {
+   "label": "Skill 3",
+   "name": "Popol's Surprise",
+   "desc": "Popol sets a trap at the target location, which will detonate after a short delay when an enemy is near, immobilizing the enemy and creating a freezing field that slows enemies within the area of effect. Popol can store multiple traps."
+  },
+  {
+   "label": "Ultimate",
+   "name": "We Are Angry!",
+   "desc": "Popol and Kupa both become enraged for a period of time. Popol and Kupa gain attack speed and movement speed. Kupa enters Alpha Wolf Form, restoring full HP, increasing its max HP and physical attack, and enhancing its other skills. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/popol-and-kupa",
+ "updated": "2026-12-19T00:26:12Z"
+}

@@ -1,0 +1,264 @@
+{
+ "slug": "cici",
+ "name": "Cici",
+ "title": "Buoyant Performer",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 48.6,
+ "pickRate": 0.52,
+ "banRate": 1.15,
+ "overview": "Cici is not the EXP pick you lock for a flashy duel. She is the fighter you choose when the enemy has to keep walking into you, because every extra second they stay attached to her yo-yo turns into a losing trade. Patch 2.2.16 (patch notes) raised the spell vamp per Delight stack and sharpened Yo-Yo Blitz against high-HP units and early creeps, so her lane clears faster and her long fights are harder to outlast.",
+ "glance": {
+  "durability": 50,
+  "offense": 60,
+  "control": 30,
+  "difficulty": 20
+ },
+ "image": {
+  "portrait": "images/heroes/cici.webp",
+  "banner": "images/banners/cici.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_60e3e11da30f404c77fff9e22d3bdc72.png"
+ },
+ "build": {
+  "name": "EXP Lane Bruiser",
+  "cost": 10820,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "brute-force-breastplate",
+    "name": "Brute Force Breastplate",
+    "icon": "images/items/brute-force-breastplate.webp"
+   },
+   {
+    "slug": "hunter-strike",
+    "name": "Hunter Strike",
+    "icon": "images/items/hunter-strike.webp"
+   },
+   {
+    "slug": "oracle",
+    "name": "Oracle",
+    "icon": "images/items/oracle.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "brave-smite",
+    "name": "Brave Smite",
+    "icon": "images/talents/brave-smite.webp"
+   }
+  ],
+  "spell": {
+   "slug": "vengeance",
+   "name": "Vengeance",
+   "icon": "images/spells/vengeance.webp"
+  },
+  "swaps": [
+   {
+    "item": "Blade Armor",
+    "over": "Malefic Roar",
+    "note": "Use when an enemy marksman or other basic-attack hero is the main threat and you need physical defense more than penetration."
+   },
+   {
+    "item": "Chastise Pauldron",
+    "over": "Oracle",
+    "note": "Use against attack-speed heroes: it cuts the Attack Speed and Attack Speed cap of an attacker to 80% of normal for 2s."
+   },
+   {
+    "item": "Tough Boots",
+    "over": "Rapid Boots",
+    "note": "Use against stun-heavy or double-mage lineups: Tough Boots cut CC and slow duration by 25%."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "aamon",
+    "name": "Aamon",
+    "delta": 3.7,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "estes",
+    "name": "Estes",
+    "delta": 3.5,
+    "role": "Support",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "x-borg",
+    "name": "X.Borg",
+    "delta": 3.0,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "X.Borg's durability and kit give them a strong matchup advantage against Cici throughout the game."
+   },
+   {
+    "slug": "zilong",
+    "name": "Zilong",
+    "delta": 3.0,
+    "role": "Fighter/Assassin",
+    "tier": "D",
+    "note": "Zilong's durability and kit give them a strong matchup advantage against Cici throughout the game."
+   },
+   {
+    "slug": "masha",
+    "name": "Masha",
+    "delta": 2.4,
+    "role": "Fighter/Tank",
+    "tier": "S",
+    "note": "Masha's durability and kit give them a strong matchup advantage against Cici throughout the game."
+   },
+   {
+    "slug": "arlott",
+    "name": "Arlott",
+    "delta": 2.2,
+    "role": "Fighter/Assassin",
+    "tier": "C",
+    "note": "Arlott's durability and kit give them a strong matchup advantage against Cici throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "NERF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments. However, Cici's laning was too strong in this patch, so we've reduced her early-game strength and increased her late-game strength."
+  },
+  {
+   "patch": "2.2.16",
+   "type": "BUFF",
+   "date": "Sep 16, 2026",
+   "summary": "Slightly increased the hero's early-to-mid-game damage against high-HP units, the speed of killing the EXP Crab in the early game, and sustainability in team fights."
+  },
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Slightly improved the handling of Cici's Passive."
+  },
+  {
+   "patch": "2.1.67",
+   "type": "ADJ",
+   "date": "Apr 22, 2026",
+   "summary": "Fixed several issues and made compensatory adjustments to Skill 1's damage."
+  },
+  {
+   "patch": "2.1.30a",
+   "type": "NERF",
+   "date": "Nov 27, 2025",
+   "summary": "Cici's Passive Delight granted her higher mobility than other Fighters. With the optimized decays, she could maintain high Movement Speed to support teammates. This posed too great a threat to backline heroes, so we've reduced her mobility and Skill 1 damage."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "NERF",
+   "date": "Nov 4, 2025",
+   "summary": "Cici's Delight stacks decay gradually when not dealing damage, granting her Movement Speed and Spell Vamp boost most of the time, making it difficult for enemies to counter. Therefore, we have increased the decay speed."
+  },
+  {
+   "patch": "2.1.18",
+   "type": "ADJ",
+   "date": "Sep 17, 2025",
+   "summary": "We noticed that after Cici's Basic Attack range was increased in previous patches, the splash area didn't match the visual effects. Therefore, we've optimized the shape of Cici's Basic Attack splash so that the new range better matches the visuals."
+  },
+  {
+   "patch": "1.9.42e",
+   "type": "BUFF",
+   "date": "Feb 13, 2025",
+   "summary": "When Cici's passive Delight failed to sustain damage output, all stacks would be removed instantly. To improve in-game error tolerance, we've adjusted this so that stacks are now reduced gradually instead."
+  },
+  {
+   "patch": "1.9.42b",
+   "type": "BUFF",
+   "date": "Jan 1, 2025",
+   "summary": "Cici's damage output is relatively smooth, so we've increased her Skill damage when her Ultimate binds only one target. We hope this change will allow Cici to deal more damage to enemy heroes in 1v1 situations."
+  },
+  {
+   "patch": "1.9.42",
+   "type": "BUFF",
+   "date": "Dec 18, 2024",
+   "summary": "Cici's performance is relatively weak in the current Patch, so we're expanding her Basic Attack range to match her Skill 1 range, allowing her to better keep her Passive stacks while her skills are on cooldown."
+  },
+  {
+   "patch": "1.9.06",
+   "type": "ADJ",
+   "date": "Jul 31, 2024",
+   "summary": "Slightly increased her power in the early game."
+  },
+  {
+   "patch": "1.8.47",
+   "type": "NEW",
+   "date": "Dec 27, 2023",
+   "summary": "She will be available on December 27 (Server Time). A cheerful performer who spreads fun and wonderment wherever she goes."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Performer's Delight",
+   "desc": "Cici generates Delight after dealing damage, gaining Movement Speed and Spell Vamp which will be doubled at full stacks."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Yo-Yo Blitz",
+   "desc": "Cici throws Yoyo at the nearest enemy within range and locks onto them. Cici can move and use other skills during this attack."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Buoyant Bounce",
+   "desc": "Cici leaps to a target location. If she lands on an enemy, she deals Physical Damage to them and leaps again in the Joystick direction."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Curtain Call",
+   "desc": "Cici throws Yoyo at a target enemy hero and links them with another nearby enemy hero, slowing them and forcing them to stay within a certain distance of one another."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Curtain Call",
+   "desc": "During this time, Cici can use Yo-Yo Blitz to attack both linked targets at the same time. If only one target is within the range of Yo-Yo Blitz, Cici will attack the target twice. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/cici",
+ "updated": "2026-12-19T00:24:01Z"
+}

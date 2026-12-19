@@ -1,0 +1,244 @@
+{
+ "slug": "johnson",
+ "name": "Johnson",
+ "title": "Wild Engine",
+ "roles": [
+  "Tank",
+  "Support"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.41,
+ "pickRate": 0.77,
+ "banRate": 2.03,
+ "overview": "Johnson is not a tank you pick to stand in front of your team. He is a long-range delivery vehicle, and after the 2.1.40 rework shifted his direct damage onto Physical Defense, every armor item you stack now doubles as a damage stat. The real draft question is never \"is Johnson strong,\" it is \"do we have a passenger worth delivering.\"",
+ "glance": {
+  "durability": 80,
+  "offense": 30,
+  "control": 90,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/johnson.webp",
+  "banner": "images/banners/johnson.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_85ff988c6660b4d04f8dd3d40df988bb.png"
+ },
+ "build": {
+  "name": "Roam Armor Crash",
+  "cost": 10960,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "fleeting-time",
+    "name": "Fleeting Time",
+    "icon": "images/items/fleeting-time.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "blade-armor",
+    "name": "Blade Armor",
+    "icon": "images/items/blade-armor.webp"
+   },
+   {
+    "slug": "athenas-shield",
+    "name": "Athena's Shield",
+    "icon": "images/items/athenas-shield.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "tank",
+   "name": "Emblem Tank Emblem",
+   "icon": "images/emblems/tank.webp"
+  },
+  "talents": [
+   {
+    "slug": "firmness",
+    "name": "Firmness",
+    "icon": "images/talents/firmness.webp"
+   },
+   {
+    "slug": "tenacity",
+    "name": "Tenacity",
+    "icon": "images/talents/tenacity.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "petrify",
+   "name": "Petrify",
+   "icon": "images/spells/petrify.webp"
+  },
+  "swaps": [
+   {
+    "item": "Tough Boots",
+    "over": "Magic Boots",
+    "note": "Use into control-heavy drafts. Tough Boots cut crowd control and slow duration by 25%, so you can still act after the first collision."
+   },
+   {
+    "item": "Radiant Armor",
+    "over": "Athenas Shield",
+    "note": "Use into repeated magic damage that keeps hitting after the crash. Alice, Kadita, Harith, and Lylia counter Johnson by 2.3 to 2.9 points in our counter data."
+   },
+   {
+    "item": "Antique Cuirass",
+    "over": "Fleeting Time",
+    "note": "Use when the main threat is physical skill damage. Each skill hit cuts the attacker's Physical Damage by 8%, up to 3 stacks."
+   },
+   {
+    "item": "Chastise Pauldron",
+    "over": "Immortality",
+    "note": "Use against attack speed marksmen when a revive matters less than slowing their attacks. Chastise cuts the attacker's Attack Speed to 80% for 2s."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "gloo",
+    "name": "Gloo",
+    "delta": 4.2,
+    "role": "Tank",
+    "tier": "A",
+    "note": "Across Johnson's matchups, Johnson is weakest in the early game. Apply pressure with Gloo before Johnson can scale."
+   },
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 2.9,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": "Across Johnson's matchups, Johnson is weakest in the early game. Apply pressure with Alice before Johnson can scale."
+   },
+   {
+    "slug": "natan",
+    "name": "Natan",
+    "delta": 2.8,
+    "role": "Marksman",
+    "tier": "A",
+    "note": "Across Johnson's matchups, Johnson is weakest in the early game. Apply pressure with Natan before Johnson can scale."
+   },
+   {
+    "slug": "masha",
+    "name": "Masha",
+    "delta": 2.7,
+    "role": "Fighter/Tank",
+    "tier": "S",
+    "note": "Across Johnson's matchups, Johnson is weakest in the early game. Apply pressure with Masha before Johnson can scale."
+   },
+   {
+    "slug": "marcel",
+    "name": "Marcel",
+    "delta": 2.7,
+    "role": "Support",
+    "tier": "S",
+    "note": "Across Johnson's matchups, Johnson is weakest in the early game. Apply pressure with Marcel before Johnson can scale."
+   },
+   {
+    "slug": "khufra",
+    "name": "Khufra",
+    "delta": 2.6,
+    "role": "Tank",
+    "tier": "S",
+    "note": "Across Johnson's matchups, Johnson is weakest in the early game. Apply pressure with Khufra before Johnson can scale."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Slightly increased the hero's early-to-mid game survivability to adapt to the Roaming hero attribute adjustments."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "BUFF",
+   "date": "Dec 18, 2025",
+   "summary": "Adjusted Johnson's Damage Bonus. Damage dealt directly by his wrench and car form now scales with Physical Defense to improve damage output for defense-build Johnson. The Sustained Damage dealt by the electrified zones left behind by Skill 2 and the Ultimate's explosion continues to scale with Magic Power."
+  },
+  {
+   "patch": "1.9.64",
+   "type": "BUFF",
+   "date": "Mar 18, 2025",
+   "summary": "We aim to enhance Johnson's team utility, allowing him to help alles deal more damage."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Increased base Defense to match the adjustments to defensive equipment."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "We decided to make Johnson's Ultimate more interactive."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "To form the double-Ultimate combo, Johnson had to spend a lot of time circling the battlefield, which led to a poor gameplay experience. The chain control from double Ultimate casts also makes it difficult for the enemies to react. We expect to fix this through the following adjustment."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "Johnson's been wreaking too much havoc zooming across the field and crushing squishy victims. It's time to hit the brakes on his raw power in the mid to late game."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "We're boosting Johnson's scaling from equipment to open up more possibilities for him on the battlefield."
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "We've made some changes to raise Johnson's skill ceiling. We're very glad that so many have been joyriding with him throughout the Land of Dawn! However, we've come to notice that despite auditory warnings, it's still difficult for enemies to react in time to Johnson, and they often end up getting crashed into. As such, we've enhanced the warning mechanic of Johnson's Ultimate for the first short distance, he drives clear alerts will be given to opponents. We hope this doesn't take any of the fun away from players who use Johnson, and gives opponents fair time to react."
+  },
+  {
+   "patch": "1.5.46",
+   "type": "ADJ",
+   "date": "Jan 12, 2021",
+   "summary": "In the previous patches, we made optimization to the use of Johnson's Ultimate, after which we gladly found that more players picked him in matches, In contrast, some \"veteran drivers\" told us that they thought Johnson drove too slow to hit enemies. Besides, we have always been trying to realize a more immersive driving experience for players. Therefore, we have added a new feature for his Ultimate, which allows Johnson to hit the gas and drive faster by tapping the skill. His speed returns to normal when releasing the button. We hope that it will bring more fun into the game."
+  },
+  {
+   "patch": "1.5.24",
+   "type": "ADJ",
+   "date": "Oct 25, 2020",
+   "summary": "In order to increase the utility of the Ultimate, we've reduced its control difficulty and early game cooldown."
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/johnson",
+ "updated": "2026-12-19T00:24:59Z"
+}

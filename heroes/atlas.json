@@ -1,0 +1,256 @@
+{
+ "slug": "atlas",
+ "name": "Atlas",
+ "title": "Ocean Gladiator",
+ "roles": [
+  "Tank"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 50.53,
+ "pickRate": 0.68,
+ "banRate": 5.3,
+ "overview": "Atlas is a roamer for teams that can turn one clean grab into a fight win. Patch 2.1.95a (patch notes) trimmed Perfect Match's speed bonus and stretched its cooldown, so his roam-to-gank window is slower and his chase is less free than before. The pick still collapses if the enemy draft has purify, suppression, or too many instant exits.",
+ "glance": {
+  "durability": 80,
+  "offense": 10,
+  "control": 90,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/atlas.webp",
+  "banner": "images/banners/atlas.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_d974ac796678180ff8724b88e192898b.png"
+ },
+ "build": {
+  "name": "Roam Conceal Pickoff",
+  "cost": 11570,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "fleeting-time",
+    "name": "Fleeting Time",
+    "icon": "images/items/fleeting-time.webp"
+   },
+   {
+    "slug": "antique-cuirass",
+    "name": "Antique Cuirass",
+    "icon": "images/items/antique-cuirass.webp"
+   },
+   {
+    "slug": "guardian-helmet",
+    "name": "Guardian Helmet",
+    "icon": "images/items/guardian-helmet.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "support",
+   "name": "Emblem Support Emblem",
+   "icon": "images/emblems/support.webp"
+  },
+  "talents": [
+   {
+    "slug": "agility",
+    "name": "Agility",
+    "icon": "images/talents/agility.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Athenas Shield",
+    "over": "Antique Cuirass",
+    "note": "Use against a magic-heavy draft, for example Alice or Valentina, who counter Atlas in our data, when physical damage is not the main threat."
+   },
+   {
+    "item": "Blade Armor",
+    "over": "Antique Cuirass",
+    "note": "Use when a basic-attack marksman is forced to hit Atlas during the Fatal Links channel."
+   },
+   {
+    "item": "Chastise Pauldron",
+    "over": "Fleeting Time",
+    "note": "Use against an Attack Speed carry when your team does not convert Fatal Links into kills or assists."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "marcel",
+    "name": "Marcel",
+    "delta": 5.4,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "valentina",
+    "name": "Valentina",
+    "delta": 3.6,
+    "role": "Mage",
+    "tier": "D",
+    "note": null
+   },
+   {
+    "slug": "ling",
+    "name": "Ling",
+    "delta": 3.4,
+    "role": "Assassin",
+    "tier": "A",
+    "note": "Across Atlas's matchups, Atlas is weakest once matches pass 16 minutes. Take the game long with Ling."
+   },
+   {
+    "slug": "wanwan",
+    "name": "Wanwan",
+    "delta": 3.2,
+    "role": "Marksman",
+    "tier": "C",
+    "note": "Across Atlas's matchups, Atlas is weakest once matches pass 16 minutes. Take the game long with Wanwan."
+   },
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 3.1,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": "Alice's durability and kit give them a strong matchup advantage against Atlas throughout the game."
+   },
+   {
+    "slug": "benedetta",
+    "name": "Benedetta",
+    "delta": 2.8,
+    "role": "Assassin/Fighter",
+    "tier": "B",
+    "note": "Benedetta's durability and kit give them a strong matchup advantage against Atlas throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.23",
+   "type": "NERF",
+   "date": "Nov 11, 2026",
+   "summary": "Atlas's Passive was freezing enemies too often, so we've shortened Frigid Breath's duration and increased the freeze cooldown. To compensate, we've increased his Physical and Magic Defense bonuses to help him withstand more damage after engaging."
+  },
+  {
+   "patch": "2.1.95a",
+   "type": "NERF",
+   "date": "Aug 25, 2026",
+   "summary": "Atlas's Skill 2 Movement Speed Bonus was too high, giving him excessive ganking capabilities. We've slightly toned down Skill 2 to reduce his pursuit and engage frequency."
+  },
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Increased Atlas's survivability to adapt to the Roaming hero attribute adjustments."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "BUFF",
+   "date": "Dec 18, 2025",
+   "summary": "Increased the stability of Atlas's Skill 1 damage."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "BUFF",
+   "date": "Nov 4, 2025",
+   "summary": "Atlas's Skill 2 and Ultimate lack clear range indicators in actual combat to determine whether they can hit enemies. So we've adjusted the ranges of his passive Frigid Breath, Skill 2's stun, and the Ultimate's first-stage slow effect to be completely consistent. Players can now use the visual effect circle of Frigid Breath as a range indicator for other skills, improving overall skill hit rate. Additionally, the Physical & Magic Defense boost from Atlas's Passive cannot scale with his economic growth, so we've adjusted its numerical structure to scale based on his Extra HP. To balance this change, we've slightly reduced the stun duration after Atlas returns to Mecha in Skill 2."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "As Atlas's core mechanic relies on Airborne, he has been impacted by the new Resilience effect. To compensate, we're improving his Passive's trigger speed."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "Currently, Atlas' power is relatively weak in the early game, and he relies heavily on the mobility provided by Skill 2. We have improved his early game mobility and his damage reduction during the Passive, hoping that these adjustments will make him more popular in high Rank matches."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Increased base Defense to match the adjustments to defensive equipment."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "Atlas' ability to crowd control and his mobility are some of the best among tanks. We slightly lowered his HP as we wanted to retain these features while giving his opponents some room for counterplays."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "Atlas's been constantly rising in ranks ever since the adjustment to his Passive. We're thawing his strength a bit to give other tanks more playtime on the battlefield."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "Northern Vale has bestowed Atlas with new power."
+  },
+  {
+   "patch": "1.5.16",
+   "type": "ADJ",
+   "date": "Sep 20, 2020",
+   "summary": "Without making too much impact on his strong teamfight ability, we've slightly nerfed his durability and initiation ability."
+  },
+  {
+   "patch": "1.5.08",
+   "type": "ADJ",
+   "date": "Aug 25, 2020",
+   "summary": "We have found that it is very hard for the opponents to deal with Atlas when he releases the combo of \"Skill 2+Blink+Ultimate\". We have nerfed the skill 2 in the combo while keeping it the same for normal cast."
+  },
+  {
+   "patch": "1.4.70",
+   "type": "ADJ",
+   "date": "Apr 21, 2020",
+   "summary": "Atlas's performance in every aspect is way above our expectations. We believe that we need to adjust his survivability, while maintaining his powerful control ability."
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Mecha-piloting Ancient Creature"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/atlas",
+ "updated": "2026-12-19T00:23:39Z"
+}

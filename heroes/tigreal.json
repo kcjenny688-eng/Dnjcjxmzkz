@@ -1,0 +1,232 @@
+{
+ "slug": "tigreal",
+ "name": "Tigreal",
+ "title": "Warrior of Dawn",
+ "roles": [
+  "Tank"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 45.54,
+ "pickRate": 2.01,
+ "banRate": 8.04,
+ "overview": "Tigreal is not a tank you blind-pick because you want a front line. He is a bush-controlled initiation test: if the enemy draft cannot reliably cancel or cleanse his engage, one clean combo decides the fight. If they can, he turns into a predictable wall with a long cooldown problem.",
+ "glance": {
+  "durability": 80,
+  "offense": 10,
+  "control": 100,
+  "difficulty": 10
+ },
+ "image": {
+  "portrait": "images/heroes/tigreal.webp",
+  "banner": "images/banners/tigreal.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_8b30576754be1a4f8bebd09df8d6bec7.png"
+ },
+ "build": {
+  "name": "Roam Conceal Flicker Pickoff",
+  "cost": 11220,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "fleeting-time",
+    "name": "Fleeting Time",
+    "icon": "images/items/fleeting-time.webp"
+   },
+   {
+    "slug": "athenas-shield",
+    "name": "Athena's Shield",
+    "icon": "images/items/athenas-shield.webp"
+   },
+   {
+    "slug": "antique-cuirass",
+    "name": "Antique Cuirass",
+    "icon": "images/items/antique-cuirass.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "tank",
+   "name": "Emblem Tank Emblem",
+   "icon": "images/emblems/tank.webp"
+  },
+  "talents": [
+   {
+    "slug": "agility",
+    "name": "Agility",
+    "icon": "images/talents/agility.webp"
+   },
+   {
+    "slug": "pull-yourself-together",
+    "name": "Pull Yourself Together",
+    "icon": "images/talents/pull-yourself-together.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Rapid Boots",
+    "over": "Tough Boots",
+    "note": "Use when crowd control is light and Tigreal needs faster rotations between the river and the lanes."
+   },
+   {
+    "item": "Radiant Armor",
+    "over": "Athenas Shield",
+    "note": "Use against repeated magic poke or burn damage rather than one committed mage burst."
+   },
+   {
+    "item": "Guardian Helmet",
+    "over": "Fleeting Time",
+    "note": "Use when your team rarely turns a Flicker engage into kills or assists, so the Implosion reset of Fleeting Time seldom triggers."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 3.6,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": "Alice's durability and kit give them a strong matchup advantage against Tigreal throughout the game."
+   },
+   {
+    "slug": "x-borg",
+    "name": "X.Borg",
+    "delta": 2.7,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "X.Borg's durability and kit give them a strong matchup advantage against Tigreal throughout the game."
+   },
+   {
+    "slug": "valir",
+    "name": "Valir",
+    "delta": 2.6,
+    "role": "Mage",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "zetian",
+    "name": "Zetian",
+    "delta": 2.5,
+    "role": "Mage",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "aulus",
+    "name": "Aulus",
+    "delta": 2.2,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Aulus's durability and kit give them a strong matchup advantage against Tigreal throughout the game."
+   },
+   {
+    "slug": "terizla",
+    "name": "Terizla",
+    "delta": 1.7,
+    "role": "Fighter/Tank",
+    "tier": "B",
+    "note": "Terizla's durability and kit give them a strong matchup advantage against Tigreal throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "ADJ",
+   "date": "Jun 17, 2026",
+   "summary": "Slightly increased the hero's early-to-mid game survivability but reduced mid-to-late game survivability to adapt to the Roaming hero attribute adjustments."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "BUFF",
+   "date": "Dec 18, 2025",
+   "summary": "Slightly increased the hero's ability to secure kills and Ultimate damage."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "NERF",
+   "date": "Nov 5, 2024",
+   "summary": "Reduced the airborne duration."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Increased base Defense to match the adjustments to defensive equipment."
+  },
+  {
+   "patch": "1.8.66b",
+   "type": "ADJ",
+   "date": "Mar 28, 2024",
+   "summary": "We're glad to see Tigreal back on the battlefield. Now that he can stun enemies with the first half of his Ultimate, it's much easier to use the skill. We want to keep that, but shorten the overall control effect."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "Tigreal is a Tank hero with one of the best chain control combos in the game, and we tried to make it easier for his opponents to deal with his Ultimate. But it seems we made it too easy. So, we'll adjust his Ultimate - it can still be interrupted, but only by enemy heroes who are not affected by his Ultimate."
+  },
+  {
+   "patch": "1.5.96",
+   "type": "ADJ",
+   "date": "Jul 19, 2021",
+   "summary": "As a Tank, Tigreal's Skill 1 even had a longer area of effect than that of some Mages who use Mana, so we made some adjustments accordingly."
+  },
+  {
+   "patch": "1.5.16",
+   "type": "ADJ",
+   "date": "Sep 20, 2020",
+   "summary": "Optimized his skin and redesigned his Skill 1. Canceled some combo requirements to grant him a higher cap."
+  },
+  {
+   "patch": "1.4.28",
+   "type": "ADJ",
+   "date": "Nov 19, 2019",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.20",
+   "type": "ADJ",
+   "date": "Oct 15, 2019",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/tigreal",
+ "updated": "2026-12-19T00:26:23Z"
+}

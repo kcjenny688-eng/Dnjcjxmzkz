@@ -1,0 +1,223 @@
+{
+ "slug": "obsidia",
+ "name": "Obsidia",
+ "title": "Sovereign of Dark's End",
+ "roles": [
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 52.63,
+ "pickRate": 1.94,
+ "banRate": 53.71,
+ "overview": "Obsidia is not a standard late-game marksman. She is a trap you preload before the fight starts, then spring on the first carry who cannot break the tether. If you enter fights under-farmed, low on shards, or into the wrong frontline, she feels useless for reasons that draft usually told you in advance.",
+ "glance": {
+  "durability": 30,
+  "offense": 80,
+  "control": 10,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/obsidia.webp",
+  "banner": "images/banners/obsidia.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_9c3daef5625bfade5c4cb8a219845dd3.png"
+ },
+ "build": {
+  "name": "Gold Lane Attack Effects",
+  "cost": 10570,
+  "items": [
+   {
+    "slug": "warrior-boots",
+    "name": "Warrior Boots",
+    "icon": "images/items/warrior-boots.webp"
+   },
+   {
+    "slug": "corrosion-scythe",
+    "name": "Corrosion Scythe",
+    "icon": "images/items/corrosion-scythe.webp"
+   },
+   {
+    "slug": "demon-hunter-sword",
+    "name": "Demon Hunter Sword",
+    "icon": "images/items/demon-hunter-sword.webp"
+   },
+   {
+    "slug": "golden-staff",
+    "name": "Golden Staff",
+    "icon": "images/items/golden-staff.webp"
+   },
+   {
+    "slug": "malefic-gun",
+    "name": "Malefic Gun",
+    "icon": "images/items/malefic-gun.webp"
+   },
+   {
+    "slug": "sky-piercer",
+    "name": "Sky Piercer",
+    "icon": "images/items/sky-piercer.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "swift",
+    "name": "Swift",
+    "icon": "images/talents/swift.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "weakness-finder",
+    "name": "Weakness Finder",
+    "icon": "images/talents/weakness-finder.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Sky Piercer",
+    "note": "Use when a burst hero can reach Obsidia before the tether ends. Lifeline gives a shield and speed when HP falls below 30%."
+   },
+   {
+    "item": "Wind Of Nature",
+    "over": "Sky Piercer",
+    "note": "Use against physical burst or marksman mirrors such as Miya or Bruno, where 2s of physical immunity decides the fight."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Sky Piercer",
+    "note": "Use when healing, shields, or high-extra-HP fighters keep Obsidia's tether target alive."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "baxia",
+    "name": "Baxia",
+    "delta": 4.1,
+    "role": "Tank",
+    "tier": "D",
+    "note": "Baxia's durability and kit give them a strong matchup advantage against Obsidia throughout the game."
+   },
+   {
+    "slug": "zhuxin",
+    "name": "Zhuxin",
+    "delta": 3.3,
+    "role": "Mage",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "diggie",
+    "name": "Diggie",
+    "delta": 3.3,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "yve",
+    "name": "Yve",
+    "delta": 2.7,
+    "role": "Mage",
+    "tier": "B",
+    "note": "Yve's burst damage can eliminate Obsidia before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "dori",
+    "name": "Dori",
+    "delta": 2.6,
+    "role": "Mage",
+    "tier": "D",
+    "note": null
+   },
+   {
+    "slug": "belerick",
+    "name": "Belerick",
+    "delta": 2.4,
+    "role": "Tank",
+    "tier": "A",
+    "note": "Belerick's durability and kit give them a strong matchup advantage against Obsidia throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "NERF",
+   "date": "Dec 16, 2026",
+   "summary": "Obsidia is a late-game Marksman, but her early-game performance was slightly above expectations. We've reduced her base physical attack and Skill 1's damage to tone down her laning pressure."
+  },
+  {
+   "patch": "2.1.95a",
+   "type": "BUFF",
+   "date": "Aug 25, 2026",
+   "summary": "To improve her weak early-to-mid game performance as a Marksman, we've increased her Attack Speed Growth and allowed Turrets to trigger her Passive to speed up her early-game stacking. We've also changed the Ultimate's on-hit bonus from Attack Speed to a shield to enhance her survivability."
+  },
+  {
+   "patch": "2.1.67",
+   "type": "ADJ",
+   "date": "Apr 22, 2026",
+   "summary": "Adjusted the hero to align with Marksman Mana Cost adjustments."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "ADJ",
+   "date": "Mar 11, 2026",
+   "summary": "To improve the low pick rate of Obsidia's Attack Speed build, we've increased the growth of Bone Shard speed based on Attack Speed and Basic Attack effect damage, allowing Attack Speed to boost Bone Shard's performance. Meanwhile, to balance her late-game strength, we've reduced Basic Attack and Bone Shard Base Damage."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "ADJ",
+   "date": "Nov 4, 2025",
+   "summary": "We aim to improve Obsidia's fighting capability when her Ultimate hits in the early game, while reducing her damage output in the late game."
+  },
+  {
+   "patch": "2.1.18",
+   "type": "NEW",
+   "date": "Sep 17, 2025",
+   "summary": "Hero Feature: An Abyss Marksman who enhances her weapon by collecting Bone Shards as she traverses the battlefield."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Return to Bone",
+   "desc": "Obsidia accumulates Bone Shards by attacking enemy heroes or minions. Each Bone Shard assists her attacks to deal extra damage."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Abyssal Bone Needle",
+   "desc": "Obsidia fires an Abyssal Bone Needle, triggering Return to Bone on the first enemy hero hit."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Phantom Shadowmeld",
+   "desc": "Obsidia enters Shadowmeld Form, gaining 500% Movement Speed for a short time."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Hunt of Bone",
+   "desc": "Obsidia launches Bones of Wrath and pulls herself near the enemy hit. Afterward, she cannot move away from the enemy, and the enemy cannot use displacement skills. Enemy's movement will also drag Obsidia along. During her Ultimate, Obsidia ignores Obstacles and gains access to an enhanced Skill 2 with a longer duration and shorter cooldown. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/obsidia",
+ "updated": "2026-12-19T00:26:07Z"
+}

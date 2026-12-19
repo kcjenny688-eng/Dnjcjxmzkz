@@ -1,0 +1,276 @@
+{
+ "slug": "silvanna",
+ "name": "Silvanna",
+ "title": "Imperial Knightess",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 51.8,
+ "pickRate": 0.98,
+ "banRate": 2.32,
+ "overview": "Silvanna is a pick tool disguised as an EXP fighter. She wins when the draft gives her one high-value body to isolate and a second teammate close enough to punish the cage. She feels awful when you ask her to blind-frontline into peel, cleanse, or repeated displacement.",
+ "glance": {
+  "durability": 50,
+  "offense": 40,
+  "control": 70,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/silvanna.webp",
+  "banner": "images/banners/silvanna.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_5e7b297af7c6e32a420b897aa4998071.png"
+ },
+ "build": {
+  "name": "EXP Pickoff Bruiser",
+  "cost": 11680,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "genius-wand",
+    "name": "Genius Wand",
+    "icon": "images/items/genius-wand.webp"
+   },
+   {
+    "slug": "feather-of-heaven",
+    "name": "Feather of Heaven",
+    "icon": "images/items/feather-of-heaven.webp"
+   },
+   {
+    "slug": "concentrated-energy",
+    "name": "Concentrated Energy",
+    "icon": "images/items/concentrated-energy.webp"
+   },
+   {
+    "slug": "winter-crown",
+    "name": "Winter Crown",
+    "icon": "images/items/winter-crown.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "icon": "images/talents/weapon-master.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "petrify",
+   "name": "Petrify",
+   "icon": "images/spells/petrify.webp"
+  },
+  "swaps": [
+   {
+    "item": "Tough Boots",
+    "over": "Arcane Boots",
+    "note": "Use when the enemy chains crowd control and Silvanna cannot stay attached after Imperial Justice. Tough Boots cut CC and slow duration by 25%."
+   },
+   {
+    "item": "Divine Glaive",
+    "over": "Holy Crystal",
+    "note": "Use when the enemy front line stacks Magic Defense and Silvanna must still burn trapped targets. Divine Glaive gives 40% Magic Penetration."
+   },
+   {
+    "item": "Glowing Wand",
+    "over": "Holy Crystal",
+    "note": "Use against shield or sustain heroes. Lifebane cuts their Shield and HP Regen to 60% for 3s, and Scorch burns 1% Max HP each second."
+   },
+   {
+    "item": "Immortality",
+    "over": "Winter Crown",
+    "note": "Use in late fights when the enemy can wait out the 2s stasis of Winter Crown. Immortality revives Silvanna 2.5s after death, once every 210s."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "edith",
+    "name": "Edith",
+    "delta": 3.5,
+    "role": "Tank/Marksman",
+    "tier": "A",
+    "note": "Edith's durability and kit give them a strong matchup advantage against Silvanna throughout the game."
+   },
+   {
+    "slug": "khufra",
+    "name": "Khufra",
+    "delta": 3.4,
+    "role": "Tank",
+    "tier": "S",
+    "note": "Khufra's durability and kit give them a strong matchup advantage against Silvanna throughout the game."
+   },
+   {
+    "slug": "benedetta",
+    "name": "Benedetta",
+    "delta": 3.3,
+    "role": "Assassin/Fighter",
+    "tier": "B",
+    "note": "Benedetta's durability and kit give them a strong matchup advantage against Silvanna throughout the game."
+   },
+   {
+    "slug": "barats",
+    "name": "Barats",
+    "delta": 3.0,
+    "role": "Tank/Fighter",
+    "tier": "A",
+    "note": "Barats's durability and kit give them a strong matchup advantage against Silvanna throughout the game."
+   },
+   {
+    "slug": "ling",
+    "name": "Ling",
+    "delta": 2.8,
+    "role": "Assassin",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "karina",
+    "name": "Karina",
+    "delta": 2.7,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+  },
+  {
+   "patch": "2.1.18",
+   "type": "BUFF",
+   "date": "Sep 17, 2025",
+   "summary": "To keep the balance, Skill 2 can now only be interrupted by high-level CC."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Reduced the Mana Cost of some skills to match the purple Buff adjustment."
+  },
+  {
+   "patch": "1.8.66",
+   "type": "ADJ",
+   "date": "Mar 13, 2024",
+   "summary": "We've simplified Silvanna's Skill 1 to make it easier to stun enemies, while reducing her Skill 2's cooldown and increasing the Shield to keep her momentum in case her Skill 2 gets interrupted."
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "Silvanna can now use Flicker with her Ultimate for surprise attacks. We've also improved Spiral Strangling's pull effect to make it harder for enemies affected by Imperial Justice to escape."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "We are making Silvanna's Ultimate easier to land in high ranks and reducing its frequency to balance. We're also changing her Skill 2's damage type to match the new equipment."
+  },
+  {
+   "patch": "1.6.58",
+   "type": "ADJ",
+   "date": "Feb 21, 2022",
+   "summary": "We're further nerfing Silvanna's Skill 2 but boosting her Basic Attack as compensation."
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "We have tried to restrict her power for initiating attacks when she lacked good equipment. Besides, to balance out the former adjustment, we have optimized the logic of her Passive."
+  },
+  {
+   "patch": "1.5.16",
+   "type": "ADJ",
+   "date": "Sep 20, 2020",
+   "summary": "Skill 2 Magic Power Bonus for each attack"
+  },
+  {
+   "patch": "1.4.70",
+   "type": "ADJ",
+   "date": "Apr 21, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.50",
+   "type": "ADJ",
+   "date": "Feb 11, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.36",
+   "type": "NEW",
+   "date": "Dec 17, 2019",
+   "summary": "Log in on December 14th to claim the item \"Silvanna Card\" for FREE, which can be used to exchange the hero \"Silvanna\" after the update of December 17th. Hero Specialty: A powerful fighter who excels at solo"
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Knightess' Resolve",
+   "desc": "Silvanna deals Magic Damage with Basic Attack. Her skills can mark the enemy hit. Each mark reduces the target's Physical & Magic Defense. A target can carry up to 5 marks. When the amount of marks reaches the limit, Silvanna's skill can deal Extra Damage to the target."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Cometic Lance",
+   "desc": "Silvanna strikes with her Lance, dealing Magic Damage to all enemies in the path and stunning the first enemy hero hit. Meanwhile, she increases her Movement Speed. If this skill hits a target, Silvanna can dash in a designated direction and strike with her Lance again, dealing Magic Damage to enemies nearby."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Spiral Strangling",
+   "desc": "Silvanna stabs her Lance in a designated direction and spins it for several times. Each time deals Magic Damage to the enemies within the AoE and slightly pulls them to the center. Meanwhile, generates points of Shield to herself. Silvanna spins her lance 1 more time for each 50% extra Attack Speed. If the target is a Minion, deals less damage."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Imperial Justice",
+   "desc": "Silvanna leaps toward an area, dealing Magic Damage to enemies within the AoE and slowing them down. Meanwhile, Silvanna creates a Circle of Light, in which the enemy that is closest to the center will be restrained from escaping for several seconds. If Silvanna is in the Circle, she will get extra Attack Speed and Magic Lifesteal. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/silvanna",
+ "updated": "2026-12-19T00:26:18Z"
+}

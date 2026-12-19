@@ -1,0 +1,209 @@
+{
+ "slug": "lolita",
+ "name": "Lolita",
+ "title": "Steel Elf",
+ "roles": [
+  "Support",
+  "Tank"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 54.67,
+ "pickRate": 0.07,
+ "banRate": 0.2,
+ "overview": "Lolita is not a blind tank. She is a veto button for drafts that want to win through bullets, stars, cards, and long-range poke, and she feels ordinary the moment the enemy stops giving her something to reject. Pick her when one denied projectile window will decide the fight, then play the rest of the game around that stolen tempo.",
+ "glance": {
+  "durability": 100,
+  "offense": 10,
+  "control": 90,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/lolita.webp",
+  "banner": "images/banners/lolita.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_474cea36a4bfdc7bf7d94530853a99b2.png"
+ },
+ "build": {
+  "name": "Roam Favor Projectile Peel",
+  "cost": 11040,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "flask-of-the-oasis",
+    "name": "Flask of the Oasis",
+    "icon": "images/items/flask-of-the-oasis.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "oracle",
+    "name": "Oracle",
+    "icon": "images/items/oracle.webp"
+   },
+   {
+    "slug": "chastise-pauldron",
+    "name": "Chastise Pauldron",
+    "icon": "images/items/chastise-pauldron.webp"
+   },
+   {
+    "slug": "guardian-helmet",
+    "name": "Guardian Helmet",
+    "icon": "images/items/guardian-helmet.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "support",
+   "name": "Emblem Support Emblem",
+   "icon": "images/emblems/support.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "pull-yourself-together",
+    "name": "Pull Yourself Together",
+    "icon": "images/talents/pull-yourself-together.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "revitalize",
+   "name": "Revitalize",
+   "icon": "images/spells/revitalize.webp"
+  },
+  "swaps": [
+   {
+    "item": "Athenas Shield",
+    "over": "Chastise Pauldron",
+    "note": "Use when the enemy draft has several magic burst heroes: Chastise Pauldron only slows Attack Speed, while Athena's Shield cuts magic damage by 25%."
+   },
+   {
+    "item": "Radiant Armor",
+    "over": "Guardian Helmet",
+    "note": "Use against repeated magic poke or burn that keeps tagging Lolita before objective fights."
+   },
+   {
+    "item": "Antique Cuirass",
+    "over": "Dominance Ice",
+    "note": "Use when physical skill burst matters more than attack-speed pressure or enemy sustain."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "zhuxin",
+    "name": "Zhuxin",
+    "delta": 6.7,
+    "role": "Mage",
+    "tier": "B",
+    "note": "Across Lolita's matchups, Lolita is weakest in the early game. Apply pressure with Zhuxin before Lolita can scale."
+   },
+   {
+    "slug": "aurora",
+    "name": "Aurora",
+    "delta": 6.7,
+    "role": "Mage",
+    "tier": "C",
+    "note": "Across Lolita's matchups, Lolita is weakest in the early game. Apply pressure with Aurora before Lolita can scale."
+   },
+   {
+    "slug": "yve",
+    "name": "Yve",
+    "delta": 5.9,
+    "role": "Mage",
+    "tier": "B",
+    "note": "Across Lolita's matchups, Lolita is weakest in the early game. Apply pressure with Yve before Lolita can scale."
+   },
+   {
+    "slug": "leomord",
+    "name": "Leomord",
+    "delta": 5.9,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "Across Lolita's matchups, Lolita is weakest in the early game. Apply pressure with Leomord before Lolita can scale."
+   },
+   {
+    "slug": "esmeralda",
+    "name": "Esmeralda",
+    "delta": 5.3,
+    "role": "Tank/Mage",
+    "tier": "C",
+    "note": "Across Lolita's matchups, Lolita is weakest in the early game. Apply pressure with Esmeralda before Lolita can scale."
+   },
+   {
+    "slug": "kadita",
+    "name": "Kadita",
+    "delta": 4.8,
+    "role": "Mage/Assassin",
+    "tier": "B",
+    "note": "Across Lolita's matchups, Lolita is weakest in the early game. Apply pressure with Kadita before Lolita can scale."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.40",
+   "type": "BUFF",
+   "date": "Dec 18, 2025",
+   "summary": "Increased the frequency of Lolita's shield in the mid and late game, and increased the damage and slow effect of her Ultimate. To balance this, we've reduced the shield effect granted to allies."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "ADJ",
+   "date": "Sep 18, 2024",
+   "summary": "In the last adjustment, we increased the efficiency of Lolita's Passive shield, but it also allowed her to gain too much win rate through equipment like Flask of the Oasis. In this adjustment, we aim to balance the benefits of her different Builds, making her a Support and Tank rather than a Mage with full Magic Builds. Therefore, we adjusted the calculation method of her Passive shield income and slightly weakened the strength of her Passive Shield."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Lolita's passive shield took too long to stack and was not very useful in fast-paced battles. We improved the passive effects to match her other skills. Increased base Defense to match the adjustments to defensive equipment."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "A guardian elf that controls enemies and protects allies. For Lolita's revamp, we're optimizing the use and experience of all her skills, but considering her overpowered performance in top-level Ranked matches and pro matches, we're nerfing her damage and durability to balance things out. In terms of Lolita's look, we're giving her a new model and portrait. May the Noumenon Core be with you!"
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Skill 2 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/lolita",
+ "updated": "2026-12-19T00:25:34Z"
+}

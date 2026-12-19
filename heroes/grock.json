@@ -1,0 +1,250 @@
+{
+ "slug": "grock",
+ "name": "Grock",
+ "title": "Fortress Titan",
+ "roles": [
+  "Tank",
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 46.7,
+ "pickRate": 0.34,
+ "banRate": 0.71,
+ "overview": "Grock after the revamp is a different hero. The old version leaned on walls for defense and control immunity; the new one brings the wall with him and splits his damage into Physical Attack burst and defense-scaled percent-Max-HP hits. That changes how you draft him, how you initiate, and where on the map you are allowed to die.",
+ "glance": {
+  "durability": 90,
+  "offense": 40,
+  "control": 80,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/grock.webp",
+  "banner": "images/banners/grock.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_f8b8c8964d3202b7b762947ac96f1ed3.png"
+ },
+ "build": {
+  "name": "Encourage Wall Engage",
+  "cost": 11370,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "thunder-belt",
+    "name": "Thunder Belt",
+    "icon": "images/items/thunder-belt.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "antique-cuirass",
+    "name": "Antique Cuirass",
+    "icon": "images/items/antique-cuirass.webp"
+   },
+   {
+    "slug": "athenas-shield",
+    "name": "Athena's Shield",
+    "icon": "images/items/athenas-shield.webp"
+   },
+   {
+    "slug": "guardian-helmet",
+    "name": "Guardian Helmet",
+    "icon": "images/items/guardian-helmet.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "tank",
+   "name": "Emblem Tank Emblem",
+   "icon": "images/emblems/tank.webp"
+  },
+  "talents": [
+   {
+    "slug": "agility",
+    "name": "Agility",
+    "icon": "images/talents/agility.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Tough Boots",
+    "over": "Rapid Boots",
+    "note": "Use when stuns and slows stop Grock before he can place Earthen Rampart. Tough Boots reduce CC and Slow duration by 25%."
+   },
+   {
+    "item": "Radiant Armor",
+    "over": "Athenas Shield",
+    "note": "Use against repeated magic ticks, burn damage, or poke patterns that outlast the 3s window of Athena's Shield."
+   },
+   {
+    "item": "Blade Armor",
+    "over": "Athenas Shield",
+    "note": "Use against Basic Attack marksmen and fighters when the enemy has little magic damage. Blade Armor returns damage on each Basic Attack and cuts Critical Damage by 20%."
+   },
+   {
+    "item": "Immortality",
+    "over": "Guardian Helmet",
+    "note": "Use when the enemy kills Grock first in each fight. Immortality revives him after 2.5s with a shield, on a 210s cooldown."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "kaja",
+    "name": "Kaja",
+    "delta": 2.6,
+    "role": "Support",
+    "tier": "B",
+    "note": "Across Grock's matchups, Grock is weakest in the early game. Apply pressure with Kaja before Grock can scale."
+   },
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 2.5,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": "Across Grock's matchups, Grock is weakest in the early game. Apply pressure with Alice before Grock can scale."
+   },
+   {
+    "slug": "esmeralda",
+    "name": "Esmeralda",
+    "delta": 2.5,
+    "role": "Tank/Mage",
+    "tier": "C",
+    "note": "Across Grock's matchups, Grock is weakest in the early game. Apply pressure with Esmeralda before Grock can scale."
+   },
+   {
+    "slug": "angela",
+    "name": "Angela",
+    "delta": 2.1,
+    "role": "Support",
+    "tier": "B",
+    "note": "Across Grock's matchups, Grock is weakest in the early game. Apply pressure with Angela before Grock can scale."
+   },
+   {
+    "slug": "marcel",
+    "name": "Marcel",
+    "delta": 1.8,
+    "role": "Support",
+    "tier": "S",
+    "note": "Across Grock's matchups, Grock is weakest in the early game. Apply pressure with Marcel before Grock can scale."
+   },
+   {
+    "slug": "cecilion",
+    "name": "Cecilion",
+    "delta": 1.6,
+    "role": "Mage",
+    "tier": "B",
+    "note": "Across Grock's matchups, Grock is weakest in the early game. Apply pressure with Cecilion before Grock can scale."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "ADJ",
+   "date": "Jun 17, 2026",
+   "summary": "Slightly reduced the hero's early-to-mid game survivability but increased mid-to-late game survivability to adapt to the Roaming hero attribute adjustments."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "NERF",
+   "date": "Dec 18, 2025",
+   "summary": "Grock boasted incredible durability and could gain Control Immunity from his Passive. Therefore, we've slightly reduced his ability. Grock can still cast his skills uninterrupted, but he will be affected by control effects."
+  },
+  {
+   "patch": "1.9.99a",
+   "type": "BUFF",
+   "date": "Aug 26, 2025",
+   "summary": "Slightly enhanced Grock's durability and Physical Defense scaling."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "NERF",
+   "date": "Nov 5, 2024",
+   "summary": "Reduced the airborne duration."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Increased base Defense to match the adjustments to defensive equipment."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "Quite a few heroes have hit a wall when facing Grock in the battlefield. We're eroding some of this stone-cold advantage by rolling back his durability and burst potential."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "To help our old pal fare better in the new meta, we're granting Grock a new power along with a few buffs on his crowd control. Now Grock will have decent Physical Defense even with a full-damage build, but may be more easily countered by magic enemies."
+  },
+  {
+   "patch": "1.5.46",
+   "type": "ADJ",
+   "date": "Jan 12, 2021",
+   "summary": "Passive HP Regen Increase while near a wall"
+  },
+  {
+   "patch": "1.5.24",
+   "type": "ADJ",
+   "date": "Oct 25, 2020",
+   "summary": "We've enhanced his competitiveness among Tanks!"
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.70",
+   "type": "ADJ",
+   "date": "Apr 21, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.28",
+   "type": "ADJ",
+   "date": "Nov 19, 2019",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.20",
+   "type": "ADJ",
+   "date": "Oct 15, 2019",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/grock",
+ "updated": "2026-12-19T00:24:35Z"
+}

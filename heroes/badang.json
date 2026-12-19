@@ -1,0 +1,256 @@
+{
+ "slug": "badang",
+ "name": "Badang",
+ "title": "Tribal Warrior",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 50.09,
+ "pickRate": 1.31,
+ "banRate": 3.93,
+ "overview": "Badang is a punishment fighter, not a blind engage hero. He wins when Fist Break turns terrain into a cage, Fist Crack keeps the target pinned, and attack-effect items make every punch matter. If the enemy draft can dash, purify, or suppress that channel on demand, the pick becomes a coin flip before the first wave even meets.",
+ "glance": {
+  "durability": 40,
+  "offense": 70,
+  "control": 50,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/badang.webp",
+  "banner": "images/banners/badang.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_a81815e34246147b672d48209089da9c.png"
+ },
+ "build": {
+  "name": "EXP Attack-Effect Default",
+  "cost": 11040,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "demon-hunter-sword",
+    "name": "Demon Hunter Sword",
+    "icon": "images/items/demon-hunter-sword.webp"
+   },
+   {
+    "slug": "golden-staff",
+    "name": "Golden Staff",
+    "icon": "images/items/golden-staff.webp"
+   },
+   {
+    "slug": "corrosion-scythe",
+    "name": "Corrosion Scythe",
+    "icon": "images/items/corrosion-scythe.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   },
+   {
+    "slug": "rose-gold-meteor",
+    "name": "Rose Gold Meteor",
+    "icon": "images/items/rose-gold-meteor.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "master-assassin",
+    "name": "Master Assassin",
+    "icon": "images/talents/master-assassin.webp"
+   },
+   {
+    "slug": "quantum-charge",
+    "name": "Quantum Charge",
+    "icon": "images/talents/quantum-charge.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Warrior Boots",
+    "over": "Tough Boots",
+    "note": "Use into physical EXP lanes when control duration is not the main threat."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Rose Gold Meteor",
+    "note": "Use when healing, shields, or high-extra-HP frontliners survive the first wall combo."
+   },
+   {
+    "item": "Immortality",
+    "over": "Rose Gold Meteor",
+    "note": "Use for final Lord fights when one failed flank can decide the game."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "karina",
+    "name": "Karina",
+    "delta": 2.3,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Across Badang's matchups, Badang is weakest once matches pass 16 minutes. Take the game long with Karina."
+   },
+   {
+    "slug": "esmeralda",
+    "name": "Esmeralda",
+    "delta": 2.1,
+    "role": "Tank/Mage",
+    "tier": "C",
+    "note": "Esmeralda's durability and kit give them a strong matchup advantage against Badang throughout the game."
+   },
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 1.9,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Lolita's durability and kit give them a strong matchup advantage against Badang throughout the game."
+   },
+   {
+    "slug": "khufra",
+    "name": "Khufra",
+    "delta": 1.9,
+    "role": "Tank",
+    "tier": "S",
+    "note": "Khufra's durability and kit give them a strong matchup advantage against Badang throughout the game."
+   },
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 1.8,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": "Alice's durability and kit give them a strong matchup advantage against Badang throughout the game."
+   },
+   {
+    "slug": "fanny",
+    "name": "Fanny",
+    "delta": 2.7,
+    "role": "Assassin",
+    "tier": "D",
+    "note": "Across Badang's matchups, Badang is strongest in the early game. Control the tempo against Fanny before the game opens up."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.67",
+   "type": "ADJ",
+   "date": "Apr 22, 2026",
+   "summary": "L"
+  },
+  {
+   "patch": "1.9.91",
+   "type": "NERF",
+   "date": "Jul 2, 2025",
+   "summary": "Slightly reduced Badang's skill control frequency."
+  },
+  {
+   "patch": "1.9.64",
+   "type": "NERF",
+   "date": "Mar 18, 2025",
+   "summary": "Slightly reduced Badang's attack range and mobility in the mid-to-late game, but improved his dash controls."
+  },
+  {
+   "patch": "1.9.42",
+   "type": "BUFF",
+   "date": "Dec 18, 2024",
+   "summary": "Badang's Ultimate has a relatively short control duration but a long damage duration, making it difficult to maximize damage output. Therefore, we've increased its Control Duration and balanced this by increasing its cooldown. We've also shortened Skill 1's foreswing to improve the control experience."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "Badang faces great pressure in the late game when his skills are on CD, as his equipment build lacks CD Reduction. Therefore, we reduced his survival pressure and skill cooldowns in the late game accordingly."
+  },
+  {
+   "patch": "1.7.68",
+   "type": "ADJ",
+   "date": "Mar 22, 2023",
+   "summary": "Badang has become too dominant in this version with the buff to Knockback effects. We've moderately reduced his damage in the early and mid game for balance."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "We've improved Badang's recharge speed in the early game to make him easier to lane with while still keeping his damage balanced."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "Badang's remained silent for quite a long time. We're enriching his play styles to help him stage a more stunning performance on the battlefield."
+  },
+  {
+   "patch": "1.6.72",
+   "type": "ADJ",
+   "date": "Apr 11, 2022",
+   "summary": "We're fixing an issue with Badang's Passive while slightly boosting his damage in the laning phase."
+  },
+  {
+   "patch": "1.6.42",
+   "type": "ADJ",
+   "date": "Dec 21, 2021",
+   "summary": "We're buffing up Badang's early-game damage to make him more competitive in the laning phase."
+  },
+  {
+   "patch": "1.4.76",
+   "type": "ADJ",
+   "date": "May 12, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.70",
+   "type": "ADJ",
+   "date": "Apr 21, 2020",
+   "summary": "We significantly reduced the cooldown of Badang's 2nd skill, Fist Break, especially at early levels, in order to make it easier to combo his skills. Meanwhile, we lowered the Basic Damage of his ultimate so that it won't too strong for his opponents to deal with."
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.4.20",
+   "type": "ADJ",
+   "date": "Oct 15, 2019",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Skill 2 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/badang",
+ "updated": "2026-12-19T00:23:44Z"
+}

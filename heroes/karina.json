@@ -1,0 +1,249 @@
+{
+ "slug": "karina",
+ "name": "Karina",
+ "title": "Shadow Blade",
+ "roles": [
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.38,
+ "pickRate": 1.02,
+ "banRate": 9.59,
+ "overview": "Karina is less an assassin than a kill-reset engine. Her ultimate resets when the marked target dies, and her passive refunds cooldown on both other skills on every third consecutive hit, which means the moment she catches the first low-HP target the rest of the enemy team is on borrowed time. That only happens if the draft actually gives her a first pick to catch.",
+ "glance": {
+  "durability": 50,
+  "offense": 70,
+  "control": 10,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/karina.webp",
+  "banner": "images/banners/karina.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_f49394186dc0e55d545da8377be83280.png"
+ },
+ "build": {
+  "name": "Jungle Reset Burst",
+  "cost": 12080,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "starlium-scythe",
+    "name": "Starlium Scythe",
+    "icon": "images/items/starlium-scythe.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "concentrated-energy",
+    "name": "Concentrated Energy",
+    "icon": "images/items/concentrated-energy.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "killing-spree",
+    "name": "Killing Spree",
+    "icon": "images/talents/killing-spree.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Winter Crown",
+    "over": "Divine Glaive",
+    "note": "Use against Granger, Brody, or Clint, who counter Karina in the Moonton rates, when one stasis button is needed to survive after Shadow Assault."
+   },
+   {
+    "item": "Immortality",
+    "over": "Concentrated Energy",
+    "note": "Use for final Lord fights where a revive is worth more than extra Magic Power and lifesteal."
+   },
+   {
+    "item": "Sky Piercer",
+    "over": "Divine Glaive",
+    "note": "Use when Karina already has early kills and the enemy has low Magic Defense: each kill raises the execute threshold."
+   },
+   {
+    "item": "Tough Boots",
+    "over": "Arcane Boots",
+    "note": "Use when the enemy draft has chain crowd control that catches Karina before Shadow Assault can reset."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "granger",
+    "name": "Granger",
+    "delta": 5.3,
+    "role": "Marksman",
+    "tier": "D",
+    "note": "Across Karina's matchups, Karina is weakest in the early game. Apply pressure with Granger before Karina can scale."
+   },
+   {
+    "slug": "brody",
+    "name": "Brody",
+    "delta": 4.0,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Across Karina's matchups, Karina is weakest in the early game. Apply pressure with Brody before Karina can scale."
+   },
+   {
+    "slug": "clint",
+    "name": "Clint",
+    "delta": 3.3,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Across Karina's matchups, Karina is weakest in the early game. Apply pressure with Clint before Karina can scale."
+   },
+   {
+    "slug": "lunox",
+    "name": "Lunox",
+    "delta": 3.3,
+    "role": "Mage",
+    "tier": "A",
+    "note": "Across Karina's matchups, Karina is weakest in the early game. Apply pressure with Lunox before Karina can scale."
+   },
+   {
+    "slug": "harith",
+    "name": "Harith",
+    "delta": 2.9,
+    "role": "Mage",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "hirara",
+    "name": "Hirara",
+    "delta": 2.9,
+    "role": "Assassin",
+    "tier": "A",
+    "note": "Across Karina's matchups, Karina is weakest in the early game. Apply pressure with Hirara before Karina can scale."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.16",
+   "type": "BUFF",
+   "date": "Sep 16, 2026",
+   "summary": "We aim to increase Karina's Skill 1 usage frequency and improve the effectiveness of her Enhanced Basic Attack."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "BUFF",
+   "date": "Nov 5, 2024",
+   "summary": "Slightly increased her damage in the early game."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Reduced the Mana Cost of some skills to match the purple Buff adjustment."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "Karina's been effortlessly slicing her way to victory with 3 skill casts or less. We're slashing her early-game damage to make sure she earns her way into late game, fair and square."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "We're reducing Karina's early game damage, especially when she's taking the tankier route. Her late game damage with Magic Power builds is basically unchanged."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "We're tuning down Karina's burst potential against squishy heroes."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "Tank-build Karina has been overperforming lately, so we're applying some restrictions."
+  },
+  {
+   "patch": "1.6.10",
+   "type": "ADJ",
+   "date": "Aug 23, 2021",
+   "summary": "We want to slightly increase Karina's appearance rate in higher-ranked matches while maintaining her current skill mechanics."
+  },
+  {
+   "patch": "1.5.96",
+   "type": "ADJ",
+   "date": "Jul 19, 2021",
+   "summary": "We noticed that Karina could be especially powerful on some rare occasions but was too weak most of the time. Therefore, we nerfed her ability to sustain damage (with Passive) and slightly strengthened her single burst ability (with Skill 2), hoping that these adjustments could make her more balanced in different matches. We'll continue to observe the effects of these adjustments."
+  },
+  {
+   "patch": "1.5.88",
+   "type": "ADJ",
+   "date": "Jun 14, 2021",
+   "summary": "As the most eagerly anticipated hero in the \"Reforge Your Legend\" event, Karina's revamp was certainly no small challenge for us. Her role focuses more on \"agility and assassination\", so we've decided that this revamp should retain 'assassin' as her main feature while her agility needs to be strengthened, too."
+  },
+  {
+   "patch": "1.5.08",
+   "type": "ADJ",
+   "date": "Aug 25, 2020",
+   "summary": "As a Reap Assassin, Karina's stay line is too low. Once she doesn't slay the enemy successfully with her Ultimate, it will be very difficult for her to find a chance to battle. Thus, we hope the following adjustments will increase her slay line and fault tolerance rate."
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.50",
+   "type": "ADJ",
+   "date": "Feb 11, 2020",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/karina",
+ "updated": "2026-12-19T00:25:14Z"
+}

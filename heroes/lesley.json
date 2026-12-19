@@ -1,0 +1,233 @@
+{
+ "slug": "lesley",
+ "name": "Lesley",
+ "title": "Deadly Sniper",
+ "roles": [
+  "Marksman",
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 48.17,
+ "pickRate": 2.15,
+ "banRate": 10.8,
+ "overview": "Lesley is not a front-to-back DPS check. She is a sniper who wins when the fight can be decided by two loaded shots before the enemy carry gets to play. If your draft cannot buy that time and that angle, she stops looking clever very quickly.",
+ "glance": {
+  "durability": 10,
+  "offense": 70,
+  "control": 20,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/lesley.webp",
+  "banner": "images/banners/lesley.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_08770893183018333f54a98e63c41ee3.png"
+ },
+ "build": {
+  "name": "Gold Lane Burst Default",
+  "cost": 12620,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "berserkers-fury",
+    "name": "Berserker's Fury",
+    "icon": "images/items/berserkers-fury.webp"
+   },
+   {
+    "slug": "endless-battle",
+    "name": "Endless Battle",
+    "icon": "images/items/endless-battle.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   },
+   {
+    "slug": "malefic-gun",
+    "name": "Malefic Gun",
+    "icon": "images/items/malefic-gun.webp"
+   },
+   {
+    "slug": "sea-halberd",
+    "name": "Sea Halberd",
+    "icon": "images/items/sea-halberd.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "marksman",
+   "name": "Emblem Marksman Emblem",
+   "icon": "images/emblems/marksman.webp"
+  },
+  "talents": [
+   {
+    "slug": "fatal",
+    "name": "Fatal",
+    "icon": "images/talents/fatal.webp"
+   },
+   {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "icon": "images/talents/weapon-master.webp"
+   },
+   {
+    "slug": "quantum-charge",
+    "name": "Quantum Charge",
+    "icon": "images/talents/quantum-charge.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Tough Boots",
+    "over": "Rapid Boots",
+    "note": "Use when enemy mid, roam, and jungle can chain control before you fire a second Lethal Shot."
+   },
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Sea Halberd",
+    "note": "Use against magic or mixed burst when surviving the first dive matters more than anti-heal or extra-HP punishment."
+   },
+   {
+    "item": "Immortality",
+    "over": "Sea Halberd",
+    "note": "Use after your damage core when one death would decide Lord control or the final base defense."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "masha",
+    "name": "Masha",
+    "delta": 3.0,
+    "role": "Fighter/Tank",
+    "tier": "S",
+    "note": "Masha's durability and kit give them a strong matchup advantage against Lesley throughout the game."
+   },
+   {
+    "slug": "estes",
+    "name": "Estes",
+    "delta": 2.8,
+    "role": "Support",
+    "tier": "A",
+    "note": "Estes's protective abilities and vision control make it difficult for Lesley to find isolated targets."
+   },
+   {
+    "slug": "gloo",
+    "name": "Gloo",
+    "delta": 2.6,
+    "role": "Tank",
+    "tier": "A",
+    "note": "Gloo's durability and kit give them a strong matchup advantage against Lesley throughout the game."
+   },
+   {
+    "slug": "sun",
+    "name": "Sun",
+    "delta": 2.4,
+    "role": "Fighter",
+    "tier": "S",
+    "note": "Sun's durability and kit give them a strong matchup advantage against Lesley throughout the game."
+   },
+   {
+    "slug": "popol-and-kupa",
+    "name": "Popol and Kupa",
+    "delta": 2.3,
+    "role": "Marksman",
+    "tier": "A",
+    "note": "Popol and Kupa's burst damage can eliminate Lesley before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "claude",
+    "name": "Claude",
+    "delta": 4.0,
+    "role": "Marksman",
+    "tier": "C",
+    "note": "Lesley's mobility and burst allow them to quickly eliminate Claude before they can retaliate."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.67",
+   "type": "ADJ",
+   "date": "Apr 22, 2026",
+   "summary": "Adjusted the hero to align with Marksman attribute adjustments."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "Improved Lesley's synergy with Physical Penetration and Malefic Gun."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "NERF",
+   "date": "Nov 5, 2024",
+   "summary": "Reduced the airborne duration."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "The nerfs to Lesley and Berserker's Fury made Lesley too weak in late game. So we are buffing her early game abilities to bring forward her dominant phase."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "We nerfed Lesley's Passive to make her less powerful in fights."
+  },
+  {
+   "patch": "1.7.68",
+   "type": "ADJ",
+   "date": "Mar 22, 2023",
+   "summary": "We've slightly buffed Lesley's damage because the meta has been favouring Attack Speed Marksmen."
+  },
+  {
+   "patch": "1.7.32c",
+   "type": "ADJ",
+   "date": "Nov 30, 2022",
+   "summary": "Slightly reduced Lesley's mid to late game damage."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "We want there to be a greater difference between Lesley's Enhanced Basic Attack and her regular Basic Attacks. Along with this, we've also made some slight adjustments to the gap between Lesley's early and late game performance."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "We've made Lesley's Passive effect more solid, and to balance her performance throughout the game, we've also changed the damage of some of her skills."
+  },
+  {
+   "patch": "1.6.42",
+   "type": "ADJ",
+   "date": "Dec 21, 2021",
+   "summary": "We're boosting Lesley's lane clearing and sustained damage and removing the previous constraints on her critical strikes."
+  },
+  {
+   "patch": "1.6.26b",
+   "type": "ADJ",
+   "date": "Nov 1, 2021",
+   "summary": "As a sniper, Lesley could use a boost in her burst potential."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/lesley",
+ "updated": "2026-12-19T00:25:29Z"
+}

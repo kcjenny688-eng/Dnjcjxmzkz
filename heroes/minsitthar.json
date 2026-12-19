@@ -1,0 +1,266 @@
+{
+ "slug": "minsitthar",
+ "name": "Minsitthar",
+ "title": "Courageous Warrior",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 52.89,
+ "pickRate": 0.59,
+ "banRate": 2.96,
+ "overview": "Minsitthar is not a fighter who wins by out-trading you in a straight line. He is a jailer with a spear: he stacks Mark of the King until one enemy has to leave, then drops King's Calling to make leaving impossible. Pick him when the enemy carries live on movement skills, and build him for attack speed, not the old Thunder Belt tank.",
+ "glance": {
+  "durability": 60,
+  "offense": 40,
+  "control": 80,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/minsitthar.webp",
+  "banner": "images/banners/minsitthar.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_c5d24a1dad6cef21de2698a4ed1d80ce.png"
+ },
+ "build": {
+  "name": "EXP Phalanx DPS",
+  "cost": 11060,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "corrosion-scythe",
+    "name": "Corrosion Scythe",
+    "icon": "images/items/corrosion-scythe.webp"
+   },
+   {
+    "slug": "demon-hunter-sword",
+    "name": "Demon Hunter Sword",
+    "icon": "images/items/demon-hunter-sword.webp"
+   },
+   {
+    "slug": "golden-staff",
+    "name": "Golden Staff",
+    "icon": "images/items/golden-staff.webp"
+   },
+   {
+    "slug": "sea-halberd",
+    "name": "Sea Halberd",
+    "icon": "images/items/sea-halberd.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "marksman",
+   "name": "Emblem Marksman Emblem",
+   "icon": "images/emblems/marksman.webp"
+  },
+  "talents": [
+   {
+    "slug": "swift",
+    "name": "Swift",
+    "icon": "images/talents/swift.webp"
+   },
+   {
+    "slug": "master-assassin",
+    "name": "Master Assassin",
+    "icon": "images/talents/master-assassin.webp"
+   },
+   {
+    "slug": "weakness-finder",
+    "name": "Weakness Finder",
+    "icon": "images/talents/weakness-finder.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Malefic Roar",
+    "note": "Use when enemy burst reaches Minsitthar before King's Calling forms. Rose Gold Meteor turns Physical Attack into Hybrid Defense and adds a shield below 30% HP."
+   },
+   {
+    "item": "Immortality",
+    "over": "Sea Halberd",
+    "note": "Use when enemy healing and shields are low and one late revive matters more than Lifebane."
+   },
+   {
+    "item": "Thunder Belt",
+    "over": "Malefic Roar",
+    "note": "Use when Minsitthar dies before King's Calling forms and HP and defense matter more than penetration. Thunderbolt deals true damage and slows, at full effect for a Fighter."
+   },
+   {
+    "item": "Rapid Boots",
+    "over": "Tough Boots",
+    "note": "Use into low-CC lanes when regen, movement speed, and 35% slow reduction matter more than Fortitude."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "natalia",
+    "name": "Natalia",
+    "delta": 3.3,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "yin",
+    "name": "Yin",
+    "delta": 3.3,
+    "role": "Fighter/Assassin",
+    "tier": "B",
+    "note": "Yin's durability and kit give them a strong matchup advantage against Minsitthar throughout the game."
+   },
+   {
+    "slug": "x-borg",
+    "name": "X.Borg",
+    "delta": 2.5,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "X.Borg's durability and kit give them a strong matchup advantage against Minsitthar throughout the game."
+   },
+   {
+    "slug": "baxia",
+    "name": "Baxia",
+    "delta": 2.4,
+    "role": "Tank",
+    "tier": "D",
+    "note": "Baxia's durability and kit give them a strong matchup advantage against Minsitthar throughout the game."
+   },
+   {
+    "slug": "aulus",
+    "name": "Aulus",
+    "delta": 2.3,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Minsitthar is countered by heroes with high Movement Speed, such as Zilong and Aulus, who can easily dodge his 1st Skill and run out of his Ultimate."
+   },
+   {
+    "slug": "yu-zhong",
+    "name": "Yu Zhong",
+    "delta": 2.0,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "Yu Zhong's durability and kit give them a strong matchup advantage against Minsitthar throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+  },
+  {
+   "patch": "2.1.90",
+   "type": "BUFF",
+   "date": "Jul 2, 2026",
+   "summary": "Reduced the Ultimate's early-to-mid game cooldown and increased its late-game damage."
+  },
+  {
+   "patch": "2.1.40a",
+   "type": "BUFF",
+   "date": "Dec 31, 2025",
+   "summary": "To allow Minsitthar to better restrict highly mobile heroes, we've enhanced the hero's utility and increased the cast frequency of his Ultimate."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "As Minsitthar is a Fighter, we aim to reduce his gain on attack equipment while significantly reducing his Skill 2 cooldown."
+  },
+  {
+   "patch": "1.8.56",
+   "type": "ADJ",
+   "date": "Jan 31, 2024",
+   "summary": "Heroes on the EXP Lane wearing the War Axe and Brute Force Breastplate have all grown in power, so we've decided to buff Minsitthar's power on the Exp Lane to make him more powerful."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "We want Minsitthar to connect his Spear of Glory to following attacks more consistently. For example, use Spear of Glory + Ultimate as a great control combo; or use Spear of Glory + Shield Assault as a quick stun combo. (Enemy heroes can easily escape after being caught by Spear of Glory.)"
+  },
+  {
+   "patch": "1.7.68",
+   "type": "NEW",
+   "date": "Mar 22, 2023",
+   "summary": "Spear of Glory and King's Calling are Minsitthar's core skills, so we've kept their gameplay the same (with some optimizations) in this revamp. In addition, we've redesigned his Skill 2 and Passive to provide more damage and control to his kit. This redesign focuses on maintaining his roaming role while exploring the possibility of taking the Exp Lane. We've also given Minsitthar a complete makeover. With this revamp, the courageous warrior shall reclaim his rightful glory! A courageous warrior who excels in battle with spear and shield."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Improved Minsitthar's roaming and CC abilities."
+  },
+  {
+   "patch": "1.5.08",
+   "type": "ADJ",
+   "date": "Aug 25, 2020",
+   "summary": "Minsitthar's high-utility Ultimate makes him not outstanding in solo. The long cooldown also causes his lack of sustained damage. We have adjusted some numbers to optimize him and will consider future adjustments according to his performance."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Mark of the King",
+   "desc": "Minsitthar's Basic Attacks and skills apply a stack of Mark of the King. Upon reaching 5 stacks, the next attack will detonate all Marks to deal a large amount of damage and stun the target, and restore HP to Minsitthar."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Spear of Glory",
+   "desc": "When pulling back his spear, Minsitthar will pull all enemy heroes in its path to him."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Shield Assault",
+   "desc": "Minsitthar holds up his shield, reducing incoming damage from the front for a period of time."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Shield Assault",
+   "desc": "While in this stance, Minsitthar's Basic Attacks will hit all enemies in a rectangular area and have increased Attack Speed."
+  },
+  {
+   "label": "Ultimate",
+   "name": "King's Calling",
+   "desc": "Minsitthar's Ultimate now prevents all enemies in its area from using all movement abilities."
+  },
+  {
+   "label": "Ultimate",
+   "name": "King's Calling",
+   "desc": "Summoned Royal Guards can also trigger Minsitthar's equipment effects with their attacks."
+  },
+  {
+   "label": "Ultimate",
+   "name": "King's Calling",
+   "desc": "Slightly increased the cast range."
+  },
+  {
+   "label": "Ultimate",
+   "name": "King's Calling",
+   "desc": "Reduced the effect's duration. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/minsitthar",
+ "updated": "2026-12-19T00:25:59Z"
+}

@@ -1,0 +1,268 @@
+{
+ "slug": "granger",
+ "name": "Granger",
+ "title": "Death Chanter",
+ "roles": [
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 43.53,
+ "pickRate": 1.41,
+ "banRate": 2.02,
+ "overview": "Granger is the only marksman whose cooldown reduction is also his damage stat. Every 1% of CDR he buys converts into 2 flat Physical Attack through Capriccio, which means his itemization looks nothing like Miya's or Claude's. Lock him when the draft wants a burst ADC, not a crit-scaling one.",
+ "glance": {
+  "durability": 30,
+  "offense": 70,
+  "control": 10,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/granger.webp",
+  "banner": "images/banners/granger.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_a7729262d5b4abdc34ae5181e964c235.png"
+ },
+ "build": {
+  "name": "Gold Lane Burst",
+  "cost": 11250,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "hunter-strike",
+    "name": "Hunter Strike",
+    "icon": "images/items/hunter-strike.webp"
+   },
+   {
+    "slug": "sky-piercer",
+    "name": "Sky Piercer",
+    "icon": "images/items/sky-piercer.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   },
+   {
+    "slug": "blade-of-the-heptaseas",
+    "name": "Blade of the Heptaseas",
+    "icon": "images/items/blade-of-the-heptaseas.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Endless Battle",
+    "over": "Blade Of The Heptaseas",
+    "note": "Use when you want more cooldown conversion and sustain. Endless Battle gives 10% cooldown reduction, which Capriccio turns into 20 Physical Attack, and its Basic Attack after a skill deals extra True Damage and heals."
+   },
+   {
+    "item": "Immortality",
+    "over": "Blade Of The Heptaseas",
+    "note": "Use against divers such as Fanny and Akai, who counter Granger by 3.42 and 2.10 percentage points. One revive keeps your damage in the fight."
+   },
+   {
+    "item": "Rapid Boots",
+    "over": "Magic Boots",
+    "note": "Use when slows and chase decide the fight. Rapid Boots give 55 Movement Speed and 35% slow reduction, but you lose 10% cooldown reduction, which is 20 Physical Attack through Capriccio."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "hilda",
+    "name": "Hilda",
+    "delta": 3.4,
+    "role": "Fighter/Tank",
+    "tier": "A",
+    "note": "Hilda's sustain and durability allow them to outlast Granger's burst combos and win extended trades."
+   },
+   {
+    "slug": "fanny",
+    "name": "Fanny",
+    "delta": 3.4,
+    "role": "Assassin",
+    "tier": "D",
+    "note": "Across Granger's matchups, Granger is weakest once matches pass 16 minutes. Take the game long with Fanny."
+   },
+   {
+    "slug": "hayabusa",
+    "name": "Hayabusa",
+    "delta": 2.1,
+    "role": "Assassin",
+    "tier": "C",
+    "note": "Granger is countered by heroes with strong single target killing power. Despite having good mobility, Granger lacks other defensive measures. Heroes like Saber and Hayabusa can quickly get the jump on Granger and finish him off."
+   },
+   {
+    "slug": "cici",
+    "name": "Cici",
+    "delta": 2.0,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Cici's sustain and durability allow them to outlast Granger's burst combos and win extended trades."
+   },
+   {
+    "slug": "akai",
+    "name": "Akai",
+    "delta": 2.0,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Across Granger's matchups, Granger is weakest once matches pass 16 minutes. Take the game long with Akai."
+   },
+   {
+    "slug": "claude",
+    "name": "Claude",
+    "delta": 1.9,
+    "role": "Marksman",
+    "tier": "C",
+    "note": "Claude's burst damage can eliminate Granger before they can deal sustained damage in team fights."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.40",
+   "type": "NERF",
+   "date": "Dec 18, 2025",
+   "summary": "Granger has been crowding out other Marksmen in the Gold Lane. To address this, we've reduced his early to mid game scaling and damage output."
+  },
+  {
+   "patch": "1.9.91",
+   "type": "NERF",
+   "date": "Jul 2, 2025",
+   "summary": "Slightly reduced Skill 1 damage and mobility."
+  },
+  {
+   "patch": "1.9.64b",
+   "type": "NERF",
+   "date": "Apr 22, 2025",
+   "summary": "Granger's consecutive long-range poke damage and high mobility make him difficult to counter. We're nerfing these aspects while compensating by increasing the burst damage of his single attacks."
+  },
+  {
+   "patch": "1.9.42e",
+   "type": "NERF",
+   "date": "Feb 13, 2025",
+   "summary": "Granger is too strong during the laning phase when reaching level 4, so we're nerfing him while increasing his gain on attack equipment. Slightly reduced his farming efficiency."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "Granger's slow jungle clearing speed made him lacking when compared to other Junglers."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Enhanced the Basic Attack strengthening effect of Granger's Skill 2. This will also increase his skill cap."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "Fixed an issue."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "We still want to see Granger as a Jungler."
+  },
+  {
+   "patch": "1.6.10",
+   "type": "ADJ",
+   "date": "Aug 23, 2021",
+   "summary": "We want the casting of Granger's Ultimate to be more flexible to adapt to different situations."
+  },
+  {
+   "patch": "1.5.78",
+   "type": "ADJ",
+   "date": "May 10, 2021",
+   "summary": "Slightly reduced the bard's early-game damage."
+  },
+  {
+   "patch": "1.5.52",
+   "type": "ADJ",
+   "date": "Feb 1, 2021",
+   "summary": "As a Marksman, Granger only dealt low damage with Basic Attacks, so we increased his Base Basic Attack Damage, hoping that he could use it to achieve higher damage output and to keep him strong enough in the early to mid game."
+  },
+  {
+   "patch": "1.5.24",
+   "type": "ADJ",
+   "date": "Oct 25, 2020",
+   "summary": "After the adjustments in the last patch, Granger still had difficulty establishing an advantage in the early game, and was somewhat weak in the late game. So we continue to adjust his damage."
+  },
+  {
+   "patch": "1.5.16",
+   "type": "ADJ",
+   "date": "Sep 20, 2020",
+   "summary": "In the current environment Granger is a bit weak in the early and middle game. So we have increased the base damage of his Skill 1."
+  },
+  {
+   "patch": "1.4.94",
+   "type": "ADJ",
+   "date": "Jul 14, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/granger",
+ "updated": "2026-12-19T00:24:33Z"
+}

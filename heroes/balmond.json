@@ -1,0 +1,255 @@
+{
+ "slug": "balmond",
+ "name": "Balmond",
+ "title": "Bloody Beast",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 46.09,
+ "pickRate": 0.58,
+ "banRate": 0.4,
+ "overview": "Balmond is a low-maintenance fighter who wins when the game rewards staying in the middle of the fight longer than the enemy expected. Pick him for wave control, objective cleanup, and second-entry damage. Do not pick him when the enemy can repeatedly stop Cyclone Sweep or kite Soul Lock before the fight starts.",
+ "glance": {
+  "durability": 80,
+  "offense": 30,
+  "control": 20,
+  "difficulty": 20
+ },
+ "image": {
+  "portrait": "images/heroes/balmond.webp",
+  "banner": "images/banners/balmond.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_df9a6990b1946d045e4d3a46c90725cf.png"
+ },
+ "build": {
+  "name": "EXP Sustain Default",
+  "cost": 11270,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "brute-force-breastplate",
+    "name": "Brute Force Breastplate",
+    "icon": "images/items/brute-force-breastplate.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "firmness",
+    "name": "Firmness",
+    "icon": "images/talents/firmness.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "brave-smite",
+    "name": "Brave Smite",
+    "icon": "images/talents/brave-smite.webp"
+   }
+  ],
+  "spell": {
+   "slug": "vengeance",
+   "name": "Vengeance",
+   "icon": "images/spells/vengeance.webp"
+  },
+  "swaps": [
+   {
+    "item": "Warrior Boots",
+    "over": "Tough Boots",
+    "note": "Use into physical EXP lanes when the enemy control chain is light enough to skip Fortitude."
+   },
+   {
+    "item": "Oracle",
+    "over": "Dominance Ice",
+    "note": "Use when enemy sustain is low and extra received healing gives more value than Lifebane."
+   },
+   {
+    "item": "Athenas Shield",
+    "over": "Immortality",
+    "note": "Use when Valir or Yve (each counters Balmond by 3.3 to 3.6 pp) can burst you with magic damage before Queen's Wings and Vengeance stabilize the fight."
+   },
+   {
+    "item": "Antique Cuirass",
+    "over": "Brute Force Breastplate",
+    "note": "Use against Cici, a physical fighter that counters Balmond by 4.6 pp, or other repeated physical skill hits. Deter cuts the attacker's Physical Damage by 8% per skill hit, up to 3 stacks."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "cici",
+    "name": "Cici",
+    "delta": 4.0,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Across Balmond's matchups, Balmond is weakest in the early game. Apply pressure with Cici before Balmond can scale."
+   },
+   {
+    "slug": "angela",
+    "name": "Angela",
+    "delta": 3.7,
+    "role": "Support",
+    "tier": "B",
+    "note": "Across Balmond's matchups, Balmond is weakest in the early game. Apply pressure with Angela before Balmond can scale."
+   },
+   {
+    "slug": "x-borg",
+    "name": "X.Borg",
+    "delta": 3.2,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "Across Balmond's matchups, Balmond is weakest in the early game. Apply pressure with X.Borg before Balmond can scale."
+   },
+   {
+    "slug": "valir",
+    "name": "Valir",
+    "delta": 3.1,
+    "role": "Mage",
+    "tier": "S",
+    "note": "Across Balmond's matchups, Balmond is weakest in the early game. Apply pressure with Valir before Balmond can scale."
+   },
+   {
+    "slug": "estes",
+    "name": "Estes",
+    "delta": 2.9,
+    "role": "Support",
+    "tier": "A",
+    "note": "Across Balmond's matchups, Balmond is weakest in the early game. Apply pressure with Estes before Balmond can scale."
+   },
+   {
+    "slug": "hanzo",
+    "name": "Hanzo",
+    "delta": 2.0,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Moved Skill 1's physical defense reduction effect to Skill 2 to make it easier to trigger."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "BUFF",
+   "date": "Nov 4, 2025",
+   "summary": "We aim to slightly raise Balmond's control ceiling in high-level matches."
+  },
+  {
+   "patch": "1.9.64b",
+   "type": "BUFF",
+   "date": "Apr 22, 2025",
+   "summary": "It's time to give our old friend a heartwarming buff! We've optimized Balmond's damage scaling in the mid-to-late game, allowing him to better utilize HP bonuses from equipment."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "ADJ",
+   "date": "Sep 18, 2024",
+   "summary": "Balmond's strength is slightly lacking compared to other Junglers, so we've decided to give this old buddy some long-overdue attention."
+  },
+  {
+   "patch": "1.8.47",
+   "type": "ADJ",
+   "date": "Dec 27, 2023",
+   "summary": "We are glad to see Balmond has more chances to shine in battles. However, in recent data, Balmond's damage in team fights has become too high due to the increased Movement Speed and the uninterrupted effect of skill 2 along with the War Axe, leaving other Jungle Heroes less used in the higher Ranks. So we decided to revert the damage increase for his skill 2."
+  },
+  {
+   "patch": "1.7.82b",
+   "type": "ADJ",
+   "date": "Jun 4, 2023",
+   "summary": "We're adjusting Balmond's Ultimate to be more suited as a finisher that all heroes should be wary of."
+  },
+  {
+   "patch": "1.7.20b",
+   "type": "ADJ",
+   "date": "Oct 24, 2022",
+   "summary": "With Retribution no longer being affected by damage bonuses against Creeps, it was too easy for Balmond to steal map objectives with his Ultimate. We have tuned down his damage to non-hero units so that for most scenarios, even if he uses his Ultimate while carrying a Jungle Emblem, his damage will still be slightly lower than Advanced Retribution."
+  },
+  {
+   "patch": "1.6.10",
+   "type": "ADJ",
+   "date": "Aug 23, 2021",
+   "summary": "New Balmond's laning performance has slightly exceeded our expectations, so we reduced his HP restoration."
+  },
+  {
+   "patch": "1.5.96",
+   "type": "ADJ",
+   "date": "Jul 19, 2021",
+   "summary": "Skill 2 Cooldown"
+  },
+  {
+   "patch": "1.5.46",
+   "type": "ADJ",
+   "date": "Jan 12, 2021",
+   "summary": "Skill 1 Cooldown"
+  },
+  {
+   "patch": "1.5.24b",
+   "type": "ADJ",
+   "date": "Nov 5, 2020",
+   "summary": "We've improved his ability to kill high-HP heroes."
+  },
+  {
+   "patch": "1.5.16",
+   "type": "ADJ",
+   "date": "Sep 20, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.94",
+   "type": "ADJ",
+   "date": "Jul 14, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "Passive Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/balmond",
+ "updated": "2026-12-19T00:23:43Z"
+}

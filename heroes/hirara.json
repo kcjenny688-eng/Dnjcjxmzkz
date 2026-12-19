@@ -1,0 +1,199 @@
+{
+ "slug": "hirara",
+ "name": "Hirara",
+ "title": "Fallen Scarlet",
+ "roles": [
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 51.09,
+ "pickRate": 0.68,
+ "banRate": 64.59,
+ "overview": "Hirara is a jungle assassin who kills through lockdown, not raw burst. Her two skills drag together into an immobilizing engage or an untargetable escape, and a two-charge energy pool decides which one you can still afford. She is a terror when the fight is one isolated target, and a passenger the moment her charges are empty.",
+ "glance": {
+  "durability": 40,
+  "offense": 70,
+  "control": 40,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/hirara.webp",
+  "banner": "images/banners/hirara.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_71224844b111f09367df00e4f9b97753.png"
+ },
+ "build": {
+  "name": "Jungle Burst Default",
+  "cost": 12150,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "hunter-strike",
+    "name": "Hunter Strike",
+    "icon": "images/items/hunter-strike.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Tough Boots",
+    "over": "Magic Boots",
+    "note": "Use when the enemy draft chains stuns and slows: Fortitude cuts Crowd Control and Slow duration by 25% while the energy pool is refilling."
+   },
+   {
+    "item": "Immortality",
+    "over": "Blade Of Despair",
+    "note": "Use when one failed entry can lose the game and a revive that buys a second combo cycle is worth more than the last damage slot."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Malefic Roar",
+    "note": "Use when healing or shields erase the first combo: Lifebane cuts Shield and HP Regen effects to 60% for 3s, and Punish adds 8% damage against heroes with more extra HP."
+   },
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Queens Wings",
+    "note": "Use against magic burst that clips Hirara during entry: Lifeline gives a shield and 50% Movement Speed once when HP drops below 30%."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 2.8,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Phoveus's durability and kit give them a strong matchup advantage against Hirara throughout the game."
+   },
+   {
+    "slug": "saber",
+    "name": "Saber",
+    "delta": 2.6,
+    "role": "Assassin",
+    "tier": "A",
+    "note": "However, while Hirara is quick and nimble, she is also quite fragile. Against burst Assassins with targeted abilities, such as Saber and Natalia, it can be difficult to predict their attacks and use her 2nd + 1st Combo Skill in time. If she gets caught, she'll be taken down instantly."
+   },
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "delta": 2.5,
+    "role": "Marksman",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "kalea",
+    "name": "Kalea",
+    "delta": 2.0,
+    "role": "Support/Fighter",
+    "tier": "A",
+    "note": "Kalea's durability and kit give them a strong matchup advantage against Hirara throughout the game."
+   },
+   {
+    "slug": "fanny",
+    "name": "Fanny",
+    "delta": 1.9,
+    "role": "Assassin",
+    "tier": "D",
+    "note": "Across Hirara's matchups, Hirara is weakest once matches pass 16 minutes. Take the game long with Fanny."
+   },
+   {
+    "slug": "karina",
+    "name": "Karina",
+    "delta": 2.9,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Across Hirara's matchups, Hirara is strongest in the early game. Control the tempo against Karina before the game opens up."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.16a",
+   "type": "NERF",
+   "date": "Oct 14, 2026",
+   "summary": "Hirara could use her invincibility skill too frequently, making her difficult to deal with. We've reduced how often she can use her skills but slightly increased the burst damage of her full combo in the mid-to-late game."
+  },
+  {
+   "patch": "2.1.88",
+   "type": "NEW",
+   "date": "Jun 17, 2026",
+   "summary": "Soul ablaze with crimson maples, she drifts toward the dark waters of the Meisen. A geisha ninja from the Scarlet Shadow, she defies all odds to return, wielding the legendary Twin Fans: Ukifune. She dances across the battlefield with grace, reaping with her elegant yet lethal twin fan combos. Every strike is a tribute: the ultimate protection for the master she serves, Hanabi. A geisha Assassin wielding Twin Fans: Ukifune, capable of combining them to unleash different combos."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Twin Fans: Ukifune",
+   "desc": "[Twin Fans: Ukifune] consists of two weapons: [Meisen-e] and [Kaerazu]. Skill 1 and 2 represent the abilities of these two weapons respectively. The skills can be cast individually or combined by dragging. Hirara has 2 stacks of [Crimson / Death] Energy. Casting a combo skill costs 1 stack of Energy."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Meisen-e",
+   "desc": "Hirara wields Meisen-e and treads upon the meisen to dash twice in the joystick direction."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Kaerazu",
+   "desc": "Hirara wields Kaerazu, scattering maple leaves that deal damage to enemies in a fan-shaped area. After a short delay, the leaves ignite, dealing higher damage. 1st + 2nd Combo Skill Infernal Torrent Hirara combines the power of Meisen-e and Kaerazu to summon crimson flames. She dashes in the joystick direction and deals AOE Damage in a circular area, immobilizing enemies hit. 2nd + 1st Combo Skill Falling Maple Hirara combines the power of Kaerazu and Meisen-e to plunge into the meisen, becoming untargetable and immobile. When the effect ends, she dashes once in the joystick direction."
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/hirara",
+ "updated": "2026-12-19T00:24:49Z"
+}

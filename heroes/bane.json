@@ -1,0 +1,274 @@
+{
+ "slug": "bane",
+ "name": "Bane",
+ "title": "Frozen King",
+ "roles": [
+  "Fighter",
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 52.2,
+ "pickRate": 0.41,
+ "banRate": 0.36,
+ "overview": "Bane is a side-lane pressure pick that turns skill casts into turret damage, then uses Sea Ink to stay on the map after trades other fighters would have to recall from. Pick him when your team can start fights without him and needs a lane that forces defenders away from Turtle, Lord, or mid pressure.",
+ "glance": {
+  "durability": 50,
+  "offense": 60,
+  "control": 40,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/bane.webp",
+  "banner": "images/banners/bane.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_7e4e74bb161da0f477cc0d1819fa39e6.png"
+ },
+ "build": {
+  "name": "EXP Physical Pressure",
+  "cost": 11340,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "endless-battle",
+    "name": "Endless Battle",
+    "icon": "images/items/endless-battle.webp"
+   },
+   {
+    "slug": "hunter-strike",
+    "name": "Hunter Strike",
+    "icon": "images/items/hunter-strike.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "master-assassin",
+    "name": "Master Assassin",
+    "icon": "images/talents/master-assassin.webp"
+   },
+   {
+    "slug": "killing-spree",
+    "name": "Killing Spree",
+    "icon": "images/talents/killing-spree.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Warrior Boots",
+    "over": "Tough Boots",
+    "note": "Use into physical EXP lanes when crowd control is light enough to skip Fortitude."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Hunter Strike",
+    "note": "Use when healing, shielding, or high-extra-HP fighters are surviving the first cannon and Shark Bite cycle."
+   },
+   {
+    "item": "Blade Of Despair",
+    "over": "Immortality",
+    "note": "Use when ahead and one more damage slot will end side-lane towers before the enemy can group."
+   },
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Immortality",
+    "note": "Use against mixed burst or magic pickoff attempts that hit before Sea Ink can recover the trade."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 4.8,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Lolita's durability and kit give them a strong matchup advantage against Bane throughout the game."
+   },
+   {
+    "slug": "nolan",
+    "name": "Nolan",
+    "delta": 2.0,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "ixia",
+    "name": "Ixia",
+    "delta": 1.9,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "helcurt",
+    "name": "Helcurt",
+    "delta": 1.7,
+    "role": "Assassin",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "hanzo",
+    "name": "Hanzo",
+    "delta": 1.7,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Bane performs well against these heroes. Consider picking Bane when you see them on the enemy team."
+   },
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 3.5,
+    "role": "Fighter",
+    "tier": "C",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.67",
+   "type": "ADJ",
+   "date": "Apr 22, 2026",
+   "summary": "We have revamped the art concept for the skill Ale so its new visual effects better fit Bane's background story. The skill has also been renamed to Sea Ink."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "NERF",
+   "date": "Nov 4, 2025",
+   "summary": "We've noticed that Bane's fully charged Skill 2 venom deals excessive damage in Magic builds and is difficult to counter. To address this, we've reduced its Magic Power Bonus when fully charged."
+  },
+  {
+   "patch": "2.1.18b",
+   "type": "ADJ",
+   "date": "Oct 24, 2025",
+   "summary": "We've noticed that Bane's fully charged Skill venom deals excessive damage in Magic builds and is difficult to counter. To address this, we've reduced its Magic Power Bonus when fully charged."
+  },
+  {
+   "patch": "2.1.18",
+   "type": "BUFF",
+   "date": "Sep 17, 2025",
+   "summary": "Bane has been too reliant on Gold to scale in the current patch. We've adjusted his damage curve, boosting his early and mid-game power while reducing his late-game strength."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "Increased his Jungling Speed and ability to fight Jungle Tanks."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Reduced the Mana Cost of some skills to match the purple Buff adjustment."
+  },
+  {
+   "patch": "1.7.82b",
+   "type": "ADJ",
+   "date": "Jun 4, 2023",
+   "summary": "Reduced how fast Bane could kill the Turtle in the early to mid game."
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "Bane's skill kit is more tailored toward a defensive counterattack style and he has a hard time breaching the enemy's formation, but his damage poses a greater threat to heroes with less HP. We hope the following adjustments will remedy this contradiction and boost his damage against front line heroes, and allow Bane to benefit more from a half offense, half defense build. We also made some adjustments to minimize the impact on pure damage builds."
+  },
+  {
+   "patch": "1.7.32c",
+   "type": "ADJ",
+   "date": "Nov 30, 2022",
+   "summary": "As a Fighter that deals massive damage, Bane can't support teammates when he's surrounded, so we're enhancing his control abilities."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Improved its early and mid-game damage and sustain."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "The frequent use of Physical equipment is wearing Bane down. It's time for a change."
+  },
+  {
+   "patch": "1.6.34",
+   "type": "ADJ",
+   "date": "Nov 25, 2021",
+   "summary": "We're tapping down Bane's Physical Damage in the early to mid game."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "We're handing Magic-build Banes the appropriate Skill 1 they've been missing. As a result, Bane's role has been changed to Fighter/Mage."
+  },
+  {
+   "patch": "1.5.78",
+   "type": "ADJ",
+   "date": "May 10, 2021",
+   "summary": "We've given Bane new battle and display effects, and also revamped his Passive to make it stack up to 2, while shrinking its area of effect to make him more balanced as a Fighter."
+  },
+  {
+   "patch": "1.5.62b",
+   "type": "ADJ",
+   "date": "Mar 24, 2021",
+   "summary": "We're overjoyed to see how popular magic equipment builds are for Bane. At the moment, though, it seems he's far stronger with magic equipment than physical equipment. In addition to resolving this, we've also fixed an issue with Bane's Skill 1 and Skill 2 cooldowns; from now on, his late-game cooldowns won't be reduced so much. We've made some adjustments in light of all this that we hope will make both physical and magic equipment builds viable for Bane."
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "Following extensive testing, we've finally decided Bane's ready for everyone to try out. In this round of adjustments, we retained and enhanced his high damage dealing characteristics, and slightly increased both his survivability and mobility. More importantly, we've made different Bane builds possible so that he can adjust to the ever-changing battlefield. You can continue to choose physical-focused equipment, and cast Skill 1 and enhanced Basic Attacks to poke from a safe distance, but now it's also possible to use new magic builds and get up close and personal, wiping out squishy enemies. You can even focus instead on building Bane's survivability, and shuttle across the battlefield as you please! As before, Bane can get seriously strong in the late game but must first push through the early game, in which he's relatively weak. Enemies can capitalize on this, and try to prevent him gaining equipment early on. Overall, we're hoping that Bane gets a warm reception from you all!"
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Ultimate Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/bane",
+ "updated": "2026-12-19T00:23:45Z"
+}

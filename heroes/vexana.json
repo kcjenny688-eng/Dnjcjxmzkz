@@ -1,0 +1,219 @@
+{
+ "slug": "vexana",
+ "name": "Vexana",
+ "title": "Shimmer of Hope",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.15,
+ "pickRate": 1.29,
+ "banRate": 1.0,
+ "overview": "Vexana is not a blind-pick mid. She is a punish mage that turns crowded fights and obvious movement into free damage. If your draft can start first or the map forces the enemy through narrow entrances, she feels oppressive; if you need her to create space alone, she looks slow and fake.",
+ "glance": {
+  "durability": 20,
+  "offense": 90,
+  "control": 50,
+  "difficulty": 10
+ },
+ "image": {
+  "portrait": "images/heroes/vexana.webp",
+  "banner": "images/banners/vexana.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_743edd1702084c4ed247908d698bca77.png"
+ },
+ "build": {
+  "name": "Mid Zone Control",
+  "cost": 12240,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "lightning-truncheon",
+    "name": "Lightning Truncheon",
+    "icon": "images/items/lightning-truncheon.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Magic Boots",
+    "over": "Arcane Boots",
+    "note": "Use when your team already has enough early damage and Vexana needs more frequent Deathly Grasp and Cursed Blast cycles."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Holy Crystal",
+    "note": "Use when one assassin or hard-engage combo can reach you before you cast, and a 2s untargetable window buys the space for Eternal Guard."
+   },
+   {
+    "item": "Immortality",
+    "over": "Holy Crystal",
+    "note": "Use in late Lord defense when a single death ends the game and your damage is already enough to punish grouped entries."
+   },
+   {
+    "item": "Blood Wings",
+    "over": "Holy Crystal",
+    "note": "Use against poke or a single burst that can kill Vexana before her second cast, when the Blood Wings shield buys the time."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 2.5,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": "Alice's durability and kit give them a strong matchup advantage against Vexana throughout the game."
+   },
+   {
+    "slug": "benedetta",
+    "name": "Benedetta",
+    "delta": 2.3,
+    "role": "Assassin/Fighter",
+    "tier": "B",
+    "note": "Benedetta's durability and kit give them a strong matchup advantage against Vexana throughout the game."
+   },
+   {
+    "slug": "marcel",
+    "name": "Marcel",
+    "delta": 2.1,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "x-borg",
+    "name": "X.Borg",
+    "delta": 1.9,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "X.Borg's durability and kit give them a strong matchup advantage against Vexana throughout the game."
+   },
+   {
+    "slug": "carmilla",
+    "name": "Carmilla",
+    "delta": 1.8,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Carmilla's durability and kit give them a strong matchup advantage against Vexana throughout the game."
+   },
+   {
+    "slug": "gloo",
+    "name": "Gloo",
+    "delta": 2.6,
+    "role": "Tank",
+    "tier": "A",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.61",
+   "type": "ADJ",
+   "date": "Mar 11, 2026",
+   "summary": "Adjusted the hero to align with Mage Attributes and Mana Cost adjustments."
+  },
+  {
+   "patch": "1.9.99a",
+   "type": "BUFF",
+   "date": "Aug 26, 2025",
+   "summary": "Optimized Mana Cost, increased the hit rate of Eternal Guard's first strike after Ultimate hits. Meanwhile, significantly enhanced the skill's damage capability and supplemented its attribute descriptions. Removed the sight-gaining ability by Skill 2, as it was deemed unreasonable."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "NERF",
+   "date": "Nov 5, 2024",
+   "summary": "Reduced the airborne duration."
+  },
+  {
+   "patch": "1.8.66",
+   "type": "ADJ",
+   "date": "Mar 13, 2024",
+   "summary": "Vexana is starting to show dominance in all Ranks, and we will be slightly reducing her late-game damage and Skill 1 hit rate."
+  },
+  {
+   "patch": "1.8.08",
+   "type": "ADJ",
+   "date": "Aug 8, 2023",
+   "summary": "Because of the long cooldown, Vexana can't use her skills and passive to quickly clear lanes in the early game, so we're adjusting the numbers of Deathly Grasp. To balance things out, we're tuning down the damage she gets from her Passive in the early game."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "Vexana has a very hard time against her foes without the aid of Eternal Guard. We hope the following changes will address this issue."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "We're strengthening Vexana's synergy with her Undead and addressing the Undead Knight's inability to inherit the Duchess's attributes."
+  },
+  {
+   "patch": "1.6.94b",
+   "type": "ADJ",
+   "date": "Jul 12, 2022",
+   "summary": "We're giving the Undead Knight a mobility boost while making his slashes pose a higher threat to high-HP enemies."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/vexana",
+ "updated": "2026-12-19T00:26:29Z"
+}

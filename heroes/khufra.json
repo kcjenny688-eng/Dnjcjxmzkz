@@ -1,0 +1,255 @@
+{
+ "slug": "khufra",
+ "name": "Khufra",
+ "title": "Desert Tyrant",
+ "roles": [
+  "Tank"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 55.83,
+ "pickRate": 0.41,
+ "banRate": 3.21,
+ "overview": "Khufra is not really a tank in the engage sense. He is an anti-mobility tool pretending to be a frontline, and the enemy draft decides whether he works. Against a dash-heavy carry he dismantles the game; against a poke comp he is an overpriced target dummy with slow cooldowns and nothing to do.",
+ "glance": {
+  "durability": 90,
+  "offense": 20,
+  "control": 100,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/khufra.webp",
+  "banner": "images/banners/khufra.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_2fe99f4001211d18b3d2b95d0d3dc395.png"
+ },
+ "build": {
+  "name": "Roam Anti-Dash Conceal",
+  "cost": 10680,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "thunder-belt",
+    "name": "Thunder Belt",
+    "icon": "images/items/thunder-belt.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "cursed-helmet",
+    "name": "Cursed Helmet",
+    "icon": "images/items/cursed-helmet.webp"
+   },
+   {
+    "slug": "chastise-pauldron",
+    "name": "Chastise Pauldron",
+    "icon": "images/items/chastise-pauldron.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "tank",
+   "name": "Emblem Tank Emblem",
+   "icon": "images/emblems/tank.webp"
+  },
+  "talents": [
+   {
+    "slug": "agility",
+    "name": "Agility",
+    "icon": "images/talents/agility.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Rapid Boots",
+    "over": "Tough Boots",
+    "note": "Use when the enemy has little crowd control: Rapid Boots give 55 Movement Speed, 12 HP Regen, and 35% Slow Reduction."
+   },
+   {
+    "item": "Radiant Armor",
+    "over": "Chastise Pauldron",
+    "note": "Use against repeated magic poke or burn: Holy Blessing adds Magic Defense for each magic hit, up to 6 stacks."
+   },
+   {
+    "item": "Antique Cuirass",
+    "over": "Cursed Helmet",
+    "note": "Use against skill-based physical assassins: Deter reduces the attacker's Physical Damage by 8% when a skill hits Khufra, up to 3 stacks."
+   },
+   {
+    "item": "Guardian Helmet",
+    "over": "Immortality",
+    "note": "Use when Khufra needs recovery between objective fights: Guardian Helmet gives 1800 HP and heals 2.5% Max HP per second after 5s out of combat."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "zhuxin",
+    "name": "Zhuxin",
+    "delta": 3.8,
+    "role": "Mage",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 3.2,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": "Alice's durability and kit give them a strong matchup advantage against Khufra throughout the game."
+   },
+   {
+    "slug": "marcel",
+    "name": "Marcel",
+    "delta": 3.1,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "minotaur",
+    "name": "Minotaur",
+    "delta": 2.9,
+    "role": "Tank/Support",
+    "tier": "S",
+    "note": "Minotaur's durability and kit give them a strong matchup advantage against Khufra throughout the game."
+   },
+   {
+    "slug": "estes",
+    "name": "Estes",
+    "delta": 2.5,
+    "role": "Support",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "kalea",
+    "name": "Kalea",
+    "delta": 2.4,
+    "role": "Support/Fighter",
+    "tier": "A",
+    "note": "Kalea's durability and kit give them a strong matchup advantage against Khufra throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "ADJ",
+   "date": "Dec 16, 2026",
+   "summary": "Changed the enhanced Basic Attack to be consumed immediately upon use instead of after dealing damage."
+  },
+  {
+   "patch": "2.2.16a",
+   "type": "ADJ",
+   "date": "Oct 14, 2026",
+   "summary": "B"
+  },
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Slightly increased Khufra's early-to-mid game damage."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "BUFF",
+   "date": "Dec 18, 2025",
+   "summary": "Improved Khufra's poke capability in the early to mid game."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "The new Resilience's effect on Arborne has impacted Khufra's combo (Skill 1 into Ultimate). To compensate, we've reduced the backswing of his Skill 1."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "NERF",
+   "date": "Nov 5, 2024",
+   "summary": "Reduced the airborne duration."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Increased base Defense to match the adjustments to defensive equipment."
+  },
+  {
+   "patch": "1.5.32",
+   "type": "ADJ",
+   "date": "Nov 24, 2020",
+   "summary": "Khufra's control ability is overly strong for opponents to counter, thus other Tank Heroes are less frequently used by players. Therefore, we've adjusted his overpowered control ability."
+  },
+  {
+   "patch": "1.5.24",
+   "type": "ADJ",
+   "date": "Oct 25, 2020",
+   "summary": "We've nerfed him in the early and middle game."
+  },
+  {
+   "patch": "1.4.94",
+   "type": "ADJ",
+   "date": "Jul 14, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.76",
+   "type": "ADJ",
+   "date": "May 12, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.28",
+   "type": "ADJ",
+   "date": "Nov 19, 2019",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/khufra",
+ "updated": "2026-12-19T00:25:21Z"
+}

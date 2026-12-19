@@ -1,0 +1,261 @@
+{
+ "slug": "martis",
+ "name": "Martis",
+ "title": "Ashura King",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 47.26,
+ "pickRate": 0.54,
+ "banRate": 0.41,
+ "overview": "Martis is not a hero you pick to start fights. He is a hero you pick to survive the first exchange and then collect the pieces. His second skill's control immunity is the entire identity: learn when to hold it and the rest of the kit clicks into place.",
+ "glance": {
+  "durability": 60,
+  "offense": 30,
+  "control": 50,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/martis.webp",
+  "banner": "images/banners/martis.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_cc8124b0eb6ca22d950b000744d69fbf.png"
+ },
+ "build": {
+  "name": "EXP Bruiser Default",
+  "cost": 10650,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "sky-piercer",
+    "name": "Sky Piercer",
+    "icon": "images/items/sky-piercer.webp"
+   },
+   {
+    "slug": "sea-halberd",
+    "name": "Sea Halberd",
+    "icon": "images/items/sea-halberd.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   },
+   {
+    "slug": "rose-gold-meteor",
+    "name": "Rose Gold Meteor",
+    "icon": "images/items/rose-gold-meteor.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "killing-spree",
+    "name": "Killing Spree",
+    "icon": "images/talents/killing-spree.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Tough Boots",
+    "over": "Rapid Boots",
+    "note": "Use when enemy crowd control is the main threat: Tough Boots cut crowd control and slow duration by 25% and add Magic Defense."
+   },
+   {
+    "item": "Antique Cuirass",
+    "over": "Rose Gold Meteor",
+    "note": "Use against repeated physical skill hits from fighters or assassins: Deter cuts their Physical Damage by 8% for each skill that hits Martis, up to 3 stacks."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Queens Wings",
+    "note": "Use when a burst hero can kill Martis after Mortal Coil ends: Frozen makes him untargetable for 2s."
+   },
+   {
+    "item": "Immortality",
+    "over": "Queens Wings",
+    "note": "Use in long fights where the enemy will focus Martis and a revive with a shield is worth more than Demonize and cooldown reduction."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "x-borg",
+    "name": "X.Borg",
+    "delta": 4.1,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "X.Borg's durability and kit give them a strong matchup advantage against Martis throughout the game."
+   },
+   {
+    "slug": "minsitthar",
+    "name": "Minsitthar",
+    "delta": 3.0,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Minsitthar's durability and kit give them a strong matchup advantage against Martis throughout the game."
+   },
+   {
+    "slug": "marcel",
+    "name": "Marcel",
+    "delta": 2.3,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "balmond",
+    "name": "Balmond",
+    "delta": 2.0,
+    "role": "Fighter",
+    "tier": "D",
+    "note": "Balmond's durability and kit give them a strong matchup advantage against Martis throughout the game."
+   },
+   {
+    "slug": "angela",
+    "name": "Angela",
+    "delta": 1.5,
+    "role": "Support",
+    "tier": "B",
+    "note": "Martis performs well against these heroes. Consider picking Martis when you see them on the enemy team."
+   },
+   {
+    "slug": "chip",
+    "name": "Chip",
+    "delta": 3.3,
+    "role": "Support/Tank",
+    "tier": "C",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.30",
+   "type": "BUFF",
+   "date": "Nov 4, 2025",
+   "summary": "Increased Martis's damage in the mid-to-late game."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "NERF",
+   "date": "Nov 5, 2024",
+   "summary": "Reduced the airborne duration."
+  },
+  {
+   "patch": "1.9.06",
+   "type": "ADJ",
+   "date": "Jul 31, 2024",
+   "summary": "Improved the experience of Martis' Ultimate when equipment or talent deal damage and kill the target."
+  },
+  {
+   "patch": "1.7.32c",
+   "type": "ADJ",
+   "date": "Nov 30, 2022",
+   "summary": "Martis is too overpowered, so we're slightly reducing the bonus from his passive."
+  },
+  {
+   "patch": "1.7.20b",
+   "type": "ADJ",
+   "date": "Oct 24, 2022",
+   "summary": "Slightly increased Martis' adaptability and ability to pull off consecutive reaps."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "Martis's dual blades are now infused with more power in the mid to late game."
+  },
+  {
+   "patch": "1.6.66b",
+   "type": "ADJ",
+   "date": "Mar 29, 2022",
+   "summary": "Skill 2 First Three Attacks' Base Damage"
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "We're shifting some of Martis's power around so he may have a smoother scaling throughout the game."
+  },
+  {
+   "patch": "1.6.34",
+   "type": "ADJ",
+   "date": "Nov 25, 2021",
+   "summary": "We're handing Martis a better tool to finish off his enemies."
+  },
+  {
+   "patch": "1.5.70",
+   "type": "ADJ",
+   "date": "Apr 12, 2021",
+   "summary": "It's been a while since we've heard from the Ashura King, but he's been working on his moves. He's now able to get close to and shut down the enemy much more frequently."
+  },
+  {
+   "patch": "1.5.16",
+   "type": "ADJ",
+   "date": "Sep 20, 2020",
+   "summary": "Skill 1 Base Damage"
+  },
+  {
+   "patch": "1.5.08",
+   "type": "ADJ",
+   "date": "Aug 25, 2020",
+   "summary": "Martis is relatively weak in the early game. We have reduced the cooldown of his Skill 1, which can trigger his Passive more frequently. We hope this can effectively buff him in the early game."
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.20",
+   "type": "ADJ",
+   "date": "Oct 15, 2019",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.3.90",
+   "type": "ADJ",
+   "date": "Jun 27, 2019",
+   "summary": "Optimized the display effects of his skills."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/martis",
+ "updated": "2026-12-19T00:25:45Z"
+}

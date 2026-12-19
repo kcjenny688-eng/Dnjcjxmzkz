@@ -1,0 +1,249 @@
+{
+ "slug": "suyou",
+ "name": "Suyou",
+ "title": "Mask of the Immortal",
+ "roles": [
+  "Assassin",
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.68,
+ "pickRate": 1.77,
+ "banRate": 3.76,
+ "overview": "Suyou is not a blind-pick assassin. He is a tempo jungler who turns one bad rotation into a dead backliner, then looks ordinary when draft asks him to front-to-back through peel, crowd control, and layered magic damage. Pick him for fast river fights and side-angle entries, not for slow siege.",
+ "glance": {
+  "durability": 60,
+  "offense": 60,
+  "control": 50,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/suyou.webp",
+  "banner": "images/banners/suyou.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_5e4ca70172332dde18bb1dc158ccc5c8.png"
+ },
+ "build": {
+  "name": "Jungle Bruiser Default",
+  "cost": 12150,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "hunter-strike",
+    "name": "Hunter Strike",
+    "icon": "images/items/hunter-strike.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Tough Boots",
+    "over": "Magic Boots",
+    "note": "Use against drafts with layered control: Fortitude cuts CC and slow duration by 25%, so the hold-cast entry is less likely to be stopped. You give up 10% cooldown reduction and 150 HP."
+   },
+   {
+    "item": "Warrior Boots",
+    "over": "Magic Boots",
+    "note": "Use when the first two jungle fights are mostly physical damage: Valor gives up to 20 Physical Defense. You give up 10% cooldown reduction and 150 HP."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Blade Of Despair",
+    "note": "Use against Harith, Yve, or Harley burst, which counter Suyou in our matchup data: Frozen makes him untargetable for 2s, but he cannot move or cast while frozen."
+   },
+   {
+    "item": "Brute Force Breastplate",
+    "over": "Blade Of Despair",
+    "note": "Use when Suyou must take repeated front-line contact before reaching the marksman or mage."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "joy",
+    "name": "Joy",
+    "delta": 1.7,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Across Suyou's matchups, Suyou is weakest once matches pass 16 minutes. Take the game long with Joy."
+   },
+   {
+    "slug": "harith",
+    "name": "Harith",
+    "delta": 1.6,
+    "role": "Mage",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "harley",
+    "name": "Harley",
+    "delta": 1.6,
+    "role": "Assassin/Mage",
+    "tier": "C",
+    "note": "Across Suyou's matchups, Suyou is weakest once matches pass 16 minutes. Take the game long with Harley."
+   },
+   {
+    "slug": "silvanna",
+    "name": "Silvanna",
+    "delta": 1.3,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Silvanna's durability and kit give them a strong matchup advantage against Suyou throughout the game."
+   },
+   {
+    "slug": "xavier",
+    "name": "Xavier",
+    "delta": 1.3,
+    "role": "Mage",
+    "tier": "A",
+    "note": "Suyou performs well against these heroes. Consider picking Suyou when you see them on the enemy team."
+   },
+   {
+    "slug": "natalia",
+    "name": "Natalia",
+    "delta": 2.3,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Across Suyou's matchups, Suyou is strongest in the early game. Control the tempo against Natalia before the game opens up."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "NERF",
+   "date": "Jun 17, 2026",
+   "summary": "Reduced the hero's early-to-mid-game damage output."
+  },
+  {
+   "patch": "2.1.47",
+   "type": "BUFF",
+   "date": "Jan 28, 2026",
+   "summary": "Improved the hero's skill casting flexibility in the mid to late game."
+  },
+  {
+   "patch": "2.1.30a",
+   "type": "BUFF",
+   "date": "Nov 27, 2025",
+   "summary": "Enhanced the hero's mobility and sustained combat capability in the mid to late game."
+  },
+  {
+   "patch": "1.9.64b",
+   "type": "NERF",
+   "date": "Apr 22, 2025",
+   "summary": "Suyou has become somewhat too versatile in the current patch. We aim to reduce Suyou's applicability in certain scenarios without diminishing the core experience of playing him."
+  },
+  {
+   "patch": "1.9.20e",
+   "type": "NERF",
+   "date": "Nov 12, 2024",
+   "summary": "Slightly increased his skill cooldowns while reducing his execution abilities."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "NEW",
+   "date": "Sep 18, 2024",
+   "summary": "Hero Feature: An exorcist from Zhu'an who has inherited the power of the Immortal Nuo. (Assassin/Fighter) This hero will be available on 09/21 (Server Time)."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Transient Immortal",
+   "desc": "[Tap-casting] any skill will grant Suyou more Movement Speed."
+  },
+  {
+   "label": "Passive",
+   "name": "Transient Immortal",
+   "desc": "[Hold-casting] any skill will grant Suyou more Reduction."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Blade Surge",
+   "desc": "[Tap] Suyou throws his weapon in the target direction, dealing damage to enemies in its path. Suyou then blinks to the weapon's location, catches it, and performs a slash in the opposite direction."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Blade Surge",
+   "desc": "[Hold] Suyou charges in the target direction, stops upon hitting an enemy and stuns the enemy in front when he stops."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Soul Sever",
+   "desc": "[Tap] Suyou deals damage to enemies in a fan-shaped area, dealing higher damage to enemies with lower HP."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Soul Sever",
+   "desc": "[Hold] Suyou channels the power of the Immortal to perform 3 cleaves in a fan-shaped area while recovering HP."
+  },
+  {
+   "label": "Skill 3",
+   "name": "Evil Queller",
+   "desc": "[Tap] Suyou glides backward and swings his weapon in the target direction, dealing damage to enemies in a rectangular area and on his path backward."
+  },
+  {
+   "label": "Skill 3",
+   "name": "Evil Queller",
+   "desc": "[Hold] Suyou shoots a deadly arrow in the target direction, dealing damage to the target hit. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/suyou",
+ "updated": "2026-12-19T00:26:22Z"
+}

@@ -1,0 +1,232 @@
+{
+ "slug": "phoveus",
+ "name": "Phoveus",
+ "title": "Chains of Sin",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.3,
+ "pickRate": 0.27,
+ "banRate": 1.13,
+ "overview": "Phoveus is not a gimmick counter that only exists to swat dashes. He is an EXP bruiser who turns short-range chaos into repeatable mark loops, but only when the draft gives him targets he can actually stay attached to. Blind him into poke, long-range control, or lanes he cannot touch and the whole kit turns into a slow walk with a big weapon.",
+ "glance": {
+  "durability": 60,
+  "offense": 80,
+  "control": 50,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/phoveus.webp",
+  "banner": "images/banners/phoveus.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_af21c0dd8b5308c27974bff900803a9a.png"
+ },
+ "build": {
+  "name": "EXP Sustain Default",
+  "cost": 11250,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   },
+   {
+    "slug": "oracle",
+    "name": "Oracle",
+    "icon": "images/items/oracle.webp"
+   },
+   {
+    "slug": "antique-cuirass",
+    "name": "Antique Cuirass",
+    "icon": "images/items/antique-cuirass.webp"
+   },
+   {
+    "slug": "athenas-shield",
+    "name": "Athena's Shield",
+    "icon": "images/items/athenas-shield.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "brave-smite",
+    "name": "Brave Smite",
+    "icon": "images/talents/brave-smite.webp"
+   }
+  ],
+  "spell": {
+   "slug": "vengeance",
+   "name": "Vengeance",
+   "icon": "images/spells/vengeance.webp"
+  },
+  "swaps": [
+   {
+    "item": "Dominance Ice",
+    "over": "Athenas Shield",
+    "note": "Use against physical-heavy drafts that rely on shields or HP regen, because Lifebane cuts both for nearby enemies."
+   },
+   {
+    "item": "Immortality",
+    "over": "Antique Cuirass",
+    "note": "Use when the enemy can kill you in the first contact and a revive keeps the mark loop alive."
+   },
+   {
+    "item": "Blade Armor",
+    "over": "Athenas Shield",
+    "note": "Use against drafts of physical Basic Attack and critical damage, with 80 Physical Defense and 20% Critical Damage Reduction."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "x-borg",
+    "name": "X.Borg",
+    "delta": 4.1,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "X.Borg's durability and kit give them a strong matchup advantage against Phoveus throughout the game."
+   },
+   {
+    "slug": "minsitthar",
+    "name": "Minsitthar",
+    "delta": 4.0,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Minsitthar's durability and kit give them a strong matchup advantage against Phoveus throughout the game."
+   },
+   {
+    "slug": "alpha",
+    "name": "Alpha",
+    "delta": 3.5,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Alpha's durability and kit give them a strong matchup advantage against Phoveus throughout the game."
+   },
+   {
+    "slug": "bane",
+    "name": "Bane",
+    "delta": 3.5,
+    "role": "Fighter/Mage",
+    "tier": "A",
+    "note": "Bane's durability and kit give them a strong matchup advantage against Phoveus throughout the game."
+   },
+   {
+    "slug": "esmeralda",
+    "name": "Esmeralda",
+    "delta": 3.4,
+    "role": "Tank/Mage",
+    "tier": "C",
+    "note": "Esmeralda's durability and kit give them a strong matchup advantage against Phoveus throughout the game."
+   },
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 3.4,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": "Alice's durability and kit give them a strong matchup advantage against Phoveus throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+  },
+  {
+   "patch": "2.1.88",
+   "type": "NERF",
+   "date": "Jun 17, 2026",
+   "summary": "Slightly reduced the hero's laning ability in the early game."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "BUFF",
+   "date": "Mar 11, 2026",
+   "summary": "Phoveus is strong in the early and mid game but struggles in the late game. We have increased his late-game potential."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "NERF",
+   "date": "Nov 5, 2024",
+   "summary": "Given Phoveus's strong performance in recent tournaments and Ranked matches, we've decided to slightly nerf his power during the laning phase."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "We're hoping he gets more time in battles."
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "We want Phoveus to have a better chance at hitting heroes after they use their mobility skills."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "Ultimate's cooldown increased, durability slightly reduced."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "We're further lowering Phoveus's control difficulty."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "We're lowering Phoveus's control difficulty but slightly restricting his performance in higher play."
+  },
+  {
+   "patch": "1.5.96",
+   "type": "ADJ",
+   "date": "Jul 19, 2021",
+   "summary": "We noticed that the battlefield changes limited Phoveus' power, so we have made some adjustments to help him deal more damage."
+  },
+  {
+   "patch": "1.5.78",
+   "type": "ADJ",
+   "date": "May 10, 2021",
+   "summary": "He punishes anyone who frequently uses Blink."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/phoveus",
+ "updated": "2026-12-19T00:26:11Z"
+}

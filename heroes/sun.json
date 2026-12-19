@@ -1,0 +1,226 @@
+{
+ "slug": "sun",
+ "name": "Sun",
+ "title": "Monkey King",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 53.22,
+ "pickRate": 1.65,
+ "banRate": 50.99,
+ "overview": "Sun is a fighter who wins games by making the map wider than the enemy draft can comfortably cover. He is not a blind EXP answer and he is not your cleanest 5v5 starter. Pick him when the enemy lacks fast clone clear, and when your team can turn side-lane pressure into a real objective lead.",
+ "glance": {
+  "durability": 50,
+  "offense": 50,
+  "control": 10,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/sun.webp",
+  "banner": "images/banners/sun.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_117b5cdcc13232157075ce7b7f6177e9.png"
+ },
+ "build": {
+  "name": "EXP Lane Default",
+  "cost": 10880,
+  "items": [
+   {
+    "slug": "swift-boots",
+    "name": "Swift Boots",
+    "icon": "images/items/swift-boots.webp"
+   },
+   {
+    "slug": "corrosion-scythe",
+    "name": "Corrosion Scythe",
+    "icon": "images/items/corrosion-scythe.webp"
+   },
+   {
+    "slug": "demon-hunter-sword",
+    "name": "Demon Hunter Sword",
+    "icon": "images/items/demon-hunter-sword.webp"
+   },
+   {
+    "slug": "golden-staff",
+    "name": "Golden Staff",
+    "icon": "images/items/golden-staff.webp"
+   },
+   {
+    "slug": "sea-halberd",
+    "name": "Sea Halberd",
+    "icon": "images/items/sea-halberd.webp"
+   },
+   {
+    "slug": "windtalker",
+    "name": "Windtalker",
+    "icon": "images/items/windtalker.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "master-assassin",
+    "name": "Master Assassin",
+    "icon": "images/talents/master-assassin.webp"
+   },
+   {
+    "slug": "killing-spree",
+    "name": "Killing Spree",
+    "icon": "images/talents/killing-spree.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Windtalker",
+    "note": "Use against magic burst that can reach you before the front line stabilizes."
+   },
+   {
+    "item": "Thunder Belt",
+    "over": "Windtalker",
+    "note": "Use when survivability and stickiness matter more than pure attack speed."
+   },
+   {
+    "item": "Blade Of Despair",
+    "over": "Sea Halberd",
+    "note": "Use when ahead and the enemy draft has no sustain or shield threats to punish."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "natan",
+    "name": "Natan",
+    "delta": 5.9,
+    "role": "Marksman",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "joy",
+    "name": "Joy",
+    "delta": 4.6,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "ruby",
+    "name": "Ruby",
+    "delta": 3.6,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "Fighter heroes with Lifesteal can counter Sun, however. For example, heroes like Ruby can steal a lot of HP by hitting Sun and his Dopplegangers."
+   },
+   {
+    "slug": "marcel",
+    "name": "Marcel",
+    "delta": 3.6,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "kimmy",
+    "name": "Kimmy",
+    "delta": 3.3,
+    "role": "Marksman/Mage",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "faramis",
+    "name": "Faramis",
+    "delta": 3.0,
+    "role": "Support/Mage",
+    "tier": "C",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "ADJ",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments. We've also balanced the strength of Tank Roam against standard EXP Lane playstyles."
+  },
+  {
+   "patch": "2.2.16",
+   "type": "ADJ",
+   "date": "Sep 16, 2026",
+   "summary": "We've noticed that roaming Sun takes too many resources away from his teammates, negatively affecting their experience. We've therefore made targeted adjustments to rein in his roaming build while minimizing the impact on his performance in other lanes."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "We aim to balance creep-clearing speeds across all Junglers. Currently, Sun's creep-clearing speed is a bit too slow."
+  },
+  {
+   "patch": "1.9.42e",
+   "type": "NERF",
+   "date": "Feb 13, 2025",
+   "summary": "Slightly nerfed Sun's combat capabilities in the mid-to-late game."
+  },
+  {
+   "patch": "1.9.42",
+   "type": "BUFF",
+   "date": "Dec 18, 2024",
+   "summary": "We've enhanced Sun's burst damage and crowd control to improve his ganking potential as a Jungler. We've also increased his early-game sustainability to strengthen his ability to farm in the EXP Lane. However, we're reducing his sustained damage output to maintain balance."
+  },
+  {
+   "patch": "1.8.56",
+   "type": "ADJ",
+   "date": "Jan 31, 2024",
+   "summary": "A full upgrade to Monkey King's! With new special effects"
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "The new equipment made Sun too powerful, so we're slightly nerfing his burst potential."
+  },
+  {
+   "patch": "1.6.10",
+   "type": "ADJ",
+   "date": "Aug 23, 2021",
+   "summary": "Sun can constantly harass his enemies with his Doppelgangers, so naturally the enemies should be able to gain rewards for killing the Doppelgangers. But the current rewards may be a bit too high, so we made some adjustments."
+  },
+  {
+   "patch": "1.5.96",
+   "type": "ADJ",
+   "date": "Jul 19, 2021",
+   "summary": "Sun summoned his Doppelgangers too frequently after the previous adjustments."
+  },
+  {
+   "patch": "1.5.88",
+   "type": "ADJ",
+   "date": "Jun 14, 2021",
+   "summary": "We've also added a Blink skill that performs in essentially the same way as Endless Variety. This allows Sun to confuse the enemy and escape from battle. We've also improved Instantaneous Move's damage, making it inflict AOE damage instead, to strengthen Sun's Burst ability and his capability of clearing minion waves. We hope that these changes will make Sun \"the Monkey King\" of the Land of Dawn once more."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/sun",
+ "updated": "2026-12-19T00:26:20Z"
+}

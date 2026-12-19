@@ -1,0 +1,267 @@
+{
+ "slug": "lapu-lapu",
+ "name": "Lapu-Lapu",
+ "title": "Courageous Blade",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 48.74,
+ "pickRate": 0.38,
+ "banRate": 0.32,
+ "overview": "Lapu-Lapu is not really a fighter. He is a 10-second transformation with eight minutes of setup, and his entire kit is a ramp toward that window. If your draft lets him reach it, he wins the game; if it doesn't, he throws boomerangs and loses.",
+ "glance": {
+  "durability": 80,
+  "offense": 40,
+  "control": 40,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/lapu-lapu.webp",
+  "banner": "images/banners/lapu-lapu.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_28036c4584c914c5aad4d2feeafb2452.png"
+ },
+ "build": {
+  "name": "EXP Sustain Default",
+  "cost": 10950,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "hunter-strike",
+    "name": "Hunter Strike",
+    "icon": "images/items/hunter-strike.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "oracle",
+    "name": "Oracle",
+    "icon": "images/items/oracle.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "brave-smite",
+    "name": "Brave Smite",
+    "icon": "images/talents/brave-smite.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Warrior Boots",
+    "over": "Tough Boots",
+    "note": "Use into physical EXP lanes when the enemy control chain is light enough to skip Fortitude."
+   },
+   {
+    "item": "Athenas Shield",
+    "over": "Oracle",
+    "note": "Use when burst magic can remove you before Queen's Wings and Bravery Blessing can stabilize the entry."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Dominance Ice",
+    "note": "Use when your team needs damage-applied Lifebane into high-HP sustain targets instead of a defensive aura."
+   },
+   {
+    "item": "Chastise Pauldron",
+    "over": "Oracle",
+    "note": "Use when an attack-speed carry must hit you to reach your back line. Chastise cuts its Attack Speed and cap to 80% for 2s."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "esmeralda",
+    "name": "Esmeralda",
+    "delta": 3.4,
+    "role": "Tank/Mage",
+    "tier": "C",
+    "note": "Esmeralda's durability and kit give them a strong matchup advantage against Lapu-Lapu throughout the game."
+   },
+   {
+    "slug": "harith",
+    "name": "Harith",
+    "delta": 2.4,
+    "role": "Mage",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "claude",
+    "name": "Claude",
+    "delta": 2.1,
+    "role": "Marksman",
+    "tier": "C",
+    "note": "Across Lapu-Lapu's matchups, Lapu-Lapu is weakest once matches pass 16 minutes. Take the game long with Claude."
+   },
+   {
+    "slug": "lunox",
+    "name": "Lunox",
+    "delta": 1.9,
+    "role": "Mage",
+    "tier": "A",
+    "note": "Across Lapu-Lapu's matchups, Lapu-Lapu is weakest once matches pass 16 minutes. Take the game long with Lunox."
+   },
+   {
+    "slug": "beatrix",
+    "name": "Beatrix",
+    "delta": 1.9,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Across Lapu-Lapu's matchups, Lapu-Lapu is weakest once matches pass 16 minutes. Take the game long with Beatrix."
+   },
+   {
+    "slug": "suyou",
+    "name": "Suyou",
+    "delta": 1.7,
+    "role": "Assassin/Fighter",
+    "tier": "B",
+    "note": "Across Lapu-Lapu's matchups, Lapu-Lapu is weakest once matches pass 16 minutes. Take the game long with Suyou."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+  },
+  {
+   "patch": "2.1.40a",
+   "type": "NERF",
+   "date": "Dec 31, 2025",
+   "summary": "Lapu-Lapu becomes extremely powerful after activating his Ultimate. This adjustment aims to preserve this highlight experience while reducing the frequency of his Ultimate."
+  },
+  {
+   "patch": "1.9.91",
+   "type": "NERF",
+   "date": "Jul 2, 2025",
+   "summary": "Reduced Lapu-Lapu's sustained damage absorption during team fights."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "Enhanced his durability in teamfights and sustained combat capability."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "BUFF",
+   "date": "Nov 5, 2024",
+   "summary": "As a Fighter, Lapu-Lapu's Skill 1 and Skill 2 have relatively long cooldowns. We aim to reduce his vulnerable period."
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "Slightly tuned down Lapu-Lapu's survivability in teamfights with lots of enemies."
+  },
+  {
+   "patch": "1.7.58",
+   "type": "ADJ",
+   "date": "Feb 14, 2023",
+   "summary": "Not only is Lapu-Lapu exceptional in teamfights, he puts too much pressure on opponents in lane, so we are slightly nerfing his damage."
+  },
+  {
+   "patch": "1.7.32c",
+   "type": "ADJ",
+   "date": "Nov 30, 2022",
+   "summary": "In most situations, Lapu-Lapu lacked mobility. The slow from his Skill 1 was not enough, so we removed this effect. We greatly enhanced his Bravery Blessing generation during his Ultimate for better mobility."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "A balanced boost to Lapu-Lapu's overall performance to make him more competitive against other fighters."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Enhance the damage of Lapu-Lapu's Ultimate so he can dish out more damage in teamfights."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "We're infusing more power into Lapu-Lapu's heavy sword to help the Bravest Fighter burst down his enemies in battle."
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "Slightly reduced Lapu-Lapu's damage."
+  },
+  {
+   "patch": "1.5.46",
+   "type": "ADJ",
+   "date": "Jan 12, 2021",
+   "summary": "We've optimized the last phase of Lapu-Lapu's Ultimate, since its area of effect appeared to be unidentifiable to both sides. Accordingly, we've weakened his survivability and maintained his high damage output, in order to balance out the influence of the former adjustment, which means a bigger challenge for him to enter the battlefield at good timing."
+  },
+  {
+   "patch": "1.5.32",
+   "type": "ADJ",
+   "date": "Nov 24, 2020",
+   "summary": "We've optimized the skill casting and performance."
+  },
+  {
+   "patch": "1.5.24b",
+   "type": "ADJ",
+   "date": "Nov 5, 2020",
+   "summary": "Slightly enhanced his combat ability in the late game."
+  },
+  {
+   "patch": "1.4.20",
+   "type": "ADJ",
+   "date": "Oct 15, 2019",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/lapu-lapu",
+ "updated": "2026-12-19T00:25:25Z"
+}

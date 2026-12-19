@@ -1,0 +1,232 @@
+{
+ "slug": "lunox",
+ "name": "Lunox",
+ "title": "Twilight Goddess",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 52.23,
+ "pickRate": 0.64,
+ "banRate": 1.8,
+ "overview": "Lunox is not a general-purpose mid mage. She is a short-range answer to drafts that must walk into her, and she only looks broken when the enemy gives her time to load the correct form before the fight starts.",
+ "glance": {
+  "durability": 30,
+  "offense": 90,
+  "control": 20,
+  "difficulty": 90
+ },
+ "image": {
+  "portrait": "images/heroes/lunox.webp",
+  "banner": "images/banners/lunox.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_e162688afdcaf3f6498af30badfe31c5.png"
+ },
+ "build": {
+  "name": "Mid Default Penetration",
+  "cost": 11440,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "sky-piercer",
+    "name": "Sky Piercer",
+    "icon": "images/items/sky-piercer.webp"
+   },
+   {
+    "slug": "genius-wand",
+    "name": "Genius Wand",
+    "icon": "images/items/genius-wand.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Winter Crown",
+    "over": "Wishing Lantern",
+    "note": "Use against Saber, Argus, Fredrinn, or Guinevere, the strongest counters of Lunox in our data. Frozen gives a second untargetable window after Brilliance ends."
+   },
+   {
+    "item": "Glowing Wand",
+    "over": "Genius Wand",
+    "note": "Use against heroes with shields or HP Regen. Lifebane cuts Shield and HP Regen effects on a target to 60% for 3s."
+   },
+   {
+    "item": "Immortality",
+    "over": "Wishing Lantern",
+    "note": "Use when enemy burst kills Lunox before Brilliance or Darkening is ready. Immortal revives her after 2.5s with a shield."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "saber",
+    "name": "Saber",
+    "delta": 3.3,
+    "role": "Assassin",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "argus",
+    "name": "Argus",
+    "delta": 2.6,
+    "role": "Fighter",
+    "tier": "S",
+    "note": "Argus's durability and kit give them a strong matchup advantage against Lunox throughout the game."
+   },
+   {
+    "slug": "fredrinn",
+    "name": "Fredrinn",
+    "delta": 2.5,
+    "role": "Tank/Fighter",
+    "tier": "A",
+    "note": "Fredrinn's durability and kit give them a strong matchup advantage against Lunox throughout the game."
+   },
+   {
+    "slug": "granger",
+    "name": "Granger",
+    "delta": 2.3,
+    "role": "Marksman",
+    "tier": "D",
+    "note": null
+   },
+   {
+    "slug": "kalea",
+    "name": "Kalea",
+    "delta": 2.1,
+    "role": "Support/Fighter",
+    "tier": "A",
+    "note": "Kalea's sustain and durability allow them to outlast Lunox's burst combos and win extended trades."
+   },
+   {
+    "slug": "guinevere",
+    "name": "Guinevere",
+    "delta": 1.8,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Guinevere's durability and kit give them a strong matchup advantage against Lunox throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.23",
+   "type": "BUFF",
+   "date": "Nov 11, 2026",
+   "summary": "Lunox's Passive had little impact until the late game, and few equipment options worked well with its stat conversion. We've adjusted it accordingly. We've also increased the early-game damage of Lunox's Skill 2 and improved the control feel of her Ultimate. These changes aim to ensure she has enough damage output in the early-to-mid game."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "ADJ",
+   "date": "Mar 11, 2026",
+   "summary": "Adjusted the hero to align with Mage Attributes adjustments."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "ADJ",
+   "date": "Jun 18, 2025",
+   "summary": "Currently, Lunox cannot quickly switch to Order state and cast her Ultimate while Power of Chaos is enhanced. We want to enrich her combo options by allowing her to end the Chaos state early and switch to Order state to cast her Ultimate when needed."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "To prevent the new effect of the Temporal Reign talent from having too much of an impact on Lunox, we adjusted the cooldown of Skill 1 under Chaos form when enhanced by the Ultimate."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Passive Conversion Ratio Between Magic Penetration and Spell Vamp"
+  },
+  {
+   "patch": "1.8.56",
+   "type": "ADJ",
+   "date": "Jan 31, 2024",
+   "summary": "Lunox has been dominating the Jungle since the previous adjustments, so we're nerfing her a bit for balance. Besides, she's using her Ultimate too often because of the Cooldown Reduction."
+  },
+  {
+   "patch": "1.6.94",
+   "type": "ADJ",
+   "date": "Jun 28, 2022",
+   "summary": "We're awakening Lunox's cosmic powers to help her better counter high HP enemies in this new meta."
+  },
+  {
+   "patch": "1.5.96",
+   "type": "ADJ",
+   "date": "Jul 19, 2021",
+   "summary": "As the most strengthened hero in the last update, Lunox' Passive seemed too efficient."
+  },
+  {
+   "patch": "1.5.88",
+   "type": "ADJ",
+   "date": "Jun 14, 2021",
+   "summary": "Lunox just came back from a bizarre adventure in the jungle."
+  },
+  {
+   "patch": "1.5.38",
+   "type": "ADJ",
+   "date": "Dec 15, 2020",
+   "summary": "Recently. Lunox's performance has exceeded our expectations in Ranked Mode and tournaments, with high damage output even as a Roamer. We've made Announcement adjustments to further connect her damage output with farming and enable her to jungle more efficiently."
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Skill 2 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/lunox",
+ "updated": "2026-12-19T00:25:37Z"
+}

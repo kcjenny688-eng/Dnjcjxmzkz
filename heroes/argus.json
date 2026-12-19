@@ -1,0 +1,273 @@
+{
+ "slug": "argus",
+ "name": "Argus",
+ "title": "Dark Angel",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 57.09,
+ "pickRate": 0.64,
+ "banRate": 1.42,
+ "overview": "Argus is an EXP lane fighter who wins by turning one committed target into health, tempo, and turret pressure. He is pickable when the enemy must fight him in melee range. He becomes a liability when the draft can kite, suppress, or waste his transformation without giving him something meaningful to hit.",
+ "glance": {
+  "durability": 70,
+  "offense": 50,
+  "control": 50,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/argus.webp",
+  "banner": "images/banners/argus.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_0bd96658e5b8ec578226ea1622bd7231.png"
+ },
+ "build": {
+  "name": "EXP Crit Default",
+  "cost": 11270,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "corrosion-scythe",
+    "name": "Corrosion Scythe",
+    "icon": "images/items/corrosion-scythe.webp"
+   },
+   {
+    "slug": "windtalker",
+    "name": "Windtalker",
+    "icon": "images/items/windtalker.webp"
+   },
+   {
+    "slug": "berserkers-fury",
+    "name": "Berserker's Fury",
+    "icon": "images/items/berserkers-fury.webp"
+   },
+   {
+    "slug": "demon-hunter-sword",
+    "name": "Demon Hunter Sword",
+    "icon": "images/items/demon-hunter-sword.webp"
+   },
+   {
+    "slug": "sea-halberd",
+    "name": "Sea Halberd",
+    "icon": "images/items/sea-halberd.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "marksman",
+   "name": "Emblem Marksman Emblem",
+   "icon": "images/emblems/marksman.webp"
+  },
+  "talents": [
+   {
+    "slug": "fatal",
+    "name": "Fatal",
+    "icon": "images/talents/fatal.webp"
+   },
+   {
+    "slug": "master-assassin",
+    "name": "Master Assassin",
+    "icon": "images/talents/master-assassin.webp"
+   },
+   {
+    "slug": "war-cry",
+    "name": "War Cry",
+    "icon": "images/talents/war-cry.webp"
+   }
+  ],
+  "spell": {
+   "slug": "petrify",
+   "name": "Petrify",
+   "icon": "images/spells/petrify.webp"
+  },
+  "swaps": [
+   {
+    "item": "Great Dragon Spear",
+    "over": "Sea Halberd",
+    "note": "Use when the enemy team has little healing or shielding. Great Dragon Spear adds Crit Chance, cooldown reduction, and a 30% Movement Speed burst after Eternal Evil."
+   },
+   {
+    "item": "Malefic Roar",
+    "over": "Sea Halberd",
+    "note": "Use into durable counters such as Barats, Uranus, or Terizla when anti-heal is not the problem. Armor Buster adds 30% Physical Penetration."
+   },
+   {
+    "item": "Immortality",
+    "over": "Sea Halberd",
+    "note": "Use when the enemy can still kill Argus after Eternal Evil is on cooldown. Immortality revives you once every 210s."
+   },
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Sea Halberd",
+    "note": "Use against a magic burst mage or jungler that reaches Argus. It adds Hybrid Defense and a shield when HP falls below 30%."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "barats",
+    "name": "Barats",
+    "delta": 3.3,
+    "role": "Tank/Fighter",
+    "tier": "A",
+    "note": "Across Argus's matchups, Argus is weakest in the early game. Apply pressure with Barats before Argus can scale."
+   },
+   {
+    "slug": "terizla",
+    "name": "Terizla",
+    "delta": 3.3,
+    "role": "Fighter/Tank",
+    "tier": "B",
+    "note": "Across Argus's matchups, Argus is weakest in the early game. Apply pressure with Terizla before Argus can scale."
+   },
+   {
+    "slug": "baxia",
+    "name": "Baxia",
+    "delta": 3.1,
+    "role": "Tank",
+    "tier": "D",
+    "note": "Baxia's durability and kit give them a strong matchup advantage against Argus throughout the game."
+   },
+   {
+    "slug": "uranus",
+    "name": "Uranus",
+    "delta": 2.7,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Across Argus's matchups, Argus is weakest in the early game. Apply pressure with Uranus before Argus can scale."
+   },
+   {
+    "slug": "dori",
+    "name": "Dori",
+    "delta": 2.3,
+    "role": "Mage",
+    "tier": "D",
+    "note": "Across Argus's matchups, Argus is weakest in the early game. Apply pressure with Dori before Argus can scale."
+   },
+   {
+    "slug": "lapu-lapu",
+    "name": "Lapu-Lapu",
+    "delta": 2.3,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Across Argus's matchups, Argus is weakest in the early game. Apply pressure with Lapu-Lapu before Argus can scale."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+  },
+  {
+   "patch": "2.2.16",
+   "type": "BUFF",
+   "date": "Sep 16, 2026",
+   "summary": "Based on your feedback, we've decided to make another round of balance adjustments and gameplay improvements to Argus. Argus can now trigger Demonic Slash more often and stun enemies with Skill 2. The increased Ultimate damage helps him counterattack or secure kills."
+  },
+  {
+   "patch": "2.1.90",
+   "type": "BUFF",
+   "date": "Jul 2, 2026",
+   "summary": "We've decided to improve Argus's early-to-mid game combat and laning capabilities. The mighty \"Fallen Angel\" shouldn't be limited to the late game."
+  },
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighter, and enhanced his combat capability in the early-to-mid game for smoother power scaling. We've also given his Ultimate a guaranteed effect."
+  },
+  {
+   "patch": "1.9.64",
+   "type": "BUFF",
+   "date": "Mar 18, 2025",
+   "summary": "We aim to give Argus more flexibility in utilizing his Ultimate."
+  },
+  {
+   "patch": "1.9.42",
+   "type": "BUFF",
+   "date": "Dec 18, 2024",
+   "summary": "Argus has an exceptionally high win rate in high-rank matches, mainly due to his strong 1v1 potential and corresponding split-pushing and base-taking abilities after getting core items. However, his weak early-to-mid game laning phase and awkward positioning in teamfights contradict his theme as as a powerful Fallen Angel wielding the Meteoric Sword. Therefore, we've given Argus a new Ultimate that can turn the tide in teamfights, and strengthened his early-to-mid game laning phase, while reducing his skill damage and spit-pushing power accordingly."
+  },
+  {
+   "patch": "1.8.66",
+   "type": "ADJ",
+   "date": "Mar 13, 2024",
+   "summary": "As a Basic Attack Fighter with no skill to boost his Attack Speed, Argus needs more Attack now that Attack Speed equipment has been nerfed."
+  },
+  {
+   "patch": "1.8.56",
+   "type": "ADJ",
+   "date": "Jan 31, 2024",
+   "summary": "Heroes on the EXP Lane wearing the War Axe and Brute Force Breastplate have all grown in power, so we've decided to buff Argus's power in the early-game to make him more viable."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "Experimental Adjustments: Argus's current gameplay is a bit too bland. His Ultimate seems to be both offensive and defensive, but in fact, it's difficult to achieve the desired effect. The Curse Damage of Meteoric Sword constitutes a lot of his strength, but it doesn't match his style of spamming Basic Attack. So we decided to redesign Argus's skill set and combat experience. As well as his early to mid game laning ability."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "Burst damage and lane clearing ability slightly increased."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "We want to boost Argus's mobility through this adjustment."
+  },
+  {
+   "patch": "1.5.88",
+   "type": "ADJ",
+   "date": "Jun 14, 2021",
+   "summary": "Argus sacrificed part of his power. He's now one step closer to either immortality or death."
+  },
+  {
+   "patch": "1.5.78",
+   "type": "ADJ",
+   "date": "May 10, 2021",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.5.70",
+   "type": "ADJ",
+   "date": "Apr 12, 2021",
+   "summary": "Having listened to your opinions, we've focused on improving the experience of using his enhanced Basic Attacks, optimizing how they feel to use and the damage they deal. In the interests of balance, we'll be reducing his Physical Attack somewhat."
+  },
+  {
+   "patch": "1.5.62b",
+   "type": "ADJ",
+   "date": "Mar 24, 2021",
+   "summary": "Argus' performance in the Official Server has fallen far from what we had hoped for. To tackle this, we've decided to buff his Passive and Skill 2, bringing a balanced level of strength back to the Dark Angel."
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "Argus is a standard close-range, physical DPS Fighter. With this revamp, we hope to make it possible for Argus to keep on chasing down the enemy and bringing the pain! We feel that Argus' skills are pretty good as they are, and so haven't changed them a whole lot making just a few minor changes instead. His art assets have been completely reworked, however. Insert Brief Intro Here"
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Skill 2 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/argus",
+ "updated": "2026-12-19T00:23:39Z"
+}

@@ -1,0 +1,191 @@
+{
+ "slug": "zilong",
+ "name": "Zilong",
+ "title": "Spear of Dragon",
+ "roles": [
+  "Fighter",
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 45.91,
+ "pickRate": 0.89,
+ "banRate": 0.68,
+ "overview": "Zilong is not a teamfighter. He is a 1v1 duelist with legs fast enough to farm two lanes at once, and the best Zilong games are the ones where his team never needed him to stand in the middle of a fight. After the patch 2.1.40 (patch notes) buff that stapled flat damage onto his passive and let skills count toward Dragon Flurry stacks, his early and mid-game damage is real. What did not change is his defense: cloth armor in every sense, with the base stats to prove it.",
+ "glance": {
+  "durability": 20,
+  "offense": 50,
+  "control": 60,
+  "difficulty": 10
+ },
+ "image": {
+  "portrait": "images/heroes/zilong.webp",
+  "banner": "images/banners/zilong.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_9db57da4f0daef6d432676e4f19101ed.png"
+ },
+ "build": {
+  "name": "EXP Pickoff Default",
+  "cost": 10680,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "corrosion-scythe",
+    "name": "Corrosion Scythe",
+    "icon": "images/items/corrosion-scythe.webp"
+   },
+   {
+    "slug": "windtalker",
+    "name": "Windtalker",
+    "icon": "images/items/windtalker.webp"
+   },
+   {
+    "slug": "berserkers-fury",
+    "name": "Berserker's Fury",
+    "icon": "images/items/berserkers-fury.webp"
+   },
+   {
+    "slug": "great-dragon-spear",
+    "name": "Great Dragon Spear",
+    "icon": "images/items/great-dragon-spear.webp"
+   },
+   {
+    "slug": "sky-piercer",
+    "name": "Sky Piercer",
+    "icon": "images/items/sky-piercer.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "fatal",
+    "name": "Fatal",
+    "icon": "images/talents/fatal.webp"
+   },
+   {
+    "slug": "master-assassin",
+    "name": "Master Assassin",
+    "icon": "images/talents/master-assassin.webp"
+   },
+   {
+    "slug": "killing-spree",
+    "name": "Killing Spree",
+    "icon": "images/talents/killing-spree.webp"
+   }
+  ],
+  "spell": {
+   "slug": "inspire",
+   "name": "Inspire",
+   "icon": "images/spells/inspire.webp"
+  },
+  "swaps": [
+   {
+    "item": "Tough Boots",
+    "over": "Rapid Boots",
+    "note": "Use against magic lane pressure or chain control that can stop Zilong before Supreme Warrior creates space."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Sky Piercer",
+    "note": "Use when healing, shields, or high-extra-HP frontliners keep the first target alive through the pickoff."
+   },
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Sky Piercer",
+    "note": "Use against magic burst that can delete Zilong after he commits with Spear Strike."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "atlas",
+    "name": "Atlas",
+    "delta": 2.6,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Atlas's crowd control can lock down Zilong's mobility, shutting down engages before they start."
+   },
+   {
+    "slug": "lapu-lapu",
+    "name": "Lapu-Lapu",
+    "delta": 2.6,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Lapu-Lapu's durability and kit give them a strong matchup advantage against Zilong throughout the game."
+   },
+   {
+    "slug": "khufra",
+    "name": "Khufra",
+    "delta": 2.4,
+    "role": "Tank",
+    "tier": "S",
+    "note": "Khufra's crowd control can lock down Zilong's mobility, shutting down engages before they start."
+   },
+   {
+    "slug": "karina",
+    "name": "Karina",
+    "delta": 2.4,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "johnson",
+    "name": "Johnson",
+    "delta": 2.4,
+    "role": "Tank/Support",
+    "tier": "B",
+    "note": "Johnson's crowd control can lock down Zilong's mobility, shutting down engages before they start."
+   },
+   {
+    "slug": "lukas",
+    "name": "Lukas",
+    "delta": 2.3,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Lukas's durability and kit give them a strong matchup advantage against Zilong throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "BUFF",
+   "date": "Dec 18, 2025",
+   "summary": "Improved Zilong's early and mid game combat ability."
+  },
+  {
+   "patch": "1.9.42",
+   "type": "BUFF",
+   "date": "Dec 18, 2024",
+   "summary": "We've improved Zilong's early and mid-game combat ability, making it easier to reset his Skill 2. We've also slightly reduced the Attack Speed of his Ultimate for balance."
+  },
+  {
+   "patch": "1.8.08",
+   "type": "ADJ",
+   "date": "Aug 8, 2023",
+   "summary": "We're increasing Zilong's laning ability slightly in the early game."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/zilong",
+ "updated": "2026-12-19T00:26:38Z"
+}

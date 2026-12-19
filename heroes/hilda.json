@@ -1,0 +1,268 @@
+{
+ "slug": "hilda",
+ "name": "Hilda",
+ "title": "Power of Megalith",
+ "roles": [
+  "Fighter",
+  "Tank"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 50.86,
+ "pickRate": 0.57,
+ "banRate": 15.45,
+ "overview": "Hilda is not a tank in the Tigreal sense and not a damage roamer in the Popol sense. She is a bush-positioning mark builder whose ultimate turns into an execute only after the map gives her the free real estate to stack it. Pick her when the map has bushes that matter; bench her when the game happens on open river.",
+ "glance": {
+  "durability": 90,
+  "offense": 40,
+  "control": 40,
+  "difficulty": 10
+ },
+ "image": {
+  "portrait": "images/heroes/hilda.webp",
+  "banner": "images/banners/hilda.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_acd700708dc515f5c63a08f8835a9941.png"
+ },
+ "build": {
+  "name": "Roam Invade Dire Hit",
+  "cost": 11010,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "thunder-belt",
+    "name": "Thunder Belt",
+    "icon": "images/items/thunder-belt.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "oracle",
+    "name": "Oracle",
+    "icon": "images/items/oracle.webp"
+   },
+   {
+    "slug": "chastise-pauldron",
+    "name": "Chastise Pauldron",
+    "icon": "images/items/chastise-pauldron.webp"
+   },
+   {
+    "slug": "guardian-helmet",
+    "name": "Guardian Helmet",
+    "icon": "images/items/guardian-helmet.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "tank",
+   "name": "Emblem Tank Emblem",
+   "icon": "images/emblems/tank.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "revitalize",
+   "name": "Revitalize",
+   "icon": "images/spells/revitalize.webp"
+  },
+  "swaps": [
+   {
+    "item": "Immortality",
+    "over": "Guardian Helmet",
+    "note": "Use in late teamfights when Hilda must dive first and the team needs a second life. Immortal revives her 2.5s after death with a shield."
+   },
+   {
+    "item": "Radiant Armor",
+    "over": "Chastise Pauldron",
+    "note": "Use against sustained magic poke or burn damage that keeps tagging Hilda. Holy Blessing adds Magic Defense with each magic hit."
+   },
+   {
+    "item": "Antique Cuirass",
+    "over": "Chastise Pauldron",
+    "note": "Use when the enemy threat is physical skill damage and not a basic-attack carry. Deter lowers the Physical Damage of an attacker that hits Hilda with a skill."
+   },
+   {
+    "item": "Tough Boots",
+    "over": "Rapid Boots",
+    "note": "Use when Atlas, Khufra, or other heavy crowd control is in the enemy draft. Our matchup data lists both as counters of Hilda."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "esmeralda",
+    "name": "Esmeralda",
+    "delta": 2.6,
+    "role": "Tank/Mage",
+    "tier": "C",
+    "note": "Across Hilda's matchups, Hilda is weakest in the early game. Apply pressure with Esmeralda before Hilda can scale."
+   },
+   {
+    "slug": "karrie",
+    "name": "Karrie",
+    "delta": 2.6,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Across Hilda's matchups, Hilda is weakest in the early game. Apply pressure with Karrie before Hilda can scale."
+   },
+   {
+    "slug": "lunox",
+    "name": "Lunox",
+    "delta": 2.3,
+    "role": "Mage",
+    "tier": "A",
+    "note": "Across Hilda's matchups, Hilda is weakest in the early game. Apply pressure with Lunox before Hilda can scale."
+   },
+   {
+    "slug": "atlas",
+    "name": "Atlas",
+    "delta": 2.2,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Across Hilda's matchups, Hilda is weakest in the early game. Apply pressure with Atlas before Hilda can scale."
+   },
+   {
+    "slug": "estes",
+    "name": "Estes",
+    "delta": 2.1,
+    "role": "Support",
+    "tier": "A",
+    "note": "Across Hilda's matchups, Hilda is weakest in the early game. Apply pressure with Estes before Hilda can scale."
+   },
+   {
+    "slug": "carmilla",
+    "name": "Carmilla",
+    "delta": 2.0,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Across Hilda's matchups, Hilda is weakest in the early game. Apply pressure with Carmilla before Hilda can scale."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "NERF",
+   "date": "Jun 17, 2026",
+   "summary": "Reduced the hero's early-to-mid game burst capability, and increased her mid-to-late game durability to improve overall balance."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "BUFF",
+   "date": "Mar 11, 2026",
+   "summary": "We've optimized the visual effects of Hilda's Passive Enhanced Basic Attack for better visibility."
+  },
+  {
+   "patch": "2.1.30a",
+   "type": "BUFF",
+   "date": "Nov 27, 2025",
+   "summary": "Fixed an issue where Hilda's enhanced Basic Attack ignored enemy defenses. We've also increased its damage and balanced her lane clearing efficiency and combat power in the early and late game."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "BUFF",
+   "date": "Nov 4, 2025",
+   "summary": "Hilda's late-game minion clearing efficiency and durability are low, and she relies on Bushes to trigger her passive effect, leaving her with average performance in the Exp Lane. So this time we redesigned Hilda's passive skill, changing the enhanced Basic Attack originally obtained from Skill 1 to entering a Bush, improving her Exp Lane presence and minion clearing efficiency. Meanwhile, Skill 1 has been redesigned to grant a shield and speed boost, reducing her dependence on bushes. We've also optimized the control experience of Basic Attacks after Skill 2, improving passive stacking efficiency and combo smoothness. To balance this, we've reduced how much the Passive Wilderness Mark reduces Physical & Magic Defense."
+  },
+  {
+   "patch": "1.9.42b",
+   "type": "NERF",
+   "date": "Jan 1, 2025",
+   "summary": "Hilda has been overly dominant in the current patch, so we're reverting some of the previous Skill 2 cooldown reductions."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "BUFF",
+   "date": "Nov 5, 2024",
+   "summary": "As a Fighter, Hilda's Skill 1 and Skill 2 have relatively long cooldowns. We aim to reduce her vulnerable period."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Increased base Defense to match the adjustments to defensive equipment."
+  },
+  {
+   "patch": "1.7.32c",
+   "type": "ADJ",
+   "date": "Nov 30, 2022",
+   "summary": "We want Hilda to have a bigger role in teamfights instead of only being focused on a single target."
+  },
+  {
+   "patch": "1.6.66b",
+   "type": "ADJ",
+   "date": "Mar 29, 2022",
+   "summary": "The early power boost can hardly compensate for Hilda's loss in her late-game dominance, so we're infusing a bit more power into her axe early on."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "Despite being a headache to her enemies in the mid to late game, Hilda has been distinctly underpowered in the laning phase. We're adjusting her scaling to balance her strength throughout the game."
+  },
+  {
+   "patch": "1.5.38",
+   "type": "ADJ",
+   "date": "Dec 15, 2020",
+   "summary": "Passive Shield gained when entering the bush"
+  },
+  {
+   "patch": "1.5.24",
+   "type": "ADJ",
+   "date": "Oct 25, 2020",
+   "summary": "We have adjusted the damage increase of each stack of Power of Wildness, while we have kept the effect of full stacks the same."
+  },
+  {
+   "patch": "1.4.94",
+   "type": "ADJ",
+   "date": "Jul 14, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.36",
+   "type": "ADJ",
+   "date": "Dec 17, 2019",
+   "summary": "Skill 2 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/hilda",
+ "updated": "2026-12-19T00:24:50Z"
+}

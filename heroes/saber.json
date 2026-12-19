@@ -1,0 +1,214 @@
+{
+ "slug": "saber",
+ "name": "Saber",
+ "title": "Wandering Sword",
+ "roles": [
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 51.17,
+ "pickRate": 1.14,
+ "banRate": 28.66,
+ "overview": "Saber is not a jungler you blind because you want a clean 5v5. He is a draft weapon for deleting one hero on command, then making every objective fight feel unsafe for the enemy backline. If the draft gives him no clean target and no exit lane, pick someone else.",
+ "glance": {
+  "durability": 20,
+  "offense": 60,
+  "control": 60,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/saber.webp",
+  "banner": "images/banners/saber.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_6bbfac806f29d29f17fea9e98d2d2fee.png"
+ },
+ "build": {
+  "name": "Jungle Default",
+  "cost": 11260,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "hunter-strike",
+    "name": "Hunter Strike",
+    "icon": "images/items/hunter-strike.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "endless-battle",
+    "name": "Endless Battle",
+    "icon": "images/items/endless-battle.webp"
+   },
+   {
+    "slug": "rose-gold-meteor",
+    "name": "Rose Gold Meteor",
+    "icon": "images/items/rose-gold-meteor.webp"
+   },
+   {
+    "slug": "brute-force-breastplate",
+    "name": "Brute Force Breastplate",
+    "icon": "images/items/brute-force-breastplate.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "temporal-reign",
+    "name": "Temporal Reign",
+    "icon": "images/talents/temporal-reign.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Tough Boots",
+    "over": "Magic Boots",
+    "note": "Use when crowd control, slows, or early magic damage keep Saber from exiting after Triple Sweep."
+   },
+   {
+    "item": "Immortality",
+    "over": "Brute Force Breastplate",
+    "note": "Use when Saber carries shutdown gold and one death would hand the enemy the next Lord fight."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Rose Gold Meteor",
+    "note": "Use when one burst combo can kill Saber after the dive and 2s of untargetable time saves the exit."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "balmond",
+    "name": "Balmond",
+    "delta": 3.6,
+    "role": "Fighter",
+    "tier": "D",
+    "note": "Balmond's durability and kit give them a strong matchup advantage against Saber throughout the game."
+   },
+   {
+    "slug": "miya",
+    "name": "Miya",
+    "delta": 3.1,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "sun",
+    "name": "Sun",
+    "delta": 3.1,
+    "role": "Fighter",
+    "tier": "S",
+    "note": "Sun's durability and kit give them a strong matchup advantage against Saber throughout the game."
+   },
+   {
+    "slug": "leomord",
+    "name": "Leomord",
+    "delta": 3.1,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "Leomord's durability and kit give them a strong matchup advantage against Saber throughout the game."
+   },
+   {
+    "slug": "alpha",
+    "name": "Alpha",
+    "delta": 3.0,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Alpha's durability and kit give them a strong matchup advantage against Saber throughout the game."
+   },
+   {
+    "slug": "alucard",
+    "name": "Alucard",
+    "delta": 2.9,
+    "role": "Fighter/Assassin",
+    "tier": "B",
+    "note": "Alucard's durability and kit give them a strong matchup advantage against Saber throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Saber relied too much on a single burst of damage and lacked sustained damage capabilities. Therefore, we've made adjustments to provide sustained damage options before and after casting his Ultimate. We have also adjusted Saber's base attributes and damage bonuses to allow him to build Fighter equipment."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "ADJ",
+   "date": "Mar 11, 2026",
+   "summary": "Fixed an issue where the piercing damage of Saber's Skill 1 was too low against the Turtle and Lord."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "We aim to balance creep-clearing speeds across all Junglers. Currently, Saber's creep-clearing speed is a bit too slow."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Currently, the distance that Skill 2 moves is a bit too far, which makes it difficult and awkward to follow up with an enhanced Basic Attack. So we want to improve that and make it more fluent. We're going to reduce the distance travelled with Skill 2 while balancing this nerf with other changes"
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "Passive Defense Reduction Per Stack"
+  },
+  {
+   "patch": "1.6.10",
+   "type": "ADJ",
+   "date": "Aug 23, 2021",
+   "summary": "Passive Physical Defense Reduction"
+  },
+  {
+   "patch": "1.5.24",
+   "type": "ADJ",
+   "date": "Oct 25, 2020",
+   "summary": "Increase Arlott's gain on attack equipment."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/saber",
+ "updated": "2026-12-19T00:26:17Z"
+}

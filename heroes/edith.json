@@ -1,0 +1,304 @@
+{
+ "slug": "edith",
+ "name": "Edith",
+ "title": "Ancient Guard",
+ "roles": [
+  "Tank",
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 53.09,
+ "pickRate": 0.24,
+ "banRate": 0.12,
+ "overview": "Edith is not a tank. She is a two-stage fighter who charges in mech form and discharges in marksman form, and every point of extra defense she stacks becomes magic power the second she ejects. Pick her when your draft has one reliable physical carry, a second initiator to split aggro, and the patience to wait for a lengthy ultimate to come back online.",
+ "glance": {
+  "durability": 70,
+  "offense": 30,
+  "control": 100,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/edith.webp",
+  "banner": "images/banners/edith.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_daab57918de01a6d5bb2ed6f45808a7e.png"
+ },
+ "build": {
+  "name": "EXP Default Inspire",
+  "cost": 10660,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "radiant-armor",
+    "name": "Radiant Armor",
+    "icon": "images/items/radiant-armor.webp"
+   },
+   {
+    "slug": "feather-of-heaven",
+    "name": "Feather of Heaven",
+    "icon": "images/items/feather-of-heaven.webp"
+   },
+   {
+    "slug": "concentrated-energy",
+    "name": "Concentrated Energy",
+    "icon": "images/items/concentrated-energy.webp"
+   },
+   {
+    "slug": "golden-staff",
+    "name": "Golden Staff",
+    "icon": "images/items/golden-staff.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "tank",
+   "name": "Emblem Tank Emblem",
+   "icon": "images/emblems/tank.webp"
+  },
+  "talents": [
+   {
+    "slug": "swift",
+    "name": "Swift",
+    "icon": "images/talents/swift.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "killing-spree",
+    "name": "Killing Spree",
+    "icon": "images/talents/killing-spree.webp"
+   }
+  ],
+  "spell": {
+   "slug": "inspire",
+   "name": "Inspire",
+   "icon": "images/spells/inspire.webp"
+  },
+  "swaps": [
+   {
+    "item": "Antique Cuirass",
+    "over": "Golden Staff",
+    "note": "Use when physical skill burst reaches Edith before she can charge Wrath and take flight."
+   },
+   {
+    "item": "Divine Glaive",
+    "over": "Golden Staff",
+    "note": "Use against a front line with high Magic Defense: Divine Glaive adds 40% Magic Penetration for the magic damage of her Basic Attacks and skills."
+   },
+   {
+    "item": "Immortality",
+    "over": "Concentrated Energy",
+    "note": "Use when Edith is the first target and one death would decide the fight."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 6.0,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Lolita's durability and kit give them a strong matchup advantage against Edith throughout the game."
+   },
+   {
+    "slug": "beatrix",
+    "name": "Beatrix",
+    "delta": 2.9,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "valir",
+    "name": "Valir",
+    "delta": 2.2,
+    "role": "Mage",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "sun",
+    "name": "Sun",
+    "delta": 2.1,
+    "role": "Fighter",
+    "tier": "S",
+    "note": "Sun's durability and kit give them a strong matchup advantage against Edith throughout the game."
+   },
+   {
+    "slug": "luo-yi",
+    "name": "Luo Yi",
+    "delta": 2.0,
+    "role": "Mage",
+    "tier": "D",
+    "note": "Edith performs well against these heroes. Consider picking Edith when you see them on the enemy team."
+   },
+   {
+    "slug": "harith",
+    "name": "Harith",
+    "delta": 3.9,
+    "role": "Mage",
+    "tier": "C",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+  },
+  {
+   "patch": "2.2.16",
+   "type": "BUFF",
+   "date": "Sep 16, 2026",
+   "summary": "Slightly increased Edith's initiative and flexibility."
+  },
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Slightly increased the hero's mid-to-late game mobility."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "NERF",
+   "date": "Nov 5, 2024",
+   "summary": "Reduced the airborne duration."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "ADJ",
+   "date": "Sep 18, 2024",
+   "summary": "We've fixed an issue with Edith where the Magic Power granted by Overload was not effective during her Ultimate. Since Edith's current strength is already quite high, this fix would actually further increase her damage. Therefore, we've made some adjustments to her Passive to keep her overall damage unchanged."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Increased base Defense to match the adjustments to defensive equipment. The defensive equipment nerf slightly affects Edith's Ultimate damage, so the percentage of Hybrid Defense converted to Magic Power has been increased."
+  },
+  {
+   "patch": "1.8.56b",
+   "type": "ADJ",
+   "date": "Feb 26, 2024",
+   "summary": "We've fixed the issue where Edith's Passive \"Damage to Minions increased to 300%\" didn't work. In the last patch, we greatly increased her Passive's damage, so the damage bonus to Minions has been changed accordingly."
+  },
+  {
+   "patch": "1.8.56",
+   "type": "ADJ",
+   "date": "Jan 31, 2024",
+   "summary": "Heroes on the EXP Lane wearing the War Axe and Brute Force Breastplate have all grown in power, so we've decided to buff Edith's power in the late-game to make her more viable."
+  },
+  {
+   "patch": "1.8.20b",
+   "type": "ADJ",
+   "date": "Oct 18, 2023",
+   "summary": "We nerfed Edith's survivability when not in Phylax."
+  },
+  {
+   "patch": "1.7.58",
+   "type": "ADJ",
+   "date": "Feb 14, 2023",
+   "summary": "We've increased Edith's laning ability, the bonus she gets from Wrath, and slightly increased her damage to the high HP targets."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "Improved Edith's lane-clearing ability and late game damage potential."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "The previous buff wasn't as effective as we'd expected, so here's round two."
+  },
+  {
+   "patch": "1.6.94",
+   "type": "ADJ",
+   "date": "Jun 28, 2022",
+   "summary": "The Primal Warden ascends into a tankier role with a defense and damage boost that will hopefully see Edith become a stronger initiator in the battlefield,"
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "We're looking forward to a more electrifying performance from Edith in team fights as we infuse the Primal Warden with an even greater Primal Wrath."
+  },
+  {
+   "patch": "1.6.58",
+   "type": "ADJ",
+   "date": "Feb 21, 2022",
+   "summary": "We're slightly nerfing Edith's combat capability when her Wrath is low."
+  },
+  {
+   "patch": "1.6.42",
+   "type": "NEW",
+   "date": "Dec 21, 2021",
+   "summary": "Edith, the primal warden that watched over the sealed Evil Gods on Sanctum Island, will be available soon."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Overload",
+   "desc": "After each skill cast, Edith's Basic Attacks within a period of time will trigger chain lightning that deals damage to multiple enemies."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Earth Shatter",
+   "desc": "After a short delay, Edith controls Phylax to launch an earth-shattering blow in a designated direction, dealing damage to enemies hit and knocking them airborne."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Earth Shatter",
+   "desc": "Flight"
+  },
+  {
+   "label": "Skill 1",
+   "name": "Earth Shatter",
+   "desc": "Edith exacts Divine Retribution on a designated area, dealing damage to enemies hit and slowing them."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Onward",
+   "desc": "Edith controls Phylax to charge in a designated direction, dealing damage to enemies along the way. If Phylax hits an enemy hero during this process, it'll stop immediately and throw them over its shoulder."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Onward",
+   "desc": "Flight"
+  },
+  {
+   "label": "Skill 2",
+   "name": "Onward",
+   "desc": "Edith fires a Lightning Bolt in a designated direction and immobilizes the first enemy hero hit."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Primal Wrath",
+   "desc": "Edith ejects herself from Phylax, gaining a shield. She then dashes forward and takes flight, after which she can perform ranged Basic Attacks and gains new non-ultimate skills. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/edith",
+ "updated": "2026-12-19T00:24:09Z"
+}

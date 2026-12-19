@@ -1,0 +1,269 @@
+{
+ "slug": "kimmy",
+ "name": "Kimmy",
+ "title": "Hoverjet Outrider",
+ "roles": [
+  "Marksman",
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 47.79,
+ "pickRate": 0.69,
+ "banRate": 0.54,
+ "overview": "Kimmy is a magic-damage machine gun that cannot lock on. Her Spray Gun shots are skill shots, her attack speed is secretly magic power, and her meter rewards patience with piercing shots. Pick her when the enemy has to walk through her range to fight, not when they can cross it in one cast.",
+ "glance": {
+  "durability": 30,
+  "offense": 80,
+  "control": 50,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/kimmy.webp",
+  "banner": "images/banners/kimmy.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_61295dfefd369004e5e4a7f4fc86647b.png"
+ },
+ "build": {
+  "name": "Gold Magic DPS",
+  "cost": 10240,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "feather-of-heaven",
+    "name": "Feather of Heaven",
+    "icon": "images/items/feather-of-heaven.webp"
+   },
+   {
+    "slug": "sky-piercer",
+    "name": "Sky Piercer",
+    "icon": "images/items/sky-piercer.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "concentrated-energy",
+    "name": "Concentrated Energy",
+    "icon": "images/items/concentrated-energy.webp"
+   },
+   {
+    "slug": "golden-staff",
+    "name": "Golden Staff",
+    "icon": "images/items/golden-staff.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "weakness-finder",
+    "name": "Weakness Finder",
+    "icon": "images/talents/weakness-finder.webp"
+   }
+  ],
+  "spell": {
+   "slug": "purify",
+   "name": "Purify",
+   "icon": "images/spells/purify.webp"
+  },
+  "swaps": [
+   {
+    "item": "Holy Crystal",
+    "over": "Golden Staff",
+    "note": "Use when you want more burst from your skills than from Basic Attacks: Holy Crystal gives 165 Magic Power and raises it by 21% to 35% with level."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Golden Staff",
+    "note": "Use into Karina, Fanny, or Natalia, who beat Kimmy in our matchup data: Frozen makes you untargetable for 2s and the item gives 400 HP."
+   },
+   {
+    "item": "Immortality",
+    "over": "Golden Staff",
+    "note": "Use when the enemy focuses you in every fight: Immortal revives you after 2.5s with 16% HP and a shield, and the item gives 850 HP."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 3.5,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Lolita's durability and kit give them a strong matchup advantage against Kimmy throughout the game."
+   },
+   {
+    "slug": "karina",
+    "name": "Karina",
+    "delta": 3.3,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Across Kimmy's matchups, Kimmy is weakest once matches pass 16 minutes. Take the game long with Karina."
+   },
+   {
+    "slug": "fanny",
+    "name": "Fanny",
+    "delta": 2.7,
+    "role": "Assassin",
+    "tier": "D",
+    "note": "Across Kimmy's matchups, Kimmy is weakest once matches pass 16 minutes. Take the game long with Fanny."
+   },
+   {
+    "slug": "natalia",
+    "name": "Natalia",
+    "delta": 2.3,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Across Kimmy's matchups, Kimmy is weakest once matches pass 16 minutes. Take the game long with Natalia."
+   },
+   {
+    "slug": "helcurt",
+    "name": "Helcurt",
+    "delta": 2.1,
+    "role": "Assassin",
+    "tier": "C",
+    "note": "Helcurt's burst damage can eliminate Kimmy before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "arlott",
+    "name": "Arlott",
+    "delta": 2.0,
+    "role": "Fighter/Assassin",
+    "tier": "C",
+    "note": "Arlott's burst damage can eliminate Kimmy before they can deal sustained damage in team fights."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.61",
+   "type": "ADJ",
+   "date": "Mar 11, 2026",
+   "summary": "Adjusted the hero to align with Mage Attributes adjustments."
+  },
+  {
+   "patch": "2.1.30a",
+   "type": "NERF",
+   "date": "Nov 27, 2025",
+   "summary": "Slightly reduced Kimmy's dominance in the early to mid game."
+  },
+  {
+   "patch": "2.1.18",
+   "type": "NERF",
+   "date": "Sep 17, 2025",
+   "summary": "We found that Kimmy can achieve higher hit rates by continuously tapping the Basic Attack button while losing less damage output. We aim to adjust this."
+  },
+  {
+   "patch": "1.9.91",
+   "type": "NERF",
+   "date": "Jul 2, 2025",
+   "summary": "Kimmy's mobility and Ultimate crowd control have been slightly reduced."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "NERF",
+   "date": "Jun 18, 2025",
+   "summary": "Kimmy's Ultimate is a bit too powerful for initiating team fights, so we're reducing its frequency and range."
+  },
+  {
+   "patch": "1.9.64c",
+   "type": "ADJ",
+   "date": "May 14, 2025",
+   "summary": "Fixed an issue where the Ultimate's slow effect wasn't working. To prevent the Ultimate from being overpowered, its damage has been reduced."
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "Kimmy has been overperforming with the right equipment, so we're slightly reducing her damage."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "Slightly reduced Kimmy's power in the early and mid game because the new Glowing Wand was working too well on her."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "Kimmy's getting some extra help transforming energy with a new, optimized casting experience that allows her to seamlessly transition between her two attack modes."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "Now it's time for Marksmen to shine, Kimmy needs to be better prepared for the upcoming confrontation in the Gold Lane."
+  },
+  {
+   "patch": "1.6.10",
+   "type": "ADJ",
+   "date": "Aug 23, 2021",
+   "summary": "We optimized the experience of Kimmy's exclusive Basic Attack gameplay, granting her more stable damage output and battle performance."
+  },
+  {
+   "patch": "1.5.32",
+   "type": "ADJ",
+   "date": "Nov 24, 2020",
+   "summary": "Skill 1 Total Magic Power Bonus"
+  },
+  {
+   "patch": "1.5.08",
+   "type": "ADJ",
+   "date": "Aug 25, 2020",
+   "summary": "The huge gap between her damage in the early and late game has affected the game experience of both her users and opponents. Thus, we have balanced this problem while preserving her high hit chance in the early game."
+  },
+  {
+   "patch": "1.4.94",
+   "type": "ADJ",
+   "date": "Jul 14, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.50",
+   "type": "ADJ",
+   "date": "Feb 11, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.36",
+   "type": "ADJ",
+   "date": "Dec 17, 2019",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/kimmy",
+ "updated": "2026-12-19T00:25:21Z"
+}

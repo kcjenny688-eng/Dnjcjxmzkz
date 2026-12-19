@@ -1,0 +1,220 @@
+{
+ "slug": "valir",
+ "name": "Valir",
+ "title": "Son of Flames",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 53.49,
+ "pickRate": 1.28,
+ "banRate": 6.09,
+ "overview": "Valir is not a burst mage with a self-peel button. He is a bouncer who turns one corridor of the fight into a bad place to exist. The pick works when the enemy must walk through him to play the game, and it fails when the enemy can ignore that corridor and land on his face anyway.",
+ "glance": {
+  "durability": 20,
+  "offense": 70,
+  "control": 70,
+  "difficulty": 20
+ },
+ "image": {
+  "portrait": "images/heroes/valir.webp",
+  "banner": "images/banners/valir.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_bf16690876761b80822df90eb3320d69.png"
+ },
+ "build": {
+  "name": "Mid Control Default",
+  "cost": 11280,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "ice-queen-wand",
+    "name": "Ice Queen Wand",
+    "icon": "images/items/ice-queen-wand.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "lightning-truncheon",
+    "name": "Lightning Truncheon",
+    "icon": "images/items/lightning-truncheon.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "common",
+   "name": "Emblem Basic Common Emblem",
+   "icon": "images/emblems/common.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Immortality",
+    "over": "Lightning Truncheon",
+    "note": "Use when Natalia, Helcurt, or Kaja is in the enemy draft and Valir is the first target that they reach."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Lightning Truncheon",
+    "note": "Use when one committed dive is aimed at Valir and a 2s untargetable window is worth more than the Resonate damage."
+   },
+   {
+    "item": "Tough Boots",
+    "over": "Magic Boots",
+    "note": "Use when the enemy chains stuns and slows, so Fortitude cuts the duration of each one by 25%."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "rafaela",
+    "name": "Rafaela",
+    "delta": 3.4,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "helcurt",
+    "name": "Helcurt",
+    "delta": 3.3,
+    "role": "Assassin",
+    "tier": "C",
+    "note": "Across Valir's matchups, Valir is weakest once matches pass 16 minutes. Take the game long with Helcurt."
+   },
+   {
+    "slug": "kaja",
+    "name": "Kaja",
+    "delta": 3.2,
+    "role": "Support",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 2.8,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Lolita's durability and kit give them a strong matchup advantage against Valir throughout the game."
+   },
+   {
+    "slug": "mathilda",
+    "name": "Mathilda",
+    "delta": 2.8,
+    "role": "Support/Assassin",
+    "tier": "D",
+    "note": "Across Valir's matchups, Valir is weakest once matches pass 16 minutes. Take the game long with Mathilda."
+   },
+   {
+    "slug": "diggie",
+    "name": "Diggie",
+    "delta": 2.8,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.61",
+   "type": "BUFF",
+   "date": "Mar 11, 2026",
+   "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have reduced Skill 1 cooldown in the mid and late game."
+  },
+  {
+   "patch": "1.9.64b",
+   "type": "BUFF",
+   "date": "Apr 22, 2025",
+   "summary": "Valir's Ultimate currently has two drastically different effects: increasing damage and removing debuffs. We've streamlined this by removing the damage-increasing effect while strengthening his Passive Damage instead. We've also improved the control experience of Skill 1 and enhanced its lane-clearing/combat ability in the mid-to-late game."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Valir has a hard time hitting enemies consistently during late-game teamfights, and so we're slightly boosting his ability during the late game."
+  },
+  {
+   "patch": "1.6.10",
+   "type": "ADJ",
+   "date": "Aug 23, 2021",
+   "summary": "As a Mage, Valir should be able to clear lanes faster."
+  },
+  {
+   "patch": "1.4.94",
+   "type": "ADJ",
+   "date": "Jul 14, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.70",
+   "type": "ADJ",
+   "date": "Apr 21, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.28",
+   "type": "ADJ",
+   "date": "Nov 19, 2019",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.20",
+   "type": "ADJ",
+   "date": "Oct 15, 2019",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/valir",
+ "updated": "2026-12-19T00:26:27Z"
+}

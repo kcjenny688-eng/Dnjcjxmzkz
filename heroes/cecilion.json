@@ -1,0 +1,250 @@
+{
+ "slug": "cecilion",
+ "name": "Cecilion",
+ "title": "Embrace of Night",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 50.46,
+ "pickRate": 0.65,
+ "banRate": 0.21,
+ "overview": "Cecilion is not a mage in the burst sense. He is a mana-stacking countdown wrapped in a robe, a hero whose damage grows every time he casts a skill and whose usefulness is measured in how long the game goes. Draft him into the right shell and he wins fights at minute 20 that no other mage can win; draft him into the wrong one and he never reaches minute 20.",
+ "glance": {
+  "durability": 40,
+  "offense": 100,
+  "control": 50,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/cecilion.webp",
+  "banner": "images/banners/cecilion.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_045399c265021d47da6512e6de20b64f.png"
+ },
+ "build": {
+  "name": "Mid Lane Standard",
+  "cost": 11060,
+  "items": [
+   {
+    "slug": "demon-boots",
+    "name": "Demon Boots",
+    "icon": "images/items/demon-boots.webp"
+   },
+   {
+    "slug": "clock-of-destiny",
+    "name": "Clock of Destiny",
+    "icon": "images/items/clock-of-destiny.webp"
+   },
+   {
+    "slug": "enchanted-talisman",
+    "name": "Enchanted Talisman",
+    "icon": "images/items/enchanted-talisman.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "concentrated-energy",
+    "name": "Concentrated Energy",
+    "icon": "images/items/concentrated-energy.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "common",
+   "name": "Emblem Basic Common Emblem",
+   "icon": "images/emblems/common.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "temporal-reign",
+    "name": "Temporal Reign",
+    "icon": "images/talents/temporal-reign.webp"
+   }
+  ],
+  "spell": {
+   "slug": "purify",
+   "name": "Purify",
+   "icon": "images/spells/purify.webp"
+  },
+  "swaps": [
+   {
+    "item": "Immortality",
+    "over": "Concentrated Energy",
+    "note": null
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Concentrated Energy",
+    "note": null
+   },
+   {
+    "item": "Glowing Wand",
+    "over": "Concentrated Energy",
+    "note": null
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "ixia",
+    "name": "Ixia",
+    "delta": 1.9,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "hanzo",
+    "name": "Hanzo",
+    "delta": 1.9,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "joy",
+    "name": "Joy",
+    "delta": 1.4,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "hayabusa",
+    "name": "Hayabusa",
+    "delta": 1.4,
+    "role": "Assassin",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "granger",
+    "name": "Granger",
+    "delta": 1.2,
+    "role": "Marksman",
+    "tier": "D",
+    "note": "Cecilion performs well against these heroes. Consider picking Cecilion when you see them on the enemy team."
+   },
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 3.8,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Cecilion's burst damage output overwhelms Lolita's protective abilities in team fights."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.61",
+   "type": "ADJ",
+   "date": "Mar 11, 2026",
+   "summary": "Adjusted the hero to align with Mage Attributes adjustments."
+  },
+  {
+   "patch": "2.1.30a",
+   "type": "BUFF",
+   "date": "Nov 27, 2025",
+   "summary": "Optimized Cecilion's early-game skill casting experience, allowing him to cast skills more frequently."
+  },
+  {
+   "patch": "1.9.64b",
+   "type": "NERF",
+   "date": "Apr 22, 2025",
+   "summary": "As a Mage who serves as a core damage dealer in the late-game, Cecilion's power spike arrived a bit too early. We will be reducing his damage output during the mid-game."
+  },
+  {
+   "patch": "1.9.42",
+   "type": "NERF",
+   "date": "Dec 18, 2024",
+   "summary": "After equipment adjustments, Cecilion has become a bit too dominant. We're slightly reducing his damage in the mid-to-late game."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "ADJ",
+   "date": "Sep 18, 2024",
+   "summary": "Increased Cecilion's Max Mana in conjunction with equipment adjustments."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "As one of Cecilion's core equipment, the revamp of Clock of Destiny slighty reduced his damage but greatly increased his survivability. We recognize this change. This time, we reduced the foreswing of Skill 2 to increase its hit rate."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "Cecilion's damage output has decreased since the revamp of Lightning Truncheon. We'll make up for that in this patch."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "For a late-game mage, Cecilion's been casting quite a shadow upon the battlefield early on with his high damage, so we're drawing some of his Bat Impact back into the cave."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "Cecilion's been overshadowing other mages with his superb damage and sustainability, so we're cutting away some of his innate defensive power."
+  },
+  {
+   "patch": "1.6.42",
+   "type": "ADJ",
+   "date": "Dec 21, 2021",
+   "summary": "Scaling speed slightly increased."
+  },
+  {
+   "patch": "1.5.38",
+   "type": "ADJ",
+   "date": "Dec 15, 2020",
+   "summary": "We expect more interactions within this couple."
+  },
+  {
+   "patch": "1.5.32",
+   "type": "ADJ",
+   "date": "Nov 24, 2020",
+   "summary": "At present, Cecilion is a relatively strong hero. We're looking to maintain his damage at a high level and weaken his control ability. We'll monitor his performance in the future."
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.50",
+   "type": "ADJ",
+   "date": "Feb 11, 2020",
+   "summary": "This is the first time we design a hero couple which has a special interactive skill. Don't forget to try them together with your friends! He is the lover of the Shadow of Twilight, Carmilla."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/cecilion",
+ "updated": "2026-12-19T00:23:56Z"
+}

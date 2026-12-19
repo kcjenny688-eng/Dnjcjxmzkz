@@ -1,0 +1,231 @@
+{
+ "slug": "zhask",
+ "name": "Zhask",
+ "title": "The King of Swarms",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 52.43,
+ "pickRate": 0.32,
+ "banRate": 0.43,
+ "overview": "Zhask is a control mage for players who want fights to happen on their square, not the enemy's. Patch 2.1.61 made him easier to cycle and a little easier to position, but that did not change the real test: can your draft buy enough time and bodyguard space for the spawn to matter?",
+ "glance": {
+  "durability": 10,
+  "offense": 100,
+  "control": 40,
+  "difficulty": 70
+ },
+ "image": {
+  "portrait": "images/heroes/zhask.webp",
+  "banner": "images/banners/zhask.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_d8f170087cb2d5b71bb22a0a4664a927.png"
+ },
+ "build": {
+  "name": "Mid Spawn Pressure",
+  "cost": 11990,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "genius-wand",
+    "name": "Genius Wand",
+    "icon": "images/items/genius-wand.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Magic Boots",
+    "over": "Arcane Boots",
+    "note": "Use when you need 10% cooldown reduction and 150 HP more than 10 Magic Penetration and 15 Magic Power from the boots."
+   },
+   {
+    "item": "Blood Wings",
+    "over": "Holy Crystal",
+    "note": "Use when assassins can reach Zhask before he fuses with Nightmaric Spawn."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Holy Crystal",
+    "note": "Use when one dive combo decides every objective fight and Flicker alone is not enough space."
+   },
+   {
+    "item": "Lightning Truncheon",
+    "over": "Wishing Lantern",
+    "note": "Use when you want a 255 (+85% Total Magic Power) echo on the next skill every 6s instead of percent-HP hits from Wishing Lantern."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "natan",
+    "name": "Natan",
+    "delta": 3.1,
+    "role": "Marksman",
+    "tier": "A",
+    "note": "Across Zhask's matchups, Zhask is weakest in the early game. Apply pressure with Natan before Zhask can scale."
+   },
+   {
+    "slug": "belerick",
+    "name": "Belerick",
+    "delta": 2.9,
+    "role": "Tank",
+    "tier": "A",
+    "note": "Belerick's CC abilities disrupt Zhask's aggressive playstyle, preventing clean dives and resets."
+   },
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 2.7,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": "Across Zhask's matchups, Zhask is weakest in the early game. Apply pressure with Alice before Zhask can scale."
+   },
+   {
+    "slug": "uranus",
+    "name": "Uranus",
+    "delta": 2.6,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Across Zhask's matchups, Zhask is weakest in the early game. Apply pressure with Uranus before Zhask can scale."
+   },
+   {
+    "slug": "sun",
+    "name": "Sun",
+    "delta": 2.2,
+    "role": "Fighter",
+    "tier": "S",
+    "note": "Across Zhask's matchups, Zhask is weakest in the early game. Apply pressure with Sun before Zhask can scale."
+   },
+   {
+    "slug": "vexana",
+    "name": "Vexana",
+    "delta": 1.7,
+    "role": "Mage",
+    "tier": "B",
+    "note": "Across Zhask's matchups, Zhask is weakest in the early game. Apply pressure with Vexana before Zhask can scale."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.61",
+   "type": "BUFF",
+   "date": "Mar 11, 2026",
+   "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have reduced the cooldown of the Ultimate."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "ADJ",
+   "date": "Sep 18, 2024",
+   "summary": "After a series of optimizations, Zhask was a bit too strong. We will slightly weaken his early-game power while simplifying the attribute inheritance rules of Nightmaric Spawn and optimizing the skill description."
+  },
+  {
+   "patch": "1.9.06",
+   "type": "ADJ",
+   "date": "Jul 31, 2024",
+   "summary": "Skill 1 New Effect"
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "We increased the stability of Nightmaric Spawn (including damage and control) and released Zhask from Inspire, allowing him to use other Battle Spells. Also, we have optimized the casting requirements for his Ultimate so that it is no longer limited by the position of his Skill 1. Of course, after adjusting several aspects of Zhask's experience, we nerfed the damage of his Skill 3 to keep him balanced."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "Zhask should benefit greatly from the new equipment, as a Mage that relies on summoned unit's and their Basic Attacks, so we're adjusting him in other areas to balance."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "By lowering the cooldown of his Skill 1, we have made Zhask a more potent roamer in the early-mid game. We have optimized the chance to hit and lowered the total damage on his Skill 3 to make it more in line with its intention as a crowd control skill."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "We're granting Zhask a new Passive and increasing his sustainability when his Ultimate is active."
+  },
+  {
+   "patch": "1.5.96",
+   "type": "ADJ",
+   "date": "Jul 19, 2021",
+   "summary": "Ultimate Increased HP after enhancing Nightmaric Spawn"
+  },
+  {
+   "patch": "1.5.88",
+   "type": "ADJ",
+   "date": "Jun 14, 2021",
+   "summary": "More heroes in the Land of Dawn now master the skill of summoning. As a result, Zhask's power sources are no longer as plentiful as before."
+  },
+  {
+   "patch": "1.4.76",
+   "type": "ADJ",
+   "date": "May 12, 2020",
+   "summary": "Skill 2 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/zhask",
+ "updated": "2026-12-19T00:26:37Z"
+}

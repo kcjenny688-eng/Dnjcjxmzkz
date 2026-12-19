@@ -1,0 +1,219 @@
+{
+ "slug": "chou",
+ "name": "Chou",
+ "title": "Kung Fu Boy",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 44.62,
+ "pickRate": 1.08,
+ "banRate": 2.94,
+ "overview": "Chou is not a fighter in the traditional sense. He is a delivery service whose entire kit exists to grab one person and hand them to his team, dead. He works when the enemy has a specific target worth catching, and disappears when they do not.",
+ "glance": {
+  "durability": 50,
+  "offense": 30,
+  "control": 80,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/chou.webp",
+  "banner": "images/banners/chou.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_158209b180032c4564b8f3bde8c48888.png"
+ },
+ "build": {
+  "name": "EXP Burst Kicker",
+  "cost": 12120,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "blade-of-the-heptaseas",
+    "name": "Blade of the Heptaseas",
+    "icon": "images/items/blade-of-the-heptaseas.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   },
+   {
+    "slug": "endless-battle",
+    "name": "Endless Battle",
+    "icon": "images/items/endless-battle.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   },
+   {
+    "slug": "sea-halberd",
+    "name": "Sea Halberd",
+    "icon": "images/items/sea-halberd.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "master-assassin",
+    "name": "Master Assassin",
+    "icon": "images/talents/master-assassin.webp"
+   },
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Immortality",
+    "over": "Sea Halberd",
+    "note": "Use when the enemy can burst you before the kick lands and has no healer or shield to cut. Immortality revives you with a shield."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Malefic Roar",
+    "note": "Use against a stun chain or one-shot burst that you cannot dodge. Frozen makes you untargetable for 2s, but you cannot move or cast skills while frozen."
+   },
+   {
+    "item": "Warrior Boots",
+    "over": "Tough Boots",
+    "note": "Use against full-physical lineups with little crowd control, where Physical Defense helps more than CC and slow reduction."
+   },
+   {
+    "item": "Radiant Armor",
+    "over": "Malefic Roar",
+    "note": "Use against lineups with several magic-damage heroes, where stacked Magic Defense keeps you alive until the kick connects."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 2.5,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Phoveus's durability and kit give them a strong matchup advantage against Chou throughout the game."
+   },
+   {
+    "slug": "esmeralda",
+    "name": "Esmeralda",
+    "delta": 2.5,
+    "role": "Tank/Mage",
+    "tier": "C",
+    "note": "Esmeralda's durability and kit give them a strong matchup advantage against Chou throughout the game."
+   },
+   {
+    "slug": "cyclops",
+    "name": "Cyclops",
+    "delta": 2.3,
+    "role": "Mage",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "khufra",
+    "name": "Khufra",
+    "delta": 1.8,
+    "role": "Tank",
+    "tier": "S",
+    "note": "Khufra's CC abilities disrupt Chou's aggressive playstyle, preventing clean dives and resets."
+   },
+   {
+    "slug": "lukas",
+    "name": "Lukas",
+    "delta": 1.8,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Lukas's durability and kit give them a strong matchup advantage against Chou throughout the game."
+   },
+   {
+    "slug": "x-borg",
+    "name": "X.Borg",
+    "delta": 2.9,
+    "role": "Fighter",
+    "tier": "B",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+  },
+  {
+   "patch": "2.1.67a",
+   "type": "BUFF",
+   "date": "May 14, 2026",
+   "summary": "We've optimized the responsiveness of weaving Basic Attacks between skills, enhanced the late-game strength of his Ultimate, and slightly reduced the second-phase knockback distance to ensure Chou can immediately follow up with an enhanced Basic Attack."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "We want Chou to be able to engage other Fighters directly in the Exp Lane, instead of relying solely on kicking enemies into Turrets to gain an advantage."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "We want to give opposing players more room for reaction when against Chou. As compensation, we greatly increased Chou's ability to cross obstacles."
+  },
+  {
+   "patch": "1.5.32",
+   "type": "ADJ",
+   "date": "Nov 24, 2020",
+   "summary": "This time, we are aiming at enhancing some Heroes when fighting against Chou. We also want to improve his survivability without changing his overall strength, so as to offer better experiences to both sides."
+  },
+  {
+   "patch": "1.4.76",
+   "type": "ADJ",
+   "date": "May 12, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.20",
+   "type": "ADJ",
+   "date": "Oct 15, 2019",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Passive Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/chou",
+ "updated": "2026-12-19T00:23:58Z"
+}

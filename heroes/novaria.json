@@ -1,0 +1,213 @@
+{
+ "slug": "novaria",
+ "name": "Novaria",
+ "title": "Star Rebel",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 48.47,
+ "pickRate": 1.19,
+ "banRate": 3.55,
+ "overview": "Novaria is not a burst mage. She is a siege weapon: slow to aim, devastating when the setup lands, and completely unplayable when the enemy refuses to stand still. She punishes slow, tanky teams from ranges most mages cannot reach, but she depends on specific conditions in the draft and in the fight to function at all.",
+ "glance": {
+  "durability": 30,
+  "offense": 90,
+  "control": 30,
+  "difficulty": 70
+ },
+ "image": {
+  "portrait": "images/heroes/novaria.webp",
+  "banner": "images/banners/novaria.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_57eeea6d5bd8d21229de8df79751db9f.png"
+ },
+ "build": {
+  "name": "Mid Lane Standard",
+  "cost": 12240,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "lightning-truncheon",
+    "name": "Lightning Truncheon",
+    "icon": "images/items/lightning-truncheon.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Genius Wand",
+    "over": "Wishing Lantern",
+    "note": null
+   },
+   {
+    "item": "Sky Piercer",
+    "over": "Wishing Lantern",
+    "note": null
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Glowing Wand",
+    "note": null
+   },
+   {
+    "item": "Immortality",
+    "over": "Holy Crystal",
+    "note": null
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "natalia",
+    "name": "Natalia",
+    "delta": 2.9,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "ling",
+    "name": "Ling",
+    "delta": 2.8,
+    "role": "Assassin",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "gloo",
+    "name": "Gloo",
+    "delta": 1.9,
+    "role": "Tank",
+    "tier": "A",
+    "note": "Gloo's durability and kit give them a strong matchup advantage against Novaria throughout the game."
+   },
+   {
+    "slug": "hilda",
+    "name": "Hilda",
+    "delta": 1.9,
+    "role": "Fighter/Tank",
+    "tier": "A",
+    "note": "Hilda's sustain and durability allow them to outlast Novaria's burst combos and win extended trades."
+   },
+   {
+    "slug": "aldous",
+    "name": "Aldous",
+    "delta": 1.9,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Aldous's durability and kit give them a strong matchup advantage against Novaria throughout the game."
+   },
+   {
+    "slug": "diggie",
+    "name": "Diggie",
+    "delta": 2.5,
+    "role": "Support",
+    "tier": "S",
+    "note": "Novaria's burst damage output overwhelms Diggie's protective abilities in team fights."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.95",
+   "type": "BUFF",
+   "date": "Aug 4, 2026",
+   "summary": "We've noticed that Novaria's Skill 2 had too large a gap between average and high-level performance. To address this, we've made it easier to use effectively without lowering its high-end potential."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "BUFF",
+   "date": "Mar 11, 2026",
+   "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have increased the slow effect of Skill 1 and the late-game damage of Skill 2."
+  },
+  {
+   "patch": "1.9.64b",
+   "type": "BUFF",
+   "date": "Apr 22, 2025",
+   "summary": "Most Novaria players currently opt for cooldown reduction builds to continuously harass opponents. We aim to increase the effectiveness of burst-oriented builds. Slightly increased mid-to-late-game Magic Bonus and reduced Ultimate cooldown."
+  },
+  {
+   "patch": "1.9.42e",
+   "type": "BUFF",
+   "date": "Feb 13, 2025",
+   "summary": "Slightly increased her skill casting frequency while reducing Mana Cost."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "The Ultimate's long-lasting vision makes it difficult for enemies to react. We reduced Novaria's tactical value slightly without weakening her damage."
+  },
+  {
+   "patch": "1.7.82b",
+   "type": "ADJ",
+   "date": "Jun 4, 2023",
+   "summary": "We have noticed that it was extremely difficult to deal max damage with Novaria's Skill 2, so we decide to optimize this while not changing her overall damage. We also increased her Ultimate's cooldown to lower her pickrate and banrate in high rank games."
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "Available on May 16 (Server Time) A long-range Mage capable of dealing high burst damage to enemies from afar and passing through terrain."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/novaria",
+ "updated": "2026-12-19T00:26:06Z"
+}

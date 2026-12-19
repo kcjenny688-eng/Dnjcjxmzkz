@@ -1,0 +1,271 @@
+{
+ "slug": "carmilla",
+ "name": "Carmilla",
+ "title": "Shadow of Twilight",
+ "roles": [
+  "Support",
+  "Tank"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 52.91,
+ "pickRate": 1.27,
+ "banRate": 21.82,
+ "overview": "Carmilla is not a crowd control support, she is a crowd control multiplier. Her ultimate links enemies together, so a stun or knockback that lands on one enemy lands on them all, and burst damage rolls across the chain. The hero only works when the enemy draft gives you that chain to link.",
+ "glance": {
+  "durability": 90,
+  "offense": 20,
+  "control": 80,
+  "difficulty": 10
+ },
+ "image": {
+  "portrait": "images/heroes/carmilla.webp",
+  "banner": "images/banners/carmilla.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_6fb8f120dafdcbc1b5da2a2667016ad5.png"
+ },
+ "build": {
+  "name": "Roam Encourage Tank Default",
+  "cost": 10790,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "chastise-pauldron",
+    "name": "Chastise Pauldron",
+    "icon": "images/items/chastise-pauldron.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "antique-cuirass",
+    "name": "Antique Cuirass",
+    "icon": "images/items/antique-cuirass.webp"
+   },
+   {
+    "slug": "radiant-armor",
+    "name": "Radiant Armor",
+    "icon": "images/items/radiant-armor.webp"
+   },
+   {
+    "slug": "cursed-helmet",
+    "name": "Cursed Helmet",
+    "icon": "images/items/cursed-helmet.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "tank",
+   "name": "Emblem Tank Emblem",
+   "icon": "images/emblems/tank.webp"
+  },
+  "talents": [
+   {
+    "slug": "agility",
+    "name": "Agility",
+    "icon": "images/talents/agility.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "petrify",
+   "name": "Petrify",
+   "icon": "images/spells/petrify.webp"
+  },
+  "swaps": [
+   {
+    "item": "Winter Crown",
+    "over": "Cursed Helmet",
+    "note": "Use when one enemy burst combo can kill Carmilla before the link holds. Frozen makes her untargetable for 2s, but she cannot cast skills while frozen."
+   },
+   {
+    "item": "Athenas Shield",
+    "over": "Radiant Armor",
+    "note": "Use against one big magic burst. Athena's Shield cuts magic damage by 25% after the first hit. Radiant Armor is better against repeated magic poke."
+   },
+   {
+    "item": "Immortality",
+    "over": "Cursed Helmet",
+    "note": "Use when the enemy can kill Carmilla in the first seconds of a fight. The revive after 2.5s keeps her in the fight, with a shield."
+   },
+   {
+    "item": "Guardian Helmet",
+    "over": "Cursed Helmet",
+    "note": "Use in long games with many sieges. Recovery restores 2.5% Max HP each second after 5s out of combat."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "valentina",
+    "name": "Valentina",
+    "delta": 4.0,
+    "role": "Mage",
+    "tier": "D",
+    "note": "Across Carmilla's matchups, Carmilla is weakest once matches pass 16 minutes. Take the game long with Valentina."
+   },
+   {
+    "slug": "x-borg",
+    "name": "X.Borg",
+    "delta": 2.9,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "X.Borg's durability and kit give them a strong matchup advantage against Carmilla throughout the game."
+   },
+   {
+    "slug": "yve",
+    "name": "Yve",
+    "delta": 2.5,
+    "role": "Mage",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "lesley",
+    "name": "Lesley",
+    "delta": 2.1,
+    "role": "Marksman/Assassin",
+    "tier": "B",
+    "note": "Across Carmilla's matchups, Carmilla is weakest once matches pass 16 minutes. Take the game long with Lesley."
+   },
+   {
+    "slug": "benedetta",
+    "name": "Benedetta",
+    "delta": 2.1,
+    "role": "Assassin/Fighter",
+    "tier": "B",
+    "note": "Across Carmilla's matchups, Carmilla is weakest once matches pass 16 minutes. Take the game long with Benedetta."
+   },
+   {
+    "slug": "chip",
+    "name": "Chip",
+    "delta": 3.1,
+    "role": "Support/Tank",
+    "tier": "C",
+    "note": "Across Carmilla's matchups, Carmilla is strongest in the early game. Control the tempo against Chip before the game opens up."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Greatly increased Carmilla's threat when closing in on enemies in the early game and optimized the growth curve of her Passive."
+  },
+  {
+   "patch": "1.9.99",
+   "type": "BUFF",
+   "date": "Aug 5, 2025",
+   "summary": "We noticed that Carmilla's Skill had too much variance in the number of hits it could land. To address this, we've increased its circling speed and the number of Crimson Flowers to make the skill's performance more consistent. To balance the overall power of the adjusted Skill 1, we've reduced the effect of each individual hit. We've also optimized Carmilla's Passive and Skill 2 to help her adapt to more team compositions and combat scenarios. We hope these adjustments will make Carmilla a more viable pick."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Carmilla's enemy can escape easily despite being linked by her Ultimate, so we increased its slow effect. Increased base Defense to match the adjustments to defensive equipment."
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "We want Carmilla and her allies to have more time to pull off cool combos once she has immobilized a target with her Ultimate, but also want enemies to have time to react and possibly counter."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "Carmilla's Ultimate currently provides too much utility to her team, so we are making it easier for her enemies to break links."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "We wanted to improve the positioning of Carmilla's Ultimate by implementing these changes that allow both allies and enemies to better predict the skill. Besides this, we've also improved her early game support power as well as synergy with Cecilion."
+  },
+  {
+   "patch": "1.5.52",
+   "type": "ADJ",
+   "date": "Feb 1, 2021",
+   "summary": "Her sustainability in the early and late game has been increased."
+  },
+  {
+   "patch": "1.5.46",
+   "type": "ADJ",
+   "date": "Jan 12, 2021",
+   "summary": "As a support with special skill effects, Carmilla has relatively strong solo abilities but offers fewer team benefits than other supports. As a result, she can only give an unsatisfactory gaming experience despite her high win rate. Therefore, we decided to further enhance her mobility and teamwork ability at the cost of a certain proportion of damage output and survivability. We'll be paying close attention to her performance and considering possible subsequent adjustments."
+  },
+  {
+   "patch": "1.5.38",
+   "type": "ADJ",
+   "date": "Dec 15, 2020",
+   "summary": "The casting of Carmilla's Ultimate makes it difficult for her to hit an enemy quicker than the opponent, and its transmittable damage cannot be maximized after Skill 2 is used. Therefore, we've adjusted the casting of her Ultimate based on player feedback. In addition, we've also adjusted her skill cast ranges to strengthen her power in melee combat."
+  },
+  {
+   "patch": "1.4.70",
+   "type": "ADJ",
+   "date": "Apr 21, 2020",
+   "summary": "Being able to constantly harass her opponent with a high movement speed makes Carmilla hard to deal with. After careful consideration, we decided to remove the movement speed boost provided by her skill 1, Crimson Flower, and improve her durability in return."
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.4.50",
+   "type": "ADJ",
+   "date": "Feb 11, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.44",
+   "type": "NEW",
+   "date": "Jan 14, 2020",
+   "summary": "A Blood Demon who can pass the damage to multiple enemies via the link of curse."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Vampire Pact",
+   "desc": "Carmilla steals Physical & Magic Defense (scales with level) from the enemies while dealing damage to them. Each target can be stolen only once in several seconds. The stolen Physical & Magic Defense can be stacked up to 5 times."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Crimson Flower",
+   "desc": "Carmilla increases her Movement Speed, and summons 2 Crimson Flowers circling around herself. Enemies hit by the Crimson Flower will receive Magic Damage and be slowed down. Meanwhile, the circling speed of the Crimson Flowers will be increased. Each time the Crimson Flowers deal damage to enemies, Carmilla will restore HP."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Bloodbath",
+   "desc": "Carmilla accumulates Bloodbath Energy, greatly increasing her Movement Speed (decays rapidly). Use Again: Carmilla casts Bloodbath Energy to a designated enemy (cannot target at Minions), dealing Magic Damage and stunning the enemy. (The damage and the stunning duration scale with the Bloodbath Energy accumulation.)"
+  },
+  {
+   "label": "Ultimate",
+   "name": "Curse of Blood",
+   "desc": "Carmilla casts Curse of Blood in a designated direction. The Curse will spread out from the target enemy to nearby enemy heroes (capped at 3 targets), dealing Magic Damage and slowing them down. The debuff and control effect will be shared among all cursed enemies, whilst the damage and control duration will decay. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/carmilla",
+ "updated": "2026-12-19T00:23:56Z"
+}

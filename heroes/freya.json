@@ -1,0 +1,251 @@
+{
+ "slug": "freya",
+ "name": "Freya",
+ "title": "Valkyrie",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 51.5,
+ "pickRate": 1.23,
+ "banRate": 15.31,
+ "overview": "Freya after the November 2025 rework is a different hero. The 6 Sacred Orb system turned her from a \"spam skills for attack speed\" duelist into a resource manager: stock orbs before the fight, burn them during Valkyrie state, run dry and you are a melee bruiser with no escape. Patch 2.1.88 shortened the Valkyrie window from 12 to 10 seconds and raised the cooldown, so the cost of wasting orbs or mistiming the dive is higher than ever (patch notes).",
+ "glance": {
+  "durability": 60,
+  "offense": 70,
+  "control": 60,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/freya.webp",
+  "banner": "images/banners/freya.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_b9c34c88762ca8e66ccd4d84071bf0bc.png"
+ },
+ "build": {
+  "name": "EXP Fighter Default",
+  "cost": 11430,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "golden-staff",
+    "name": "Golden Staff",
+    "icon": "images/items/golden-staff.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "endless-battle",
+    "name": "Endless Battle",
+    "icon": "images/items/endless-battle.webp"
+   },
+   {
+    "slug": "rose-gold-meteor",
+    "name": "Rose Gold Meteor",
+    "icon": "images/items/rose-gold-meteor.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "war-cry",
+    "name": "War Cry",
+    "icon": "images/talents/war-cry.webp"
+   }
+  ],
+  "spell": {
+   "slug": "vengeance",
+   "name": "Vengeance",
+   "icon": "images/spells/vengeance.webp"
+  },
+  "swaps": [
+   {
+    "item": "Immortality",
+    "over": "Endless Battle",
+    "note": "Use when you are the first target of the enemy team and need a second life before the fight is won."
+   },
+   {
+    "item": "Malefic Roar",
+    "over": "Queens Wings",
+    "note": "Use when the enemy front line has high Physical Defense. Armor Buster gives 30% Physical Penetration, and Breaker adds up to 30% more."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "minsitthar",
+    "name": "Minsitthar",
+    "delta": 3.9,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Minsitthar's CC abilities disrupt Freya's aggressive playstyle, preventing clean dives and resets."
+   },
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 3.5,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "However, all of Freya's skills have movement components, making her vulnerable to Phoveus's unique counter. Using her skills near Phoveus will allow him to quickly gain energy for his enhanced Basic Attacks. Freya is vulnerable to CC and movement-disabling effects, so Minsitthar and Obsidia's Ultimates can lock her down completely."
+   },
+   {
+    "slug": "alpha",
+    "name": "Alpha",
+    "delta": 2.2,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Across Freya's matchups, Freya is weakest once matches pass 16 minutes. Take the game long with Alpha."
+   },
+   {
+    "slug": "baxia",
+    "name": "Baxia",
+    "delta": 1.9,
+    "role": "Tank",
+    "tier": "D",
+    "note": "Across Freya's matchups, Freya is weakest once matches pass 16 minutes. Take the game long with Baxia."
+   },
+   {
+    "slug": "nana",
+    "name": "Nana",
+    "delta": 1.9,
+    "role": "Mage",
+    "tier": "C",
+    "note": "Across Freya's matchups, Freya is weakest once matches pass 16 minutes. Take the game long with Nana."
+   },
+   {
+    "slug": "vexana",
+    "name": "Vexana",
+    "delta": 1.6,
+    "role": "Mage",
+    "tier": "B",
+    "note": "Freya performs well against these heroes. Consider picking Freya when you see them on the enemy team."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "ADJ",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments. However, Freya was already strong in this patch, so we've reduced her Physical Bonus for balance."
+  },
+  {
+   "patch": "2.2.23",
+   "type": "BUFF",
+   "date": "Nov 11, 2026",
+   "summary": "To help Freya shine in the Exp Lane, we've increased her strength outside of her Ultimate while reducing how frequently she can use it."
+  },
+  {
+   "patch": "2.1.88",
+   "type": "NERF",
+   "date": "Jun 17, 2026",
+   "summary": "Reduced the duration and effectiveness of Freya's ranged attacks."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "NERF",
+   "date": "Mar 11, 2026",
+   "summary": "Freya's HP Regen in the early to mid game was a bit too high, so we have reduced the HP Regen during her Ultimate."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "BUFF",
+   "date": "Dec 18, 2025",
+   "summary": "Freya's combat effectiveness was relatively weak without her Ultimate. To improve balance while preserving her highlight performance during Ultimate, we've reduced its cooldown."
+  },
+  {
+   "patch": "2.1.30a",
+   "type": "BUFF",
+   "date": "Nov 27, 2025",
+   "summary": "After the revamp, Freya shifts from burst to sustained fights. She's now better suited for the following Equipment: Corrosion Scythe, Endless Battle, Sea Halberd, Malefic Roar, and Oracle. This build improves Freya's durability and consistent damage in team fights."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "NERF",
+   "date": "Jun 18, 2025",
+   "summary": "We aim to balance creep-clearing speeds across all Junglers. Currently, Freya's creep-clearing speed is a bit too fast."
+  },
+  {
+   "patch": "1.8.08",
+   "type": "ADJ",
+   "date": "Aug 8, 2023",
+   "summary": "It was too easy for Freya to keep spamming her Skil 2, which allowed her to nullify all Attack Speed Reduction effects, leaving enemies no way to counter her. And that was something we wanted to change."
+  },
+  {
+   "patch": "1.7.68",
+   "type": "ADJ",
+   "date": "Mar 22, 2023",
+   "summary": "While Freya has great sustainability, she plays more or less the same as other heroes that rely on Basic Attacks. So, we're making it easier for her to chain her skill combos, and in some circumstances, indefinitely. We're also improving the feel of Spirit Combo and Leap of Faith, and that of Freya's combos as a whole. Her shield and damage in the early-mid game have been adjusted to keep things balanced."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "We're lowering the downtime of Freya's Skill 1 to give her more mobility in higher play."
+  },
+  {
+   "patch": "1.6.34",
+   "type": "ADJ",
+   "date": "Nov 25, 2021",
+   "summary": "We're buffing up Freya's chase ability and making her blows \"punchier\"."
+  },
+  {
+   "patch": "1.5.16",
+   "type": "ADJ",
+   "date": "Sep 20, 2020",
+   "summary": "Skill 2 Damage dealt by the 4th cast"
+  },
+  {
+   "patch": "1.4.76",
+   "type": "ADJ",
+   "date": "May 12, 2020",
+   "summary": "Although consuming all Sacred Orbs with Freya's skill 1 provided a higher skill cap, it broke the continuity of her combo and limited her ability of fast-moving. Thus, we limited the number of stacks that she is able to consume with her skill 1 so that players can make better use of her other skills. Since she shines too much with her bursting potential in the early game, we decided to tune down a bit the damage of effect of her skill 1, as well as the attack range of her ultimate. Players should try to add more Basic Attacks in between of skill casts in order to make full use of her great sustainability."
+  },
+  {
+   "patch": "1.4.70",
+   "type": "ADJ",
+   "date": "Apr 21, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "A heroic fighter who can break into enemies’ lineup. Now she has been revamped with new features and skills!"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/freya",
+ "updated": "2026-12-19T00:24:29Z"
+}

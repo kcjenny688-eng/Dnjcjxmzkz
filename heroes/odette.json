@@ -1,0 +1,221 @@
+{
+ "slug": "odette",
+ "name": "Odette",
+ "title": "Swan Princess",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.76,
+ "pickRate": 0.54,
+ "banRate": 0.26,
+ "overview": "Odette is not the mid laner you draft to win lane. She is the mid laner you draft to win a single teamfight window in the center of the fight, provided your team has already built a wall of CC and peel around her. Get that condition wrong and she becomes the easiest ult interrupt in the game.",
+ "glance": {
+  "durability": 30,
+  "offense": 100,
+  "control": 70,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/odette.webp",
+  "banner": "images/banners/odette.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_d9251718a8894546ba04cfa9ca68dedc.png"
+ },
+ "build": {
+  "name": "Mid Sustained DPS",
+  "cost": 11850,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "genius-wand",
+    "name": "Genius Wand",
+    "icon": "images/items/genius-wand.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "winter-crown",
+    "name": "Winter Crown",
+    "icon": "images/items/winter-crown.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "icon": "images/talents/weapon-master.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Sky Piercer",
+    "over": "Genius Wand",
+    "note": "Use when the enemy lineup has little Magic Defense, so Genius Wand shred adds little. Sky Piercer costs 1500g and executes heroes below 4% HP."
+   },
+   {
+    "item": "Glowing Wand",
+    "over": "Winter Crown",
+    "note": "Use against healing, shields, or a high-HP frontline when no control chain can reach Odette in the channel. Glowing Wand burns 1% max HP each second and cuts Shield and HP Regen to 60%."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "vale",
+    "name": "Vale",
+    "delta": 3.0,
+    "role": "Mage",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "gatotkaca",
+    "name": "Gatotkaca",
+    "delta": 2.9,
+    "role": "Tank/Fighter",
+    "tier": "D",
+    "note": "Gatotkaca's durability and kit give them a strong matchup advantage against Odette throughout the game."
+   },
+   {
+    "slug": "atlas",
+    "name": "Atlas",
+    "delta": 2.7,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Atlas's durability and kit give them a strong matchup advantage against Odette throughout the game."
+   },
+   {
+    "slug": "nana",
+    "name": "Nana",
+    "delta": 2.6,
+    "role": "Mage",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "alpha",
+    "name": "Alpha",
+    "delta": 2.5,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Alpha's durability and kit give them a strong matchup advantage against Odette throughout the game."
+   },
+   {
+    "slug": "edith",
+    "name": "Edith",
+    "delta": 2.4,
+    "role": "Tank/Marksman",
+    "tier": "A",
+    "note": "Odette is countered by heroes with Crowd Control skills, such as Minotaur and Edith, because they can easily interrupt her Ultimate."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.16",
+   "type": "ADJ",
+   "date": "Sep 16, 2026",
+   "summary": "To make Odette feel more like a graceful dancer, she can now move freely at a slightly reduced speed while casting her Ultimate."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "ADJ",
+   "date": "Mar 11, 2026",
+   "summary": "As a Mage with short range and no mobility skill, we have increased her HP and Movement Speed, and significantly reduced her Mana Cost, but also slightly reduced her excessive Ultimate damage for balance."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "Reduced Mana Cost and optimized Skill 2 casting experience."
+  },
+  {
+   "patch": "1.8.20b",
+   "type": "ADJ",
+   "date": "Oct 18, 2023",
+   "summary": "Reduced the skill cooldown to slightly increase her damage."
+  },
+  {
+   "patch": "1.8.08",
+   "type": "ADJ",
+   "date": "Aug 8, 2023",
+   "summary": "Based on player feedback and performance data from the Official Server, we feel that the adjustments made in the previous patch did not meet our expectations. So we have decided to bring back the dash of her Ultimate."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "We're boosting Odette's performance in one-on-one duels."
+  },
+  {
+   "patch": "1.6.18b",
+   "type": "ADJ",
+   "date": "Sep 27, 2021",
+   "summary": "Durability increased."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "Regarding Odette's revamp, we believe Swan Songs high damage is Odette's core feature, so we kept her Ultimate's damage and replaced the less perceptible Damage Reduction with a shield. We also added a leap to the skill so she no longer needs to rely on Flicker to engage in fights. Her Skill 2 Blue Nova was revamped too. With lowered maximum hits but a much higher hit rate, the skill will make it easier for Odette to deal damage with her Swan Song. Be prepared for Odette's more brilliant performance!"
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Skill 2 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/odette",
+ "updated": "2026-12-19T00:26:08Z"
+}

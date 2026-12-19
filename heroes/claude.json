@@ -1,0 +1,279 @@
+{
+ "slug": "claude",
+ "name": "Claude",
+ "title": "Master Thief",
+ "roles": [
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 48.39,
+ "pickRate": 0.75,
+ "banRate": 0.23,
+ "overview": "Claude is a gold lane marksman who wins by preparing one controlled entry, not by standing still and out-ranging the enemy carry. Pick him when your team can start fights for him and when the enemy crowd control has visible cooldowns. If he has to invent every engage alone, Blazing Duet becomes a donation button.",
+ "glance": {
+  "durability": 30,
+  "offense": 60,
+  "control": 10,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/claude.webp",
+  "banner": "images/banners/claude.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_e1097b9d3e1d5e9f14600d32e8b18acd.png"
+ },
+ "build": {
+  "name": "Gold Lane Default",
+  "cost": 10980,
+  "items": [
+   {
+    "slug": "warrior-boots",
+    "name": "Warrior Boots",
+    "icon": "images/items/warrior-boots.webp"
+   },
+   {
+    "slug": "demon-hunter-sword",
+    "name": "Demon Hunter Sword",
+    "icon": "images/items/demon-hunter-sword.webp"
+   },
+   {
+    "slug": "golden-staff",
+    "name": "Golden Staff",
+    "icon": "images/items/golden-staff.webp"
+   },
+   {
+    "slug": "corrosion-scythe",
+    "name": "Corrosion Scythe",
+    "icon": "images/items/corrosion-scythe.webp"
+   },
+   {
+    "slug": "malefic-gun",
+    "name": "Malefic Gun",
+    "icon": "images/items/malefic-gun.webp"
+   },
+   {
+    "slug": "wind-of-nature",
+    "name": "Wind of Nature",
+    "icon": "images/items/wind-of-nature.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "quantum-charge",
+    "name": "Quantum Charge",
+    "icon": "images/talents/quantum-charge.webp"
+   }
+  ],
+  "spell": {
+   "slug": "purify",
+   "name": "Purify",
+   "icon": "images/spells/purify.webp"
+  },
+  "swaps": [
+   {
+    "item": "Windtalker",
+    "over": "Malefic Gun",
+    "note": "Use when the enemy team has low physical defense and Claude needs attack speed and movement speed more than penetration and range."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Malefic Gun",
+    "note": "Use when healing, shields, or extra-HP bruisers keep the first target alive through Blazing Duet."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Wind Of Nature",
+    "note": "Use against magic or mixed burst: Frozen blocks all damage for 2s, but Claude cannot move or cast while it lasts."
+   },
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Wind Of Nature",
+    "note": "Use against magic or mixed burst when physical immunity will not stop the first collapse."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "lesley",
+    "name": "Lesley",
+    "delta": 4.0,
+    "role": "Marksman/Assassin",
+    "tier": "B",
+    "note": "Lesley's burst damage can eliminate Claude before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "aamon",
+    "name": "Aamon",
+    "delta": 2.6,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "baxia",
+    "name": "Baxia",
+    "delta": 2.6,
+    "role": "Tank",
+    "tier": "D",
+    "note": "Baxia's durability and kit give them a strong matchup advantage against Claude throughout the game."
+   },
+   {
+    "slug": "edith",
+    "name": "Edith",
+    "delta": 2.1,
+    "role": "Tank/Marksman",
+    "tier": "A",
+    "note": "Edith's burst damage can eliminate Claude before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "lunox",
+    "name": "Lunox",
+    "delta": 1.9,
+    "role": "Mage",
+    "tier": "A",
+    "note": "Lunox's burst damage can eliminate Claude before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 2.7,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "NERF",
+   "date": "Jun 17, 2026",
+   "summary": "Compared to other Marksmen, Claude hits his power spike a bit too early. To address this, we've adjusted the damage composition of his Ultimate, reducing its early-to-mid game damage while keeping its late-game damage unchanged."
+  },
+  {
+   "patch": "2.1.67",
+   "type": "NERF",
+   "date": "Apr 22, 2026",
+   "summary": "To balance his relatively weak early-game laning capability as a Marksman, we've enhanced his early-game durability. We have also slightly reduced his early to mid game Ultimate burst potential and added a Mana Cost to it for balance."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "ADJ",
+   "date": "Mar 11, 2026",
+   "summary": "Fixed some issues and adjusted the damage structure of the Ultimate."
+  },
+  {
+   "patch": "1.9.20e",
+   "type": "BUFF",
+   "date": "Nov 12, 2024",
+   "summary": "Claude's damage output is too dependent on equipment. We aim to slightly increase his early and mid game damage output."
+  },
+  {
+   "patch": "1.8.92b",
+   "type": "ADJ",
+   "date": "Jun 26, 2024",
+   "summary": "Compared to other Marksmen, Claude has both high mobility and sustained damage. We have slightly reduced his damage in the mid to late game."
+  },
+  {
+   "patch": "1.8.47b",
+   "type": "ADJ",
+   "date": "Jan 10, 2024",
+   "summary": "Claude's extremely high mobility has made him very active in the higher ranks, and we decided to reduce his mobility slightly."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "We made Claude less dependent on equipment and reduced his damage in the mid and late game."
+  },
+  {
+   "patch": "1.7.44c",
+   "type": "ADJ",
+   "date": "Dec 28, 2022",
+   "summary": "Skill 1 \"Dexter\" Basic Attack Damage"
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "The new equipment made Claude too powerful, so we're slightly nerfing the Attack Effect bonus of his skills."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "We're giving Claude a bump up in his laning performance, especially before he gets his hands on the core equipment."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "We're increasing Claude's laning ability but reducing his farming speed in the Jungle."
+  },
+  {
+   "patch": "1.5.70",
+   "type": "ADJ",
+   "date": "Apr 12, 2021",
+   "summary": "The master thief's performance far exceeded that of other Marksmen in the previous version. As such, we've made some adjustments to him."
+  },
+  {
+   "patch": "1.5.38b",
+   "type": "ADJ",
+   "date": "Jan 4, 2021",
+   "summary": "We decided to revert an adjustment to Claude's Ultimate, since its burst was slightly overpowered in the previous patch."
+  },
+  {
+   "patch": "1.5.32",
+   "type": "ADJ",
+   "date": "Nov 24, 2020",
+   "summary": "His damage before purchasing \"Demon Hunter Sword\" has been increased."
+  },
+  {
+   "patch": "1.5.08",
+   "type": "ADJ",
+   "date": "Aug 25, 2020",
+   "summary": "The last adjustment has made Claude less competitive in the early game. Thus, we have slightly strengthened his Skill 1."
+  },
+  {
+   "patch": "1.4.94",
+   "type": "ADJ",
+   "date": "Jul 14, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.70",
+   "type": "ADJ",
+   "date": "Apr 21, 2020",
+   "summary": "Ultimate Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/claude",
+ "updated": "2026-12-19T00:24:03Z"
+}

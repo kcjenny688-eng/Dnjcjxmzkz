@@ -1,0 +1,227 @@
+{
+ "slug": "gatotkaca",
+ "name": "Gatotkaca",
+ "title": "Mighty Legend",
+ "roles": [
+  "Tank",
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 45.17,
+ "pickRate": 0.52,
+ "banRate": 0.31,
+ "overview": "Gatotkaca is a tank that punishes tunneling. His kit is built around one bet: the enemy team will keep attacking him after he taunts them, and he will get stronger the more they do. Break that assumption and he is a slow, escape-less statue with a telegraphed ultimate.",
+ "glance": {
+  "durability": 90,
+  "offense": 30,
+  "control": 90,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/gatotkaca.webp",
+  "banner": "images/banners/gatotkaca.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_96f9dbbc096e0f0a28f9b9e587d06a9c.png"
+ },
+ "build": {
+  "name": "Roam Revitalize Frontline",
+  "cost": 11000,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "antique-cuirass",
+    "name": "Antique Cuirass",
+    "icon": "images/items/antique-cuirass.webp"
+   },
+   {
+    "slug": "radiant-armor",
+    "name": "Radiant Armor",
+    "icon": "images/items/radiant-armor.webp"
+   },
+   {
+    "slug": "chastise-pauldron",
+    "name": "Chastise Pauldron",
+    "icon": "images/items/chastise-pauldron.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "tank",
+   "name": "Emblem Tank Emblem",
+   "icon": "images/emblems/tank.webp"
+  },
+  "talents": [
+   {
+    "slug": "vitality",
+    "name": "Vitality",
+    "icon": "images/talents/vitality.webp"
+   },
+   {
+    "slug": "tenacity",
+    "name": "Tenacity",
+    "icon": "images/talents/tenacity.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "revitalize",
+   "name": "Revitalize",
+   "icon": "images/spells/revitalize.webp"
+  },
+  "swaps": [
+   {
+    "item": "Athenas Shield",
+    "over": "Chastise Pauldron",
+    "note": "Use when the enemy deals mostly magic burst and Radiant Armor alone does not keep you alive through the engage."
+   },
+   {
+    "item": "Blade Armor",
+    "over": "Chastise Pauldron",
+    "note": "Use when the enemy marksman or a crit hero must basic attack you to win fights. Blade Armor reflects damage and cuts critical damage."
+   },
+   {
+    "item": "Guardian Helmet",
+    "over": "Immortality",
+    "note": "Use when you rotate between many short fights and need Max HP and out-of-combat regen more than one revive."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "x-borg",
+    "name": "X.Borg",
+    "delta": 3.1,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "X.Borg's sustain and durability allow them to outlast Gatotkaca's burst combos and win extended trades."
+   },
+   {
+    "slug": "uranus",
+    "name": "Uranus",
+    "delta": 2.8,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Uranus's durability and kit give them a strong matchup advantage against Gatotkaca throughout the game."
+   },
+   {
+    "slug": "lesley",
+    "name": "Lesley",
+    "delta": 2.8,
+    "role": "Marksman/Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "angela",
+    "name": "Angela",
+    "delta": 2.2,
+    "role": "Support",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "aldous",
+    "name": "Aldous",
+    "delta": 2.2,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Aldous's durability and kit give them a strong matchup advantage against Gatotkaca throughout the game."
+   },
+   {
+    "slug": "hylos",
+    "name": "Hylos",
+    "delta": 1.9,
+    "role": "Tank",
+    "tier": "C",
+    "note": "Hylos's durability and kit give them a strong matchup advantage against Gatotkaca throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Slightly increased the hero's early-to-mid game survivability to adapt to the Roaming hero attribute adjustments."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "NERF",
+   "date": "Dec 18, 2025",
+   "summary": "Compared to other Tank heroes, the control duration of Gatotkaca's Skill 2 was too long and easy to cast."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "NERF",
+   "date": "Nov 5, 2024",
+   "summary": "With Thunder Belt, Gatotkaca's full defensive build deals excessive damage. We're reducing his enhanced Basic Attack Damage and shortening the airborne duration."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Increased base Defense to match the adjustments to defensive equipment."
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "We've improved Gatotkaca's Enhanced Basic Attack by making it easier to hit enemies."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "We're slightly increasing Gatot Kaca's access to his Ultimate."
+  },
+  {
+   "patch": "1.5.08",
+   "type": "ADJ",
+   "date": "Aug 25, 2020",
+   "summary": "As a Tank as well as a Fighter, Gatotkaca's current damage is too high, and his opponents can hardly rush away due to the continuous slow effect of his Skill 1. Therefore, we have made the following adjustments."
+  },
+  {
+   "patch": "1.4.94",
+   "type": "ADJ",
+   "date": "Jul 14, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "Passive Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/gatotkaca",
+ "updated": "2026-12-19T00:24:26Z"
+}

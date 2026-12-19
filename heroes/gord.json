@@ -1,0 +1,244 @@
+{
+ "slug": "gord",
+ "name": "Gord",
+ "title": "Professor of the Mystics",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 52.09,
+ "pickRate": 0.54,
+ "banRate": 0.56,
+ "overview": "Gord is a 2016 poke mage kept relevant in 2026 by being one of the cheapest magic-damage pressure tools in the game and one of the easiest to abuse. His entire kit hangs on a single stun skillshot, and every teamfight you win with him comes down to whether you land it from a spot the enemy assassin cannot reach.",
+ "glance": {
+  "durability": 10,
+  "offense": 70,
+  "control": 80,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/gord.webp",
+  "banner": "images/banners/gord.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_9513f5e10ec33f76747732eaf2082259.png"
+ },
+ "build": {
+  "name": "Mid Control Default",
+  "cost": 10530,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "ice-queen-wand",
+    "name": "Ice Queen Wand",
+    "icon": "images/items/ice-queen-wand.webp"
+   },
+   {
+    "slug": "sky-piercer",
+    "name": "Sky Piercer",
+    "icon": "images/items/sky-piercer.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Magic Boots",
+    "over": "Rapid Boots",
+    "note": "Use when slows are not the main threat and you want 10% Cooldown Reduction and 150 HP more than Rapid Boots' slow reduction and regen."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Divine Glaive",
+    "note": "Use against assassins such as Natalia, Ling or Helcurt, who counter Gord by measured win rate. The 2s untargetable window saves you from the first dive."
+   },
+   {
+    "item": "Lightning Truncheon",
+    "over": "Wishing Lantern",
+    "note": "Use when the enemy has no durable front line. Resonate adds a flat echo on a skill every 6s, and Wishing Lantern's current-HP hit is best on high-HP targets."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "natalia",
+    "name": "Natalia",
+    "delta": 3.1,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "helcurt",
+    "name": "Helcurt",
+    "delta": 2.9,
+    "role": "Assassin",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "ling",
+    "name": "Ling",
+    "delta": 2.7,
+    "role": "Assassin",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "benedetta",
+    "name": "Benedetta",
+    "delta": 2.5,
+    "role": "Assassin/Fighter",
+    "tier": "B",
+    "note": "Benedetta's durability and kit give them a strong matchup advantage against Gord throughout the game."
+   },
+   {
+    "slug": "fanny",
+    "name": "Fanny",
+    "delta": 2.4,
+    "role": "Assassin",
+    "tier": "D",
+    "note": "Gord is countered by heroes with gap closers, such as Fanny and Lancelot."
+   },
+   {
+    "slug": "harley",
+    "name": "Harley",
+    "delta": 1.8,
+    "role": "Assassin/Mage",
+    "tier": "C",
+    "note": "Gord performs well against these heroes. Consider picking Gord when you see them on the enemy team."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.95",
+   "type": "NERF",
+   "date": "Aug 4, 2026",
+   "summary": "Slightly reduced his early-to-mid-game damage output."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "BUFF",
+   "date": "Mar 11, 2026",
+   "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution and reduced the cooldown of Skill 1."
+  },
+  {
+   "patch": "1.9.64c",
+   "type": "BUFF",
+   "date": "May 14, 2025",
+   "summary": "Gord struggles to defend himself and counter enemies when they charge at him, so we've optimized the cast speed of his Skill 1 at close range."
+  },
+  {
+   "patch": "1.9.64b",
+   "type": "BUFF",
+   "date": "Apr 22, 2025",
+   "summary": "As Gord is a Mage, we want players to focus on stacking his Passive through skills. Therefore, we've removed the Basic Attack's ability to stack and trigger the Passive. We've increased Skill 2's attack frequency and number of hits, as well as widened the Ultimate's range. We've also added an exclusive aiming indicator for Skill 1 to help players better predict and land shots more precisely, allowing them to better utilize Gord's advantages as a long-range, high-damage Mage and dominate the battlefield. To balance these changes, we've reduced Skill 2's damage."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "BUFF",
+   "date": "Nov 5, 2024",
+   "summary": "As the meta evolves, Gord's competitiveness in the Mid Lane has gradually declined. We are attempting to improve his competitiveness by optimizing the hit experience of his Skill 1."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "Gord's been struggling to hold down his enemies, so we're buffing his Passive, allowing him to inflict a higher slow with multi-skill hits."
+  },
+  {
+   "patch": "1.6.94",
+   "type": "ADJ",
+   "date": "Jun 28, 2022",
+   "summary": "We're granting Gord an enhanced Passive coupled with a freshly optimized control experience, allowing him greater mobility during skill casting."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "Gord made a breakthrough in his research on Mystic magic."
+  },
+  {
+   "patch": "1.4.76",
+   "type": "ADJ",
+   "date": "May 12, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.28",
+   "type": "ADJ",
+   "date": "Nov 19, 2019",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.4.20",
+   "type": "ADJ",
+   "date": "Oct 15, 2019",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/gord",
+ "updated": "2026-12-19T00:24:30Z"
+}

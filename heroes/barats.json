@@ -1,0 +1,289 @@
+{
+ "slug": "barats",
+ "name": "Barats",
+ "title": "Dino Rider",
+ "roles": [
+  "Tank",
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 51.78,
+ "pickRate": 0.48,
+ "banRate": 1.56,
+ "overview": "Barats is a tank jungler who only looks simple when the fight starts on his terms. He is pickable when your team can play around a slow, stack-dependent frontliner and punish one swallowed target. He is a trap when the enemy draft can kite, cleanse, or shred a giant HP bar before Detona reaches the wall.",
+ "glance": {
+  "durability": 100,
+  "offense": 30,
+  "control": 90,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/barats.webp",
+  "banner": "images/banners/barats.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_6495be044c2d28106e200f6918391d54.png"
+ },
+ "build": {
+  "name": "Jungle Stack Bruiser",
+  "cost": 11330,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "thunder-belt",
+    "name": "Thunder Belt",
+    "icon": "images/items/thunder-belt.webp"
+   },
+   {
+    "slug": "brute-force-breastplate",
+    "name": "Brute Force Breastplate",
+    "icon": "images/items/brute-force-breastplate.webp"
+   },
+   {
+    "slug": "guardian-helmet",
+    "name": "Guardian Helmet",
+    "icon": "images/items/guardian-helmet.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "common",
+   "name": "Emblem Basic Common Emblem",
+   "icon": "images/emblems/common.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "war-cry",
+    "name": "War Cry",
+    "icon": "images/talents/war-cry.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Warrior Boots",
+    "over": "Tough Boots",
+    "note": "Use against a mostly physical enemy team. Warrior Boots add 18 Physical Defense, and up to 20 more for 3s after each physical hit."
+   },
+   {
+    "item": "Dominance Ice",
+    "over": "Immortality",
+    "note": "Use against healer or shield drafts. Lifebane cuts the shield and HP regen of enemies within 5 units to 60%."
+   },
+   {
+    "item": "Athenas Shield",
+    "over": "Immortality",
+    "note": "Use against magic burst. Yve, Gord, Alice, and Valir beat Barats by 2.6 to 3.3 pp (all ranks, 7 days). Athena's Shield cuts magic damage by 25%."
+   },
+   {
+    "item": "Radiant Armor",
+    "over": "Immortality",
+    "note": "Use against repeated magic damage. Radiant Armor has 40 Magic Defense and adds more for each magic hit, up to 6 stacks."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "x-borg",
+    "name": "X.Borg",
+    "delta": 5.5,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "Across Barats's matchups, Barats is weakest once matches pass 16 minutes. Take the game long with X.Borg."
+   },
+   {
+    "slug": "gord",
+    "name": "Gord",
+    "delta": 3.4,
+    "role": "Mage",
+    "tier": "A",
+    "note": "Across Barats's matchups, Barats is weakest once matches pass 16 minutes. Take the game long with Gord."
+   },
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 3.2,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": "Across Barats's matchups, Barats is weakest once matches pass 16 minutes. Take the game long with Alice."
+   },
+   {
+    "slug": "alpha",
+    "name": "Alpha",
+    "delta": 2.8,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Across Barats's matchups, Barats is weakest once matches pass 16 minutes. Take the game long with Alpha."
+   },
+   {
+    "slug": "valir",
+    "name": "Valir",
+    "delta": 2.7,
+    "role": "Mage",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "balmond",
+    "name": "Balmond",
+    "delta": 2.6,
+    "role": "Fighter",
+    "tier": "D",
+    "note": "Across Barats's matchups, Barats is weakest once matches pass 16 minutes. Take the game long with Balmond."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "NERF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments. However, Barats was already strong in this patch, so we've reduced his Physical Bonus for balance."
+  },
+  {
+   "patch": "2.1.40a",
+   "type": "BUFF",
+   "date": "Dec 31, 2025",
+   "summary": "Ultimate Cooldown"
+  },
+  {
+   "patch": "2.1.40",
+   "type": "BUFF",
+   "date": "Dec 18, 2025",
+   "summary": "The payoff for landing Barats' Ultimate was low, while missing it was too punishing. Therefore, we've made some adjustments to improve this."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "ADJ",
+   "date": "Jun 18, 2025",
+   "summary": "Due to Resilience enhancement, Barats became difficult to control when stacking too much Resilience. Therefore, we've reduced his Resilience gained while compensating with other attributes."
+  },
+  {
+   "patch": "1.9.42e",
+   "type": "BUFF",
+   "date": "Feb 13, 2025",
+   "summary": "We've slightly increased Barats' early-to-mid-game combat capability, hoping to bring him back into the spotlight."
+  },
+  {
+   "patch": "1.8.78c",
+   "type": "ADJ",
+   "date": "May 27, 2024",
+   "summary": "Lowered his early and mid game Jungling Speed and performance."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Increased base Defense to match the adjustments to defensive equipment."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Reduced mana cost to increase his sustainability without any Creep buff."
+  },
+  {
+   "patch": "1.7.20b",
+   "type": "ADJ",
+   "date": "Oct 24, 2022",
+   "summary": "Ultimate Max HP"
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "Barats and Detona are stealing too much of the spotlight in higher play."
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "Barats' survivability was greatly boosted in previous adjustments, but his overall abilities didn't meet expectations. In light of this we've slightly increased his output capabilities to return them to a reasonable range."
+  },
+  {
+   "patch": "1.5.52",
+   "type": "ADJ",
+   "date": "Feb 1, 2021",
+   "summary": "Based on our research and analysis, we decided to nerf their damage when they were equipped with defensive builds. We have also increased their defense attributes to make them more a Tank than a Fighter. As compensation for damage output, we enhanced their damage when they were equipped with DPS builds."
+  },
+  {
+   "patch": "1.5.38",
+   "type": "ADJ",
+   "date": "Dec 15, 2020",
+   "summary": "We want to give enemies more time to dodge the control effect of his Ultimate. Besides, we've optimized the stacks of Big Guy to make it easier to keep being stacked. Accordingly, we've adjusted his Attributes to maintain a balance."
+  },
+  {
+   "patch": "1.5.24b",
+   "type": "ADJ",
+   "date": "Nov 5, 2020",
+   "summary": "In the last patch, we underestimated the enhancement of his durability, making Barats one of the most tanky heroes. We hope the following adjustments will bring him back to a reasonable level."
+  },
+  {
+   "patch": "1.5.24",
+   "type": "ADJ",
+   "date": "Oct 25, 2020",
+   "summary": "We hope Barats performance will be more balanced both at advantages and disadvantages."
+  },
+  {
+   "patch": "1.5.08",
+   "type": "NEW",
+   "date": "Aug 25, 2020",
+   "summary": "Hero Feature: The Desert King who can absorb energy and become bigger!"
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Big Guy",
+   "desc": "Each time Barats and Detona deal damage to a target, Detona gains 1 stack of [Big Guy] for a period of time, capped at 25 stacks. For each stack of [Big Guy]. Detona gains increased body size, Physical & Magic Defense, and Resilience. When [Big Guy] reaches 16 stacks, Detona will [trample] the target with his Basic Attack, dealing extra damage to enemies within a round area and slow them."
+  },
+  {
+   "label": "Skill 1",
+   "name": "So-Called Teamwork",
+   "desc": "Detona spits contaminated oil in the fan-shaped area in front, dealing damage to enemies within the area and slowing them. Then Barats drops the firecracker onto the contaminated oil from his bag and ignites it, dealing damage to enemies within the area. The area of effect of this skill scales with the stack number of [Big Guy]."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Missile Expert",
+   "desc": "Barats launches a missile to the designated area. Upon landing, a blast of flame spouts out from the rear of the missile, dealing damage to the enemies in a straight line and pushing them toward Barats a certain distance."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Detona's Welcome",
+   "desc": "Detona locks onto an enemy hero. If the target doesn't leave Detona's hunting range within a period of time, Detona will devour the target, suppressing the target for a period of time. During this period, Barats is immune to control effects and unable to move while still being able to turn direction. Then Detona spits the target out a certain distance, dealing damage to the target. If the target is knocked into other enemy heroes or walls, the target and the enemy heroes that it was knocked into will take extra damage and be stunned. The damage of this skill scales with the stack number of [Big Guy]. By learning this skill, Detona gains some stacks of [Big Guy] immediately after each respawn. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/barats",
+ "updated": "2026-12-19T00:23:47Z"
+}

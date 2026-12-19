@@ -1,0 +1,256 @@
+{
+ "slug": "aulus",
+ "name": "Aulus",
+ "title": "Warrior of Ferocity",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 53.46,
+ "pickRate": 0.4,
+ "banRate": 4.3,
+ "overview": "Aulus is a bruiser for drafts that can hold an enemy in the fight long enough for Fighting Spirit to take over. His rework turned him away from old crit patience and toward contact, control-immunity timing, and repeated area pressure. Pick him when your team can start the first crack.",
+ "glance": {
+  "durability": 60,
+  "offense": 60,
+  "control": 10,
+  "difficulty": 20
+ },
+ "image": {
+  "portrait": "images/heroes/aulus.webp",
+  "banner": "images/banners/aulus.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_1366d775809e52ee6526b5b58d93cdff.png"
+ },
+ "build": {
+  "name": "Jungle Default Bruiser",
+  "cost": 11230,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "brute-force-breastplate",
+    "name": "Brute Force Breastplate",
+    "icon": "images/items/brute-force-breastplate.webp"
+   },
+   {
+    "slug": "rose-gold-meteor",
+    "name": "Rose Gold Meteor",
+    "icon": "images/items/rose-gold-meteor.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "killing-spree",
+    "name": "Killing Spree",
+    "icon": "images/talents/killing-spree.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Immortality",
+    "over": "Malefic Roar",
+    "note": "Use for final Lord fights when one revive is worth more than extra penetration."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Queens Wings",
+    "note": "Use when one burst chain can kill Aulus before he acts. Frozen gives 2s of damage immunity, but he cannot move or cast."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Malefic Roar",
+    "note": "Use when shields or regen let targets survive the first Cleaving Axe. Lifebane cuts Shield and HP Regen effects to 60%."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 2.5,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": "Alice's durability and kit give them a strong matchup advantage against Aulus throughout the game."
+   },
+   {
+    "slug": "estes",
+    "name": "Estes",
+    "delta": 2.1,
+    "role": "Support",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "floryn",
+    "name": "Floryn",
+    "delta": 2.1,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "freya",
+    "name": "Freya",
+    "delta": 2.0,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Freya's durability and kit give them a strong matchup advantage against Aulus throughout the game."
+   },
+   {
+    "slug": "balmond",
+    "name": "Balmond",
+    "delta": 1.9,
+    "role": "Fighter",
+    "tier": "D",
+    "note": "Balmond's durability and kit give them a strong matchup advantage against Aulus throughout the game."
+   },
+   {
+    "slug": "gloo",
+    "name": "Gloo",
+    "delta": 3.2,
+    "role": "Tank",
+    "tier": "A",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.16a",
+   "type": "NERF",
+   "date": "Oct 14, 2026",
+   "summary": "Reduced Aulus's sustainability while retaining his early-to-mid game burst potential."
+  },
+  {
+   "patch": "2.2.16",
+   "type": "BUFF",
+   "date": "Sep 16, 2026",
+   "summary": "Aulus takes too long to ramp up, struggles to finish off enemies, and lacks survivability in extended fights. We're addressing these issues by accelerating his ramp-up, condensing his damage into a shorter window, and improving his HP Regen."
+  },
+  {
+   "patch": "2.1.90",
+   "type": "BUFF",
+   "date": "Jul 2, 2026",
+   "summary": "To reinforce his role as a Fighter reliant on sustained Basic Attacks, we've improved Aulus's sustainability and ability to stay on targets, while slightly reducing his mid-to-late game damage for balance."
+  },
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Adjusted Aulus's damage composition, making him more threatening to low-HP targets while improving his pursuit capabilities."
+  },
+  {
+   "patch": "2.1.67a",
+   "type": "BUFF",
+   "date": "May 14, 2026",
+   "summary": "Reduced the time Aulus needs to reach max Fighting Spirit stacks, while reducing his combat capability at max stacks for balance."
+  },
+  {
+   "patch": "1.9.42",
+   "type": "BUFF",
+   "date": "Dec 18, 2024",
+   "summary": "With these changes, we aim to improve Aulus's passive stacking mechanics and laning sustainability, while giving him more initiative in combat. Now Aulus's The Power of Axe is more powerful, able to actively slow enemies and deal more damage at full Fighting Spirit stacks."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "As a Fighter who relies on Basic Attack and farming, Aulus currently has a long farming period, and his survivability is limited by his reliance on damage-dealing Equipment, making him very hard to play and unpopular. We adjusted Aulus' farming experience, and increased Aulus' sustained damage and survivability, while reducing his burst from Crit Equipment. We hope that Aulus will be able to maintain his excellent sustained damage while taking more damage in team fights to better fit his feature."
+  },
+  {
+   "patch": "1.8.08",
+   "type": "ADJ",
+   "date": "Aug 8, 2023",
+   "summary": "We're trying to increase Aulus's laning sustainability in the early game and make it easier for him to join teamfights in the late game."
+  },
+  {
+   "patch": "1.7.32b",
+   "type": "ADJ",
+   "date": "Nov 11, 2022",
+   "summary": "We fixed some issues with Aulus' Skill 1. However, because these fixes would make him too powerful, we reduced the damage of his Ultimate to compensate."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "We hope to see the following changes improve players' user experience with Aulus, and reduce his reliance upon damage-dealing equipment. This way he'll be more capable of taking on a role where he works well whether on the offensive or defensive. Because of these major changes, we're resetting Aulus' three builds."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "We're pulling out some of Aulus's power early on to make him a \"proper late game hero."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "Aulus's ready to crush more skulls with his sharpened battleaxe."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "We're slightly boosting Aulus's mobility and making some changes to his recommended builds."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "We're further boosting Aulus's performance in the late game and the Basic Attacks' casting experience but slightly restricting his powers in the early game."
+  },
+  {
+   "patch": "1.6.10",
+   "type": "ADJ",
+   "date": "Aug 23, 2021",
+   "summary": "Aulus will be available for purchase on August 31st. Launch week 30% OFF. A ferocious warrior who gets stronger as he fights. With powers that unlock with level, Aulus has the ability to dominate the battlefield in the late game."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/aulus",
+ "updated": "2026-12-19T00:23:41Z"
+}

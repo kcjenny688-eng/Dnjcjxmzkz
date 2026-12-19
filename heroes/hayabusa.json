@@ -1,0 +1,256 @@
+{
+ "slug": "hayabusa",
+ "name": "Hayabusa",
+ "title": "Crimson Shadow",
+ "roles": [
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 47.92,
+ "pickRate": 0.74,
+ "banRate": 1.39,
+ "overview": "Hayabusa is an isolation assassin. He is designed to stack all four Shadow Marks on one target, delete that target, and leave before the fight starts, because the ult's hits are drawn to marked enemies. If your draft cannot create a window where one target carries every mark, Hayabusa is the wrong jungler.",
+ "glance": {
+  "durability": 40,
+  "offense": 50,
+  "control": 10,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/hayabusa.webp",
+  "banner": "images/banners/hayabusa.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_9cc074562291a02644a0ddae28eeaa42.png"
+ },
+ "build": {
+  "name": "Jungle Pickoff Default",
+  "cost": 11950,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "hunter-strike",
+    "name": "Hunter Strike",
+    "icon": "images/items/hunter-strike.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   },
+   {
+    "slug": "sea-halberd",
+    "name": "Sea Halberd",
+    "icon": "images/items/sea-halberd.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "war-cry",
+    "name": "War Cry",
+    "icon": "images/talents/war-cry.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Immortality",
+    "over": "Blade Of Despair",
+    "note": "Use when the enemy can kill you in the fight after your first Shadow Kill. Immortal revives you 2.5s after death (210s cooldown)."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Sea Halberd",
+    "note": "Use when one burst can kill you after you commit. Frozen makes you untargetable and immune to damage for 2s (100s cooldown), and skills you already cast are not interrupted."
+   },
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Sea Halberd",
+    "note": "Use when the enemy has no healer or shield, so Lifebane adds little. Lifeline gives a shield and 50% Movement Speed below 30% HP (60s cooldown)."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "saber",
+    "name": "Saber",
+    "delta": 2.6,
+    "role": "Assassin",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "fredrinn",
+    "name": "Fredrinn",
+    "delta": 2.2,
+    "role": "Tank/Fighter",
+    "tier": "A",
+    "note": "Fredrinn's durability and kit give them a strong matchup advantage against Hayabusa throughout the game."
+   },
+   {
+    "slug": "eudora",
+    "name": "Eudora",
+    "delta": 1.8,
+    "role": "Mage",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "zhask",
+    "name": "Zhask",
+    "delta": 1.7,
+    "role": "Mage",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "estes",
+    "name": "Estes",
+    "delta": 1.6,
+    "role": "Support",
+    "tier": "A",
+    "note": "Estes's protective abilities and vision control make it difficult for Hayabusa to find isolated targets."
+   },
+   {
+    "slug": "aamon",
+    "name": "Aamon",
+    "delta": 2.7,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.95a",
+   "type": "BUFF",
+   "date": "Aug 25, 2026",
+   "summary": "We noticed that as an Assassin, Hayabusa's Skill 1 damage was a bit low and Skill 2 was hard to land. Most of his strength came from Ultimate, a skill that requires little execution, which didn't match his ninja identity. So we've made some adjustments to Hayabusa."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "NERF",
+   "date": "Dec 18, 2025",
+   "summary": "Hayabusa's Skill 2 allowed him to reach the backline too easily. For balance, we've reduced its distance. To compensate, we've also increased his skill cast frequency."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "ADJ",
+   "date": "Jun 18, 2025",
+   "summary": "Hayabusa's combo reward is disproportionately high compared to its difficulty, making him an almost insurmountable threat to back-row heroes in high-rank matches. His marks should test the player's skill more while offering greater rewards."
+  },
+  {
+   "patch": "1.9.64",
+   "type": "NERF",
+   "date": "Mar 18, 2025",
+   "summary": "Hayabusa could eliminate enemy backliners in the late game with a full-hit Ultimate, even without any Passive stacks. This straightforward burst damage reduces the skill expression expected of the ninja. To address this, we've adjusted the damage structure of his Ultimate."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "ADJ",
+   "date": "Sep 18, 2024",
+   "summary": "Currently, Hayabusa is extremely dominant in both professional tournaments and high-rank matches. We've decided to slightly reduce his damage. At the same time, we've optimized the striking speed of his Ultimate, allowing Hayabusa to perform many impressive plays in the late game when combined with his Skill 2."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "We have increased Hayabusa's Jungling Speed, as well as his laning, pushing, and combat capabilities in the late game."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "We removed the Ultimate's Energy cost to match the purple Buff adjustments. We also improved Hayabusa's skill combo experience and his Jungling speed in the early game; now his Energy no longer limits the casting of his Ultimate, and he can also cast Retribution during his Ultimate to deal enough damage or attack the Lord or Turtle."
+  },
+  {
+   "patch": "1.8.66",
+   "type": "ADJ",
+   "date": "Mar 13, 2024",
+   "summary": "We want Hayabusa to use less Energy on his Ultimate and focus more on his shurikens."
+  },
+  {
+   "patch": "1.8.56b",
+   "type": "ADJ",
+   "date": "Feb 26, 2024",
+   "summary": "Compared to other junglers, Hayabusa seems weak in early game combat and jungling. Therefore, we further enhanced Hayabusa's game performance without Ultimate."
+  },
+  {
+   "patch": "1.7.58",
+   "type": "ADJ",
+   "date": "Feb 14, 2023",
+   "summary": "Hayabusa is currently overperforming, so we're slightly reducing his early to mid game damage."
+  },
+  {
+   "patch": "1.7.20b",
+   "type": "ADJ",
+   "date": "Oct 24, 2022",
+   "summary": "Slightly increased Hayabusa's early-game damage, and allowed for a larger margin of error in the late game."
+  },
+  {
+   "patch": "1.6.34",
+   "type": "ADJ",
+   "date": "Nov 25, 2021",
+   "summary": "The previous adjustments were proven less effective, so we're going a bit harder this time."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "Life's been too easy for Hayabusa with his new mobility tools, so we're slowing him down a bit."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "Hayabusa is a classic Assassin hero in MLBB. In this revamp, we kept his skill features and optimized his visuals and skill casting experience. Hayabusa can now shuttle between his phantoms more easily, and the attack animation and clarity of his Ultimate were also greatly improved. Be sure to check them out."
+  },
+  {
+   "patch": "1.4.76",
+   "type": "ADJ",
+   "date": "May 12, 2020",
+   "summary": "Ultimate Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/hayabusa",
+ "updated": "2026-12-19T00:24:47Z"
+}

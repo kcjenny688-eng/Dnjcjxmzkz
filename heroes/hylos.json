@@ -1,0 +1,237 @@
+{
+ "slug": "hylos",
+ "name": "Hylos",
+ "title": "Grand Warden",
+ "roles": [
+  "Tank"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.05,
+ "pickRate": 0.24,
+ "banRate": 0.21,
+ "overview": "Hylos is not a tank in the classical engage sense. He is a mobile wall that trades Tigreal-style catch potential for the one thing no other tank can replicate: the ability to out-sustain a 5v1 and drag your squishies wherever they need to be. Pick him when your draft is built around that sustain, not around his ultimate.",
+ "glance": {
+  "durability": 100,
+  "offense": 20,
+  "control": 80,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/hylos.webp",
+  "banner": "images/banners/hylos.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_195ad9af866afaab415ae23a6be13b45.png"
+ },
+ "build": {
+  "name": "Roam Front Line",
+  "cost": 10830,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "clock-of-destiny",
+    "name": "Clock of Destiny",
+    "icon": "images/items/clock-of-destiny.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "thunder-belt",
+    "name": "Thunder Belt",
+    "icon": "images/items/thunder-belt.webp"
+   },
+   {
+    "slug": "chastise-pauldron",
+    "name": "Chastise Pauldron",
+    "icon": "images/items/chastise-pauldron.webp"
+   },
+   {
+    "slug": "athenas-shield",
+    "name": "Athena's Shield",
+    "icon": "images/items/athenas-shield.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "tank",
+   "name": "Emblem Tank Emblem",
+   "icon": "images/emblems/tank.webp"
+  },
+  "talents": [
+   {
+    "slug": "firmness",
+    "name": "Firmness",
+    "icon": "images/talents/firmness.webp"
+   },
+   {
+    "slug": "tenacity",
+    "name": "Tenacity",
+    "icon": "images/talents/tenacity.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "revitalize",
+   "name": "Revitalize",
+   "icon": "images/spells/revitalize.webp"
+  },
+  "swaps": [
+   {
+    "item": "Antique Cuirass",
+    "over": "Athenas Shield",
+    "note": "Use against physical skill burst: Deter lowers the attacker's physical damage by 8% for 2s after each skill hit, up to 3 stacks."
+   },
+   {
+    "item": "Radiant Armor",
+    "over": "Chastise Pauldron",
+    "note": "Use against a team of mostly magic damage dealers, where Chastise's attack speed cut does little."
+   },
+   {
+    "item": "Blade Armor",
+    "over": "Chastise Pauldron",
+    "note": "Use against basic attack carries: Blade Armor reflects damage and slows the attacker, which chains into Ring of Punishment."
+   },
+   {
+    "item": "Immortality",
+    "over": "Thunder Belt",
+    "note": "Use when one death before an objective decides the game and Hylos must buy a second body."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "x-borg",
+    "name": "X.Borg",
+    "delta": 3.5,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "Across Hylos's matchups, Hylos is weakest in the early game. Apply pressure with X.Borg before Hylos can scale."
+   },
+   {
+    "slug": "valir",
+    "name": "Valir",
+    "delta": 2.8,
+    "role": "Mage",
+    "tier": "S",
+    "note": "Across Hylos's matchups, Hylos is weakest in the early game. Apply pressure with Valir before Hylos can scale."
+   },
+   {
+    "slug": "karrie",
+    "name": "Karrie",
+    "delta": 2.8,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Hylos is countered by high mobility heroes like Karrie and Lesley, as they are hard for him to lock down and can also take him out."
+   },
+   {
+    "slug": "yve",
+    "name": "Yve",
+    "delta": 2.6,
+    "role": "Mage",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "cici",
+    "name": "Cici",
+    "delta": 2.4,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Across Hylos's matchups, Hylos is weakest in the early game. Apply pressure with Cici before Hylos can scale."
+   },
+   {
+    "slug": "kimmy",
+    "name": "Kimmy",
+    "delta": 2.3,
+    "role": "Marksman/Mage",
+    "tier": "C",
+    "note": "Across Hylos's matchups, Hylos is weakest in the early game. Apply pressure with Kimmy before Hylos can scale."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.16",
+   "type": "ADJ",
+   "date": "Sep 16, 2026",
+   "summary": "Hylos's previous passive effects were underwhelming, so we've adjusted them to make his growth attributes more consistent."
+  },
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Increased Hylos's survivability to adapt to the Roaming hero attribute adjustments."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "ADJ",
+   "date": "Sep 18, 2024",
+   "summary": "Benefiting from the adjustments to some equipment, Hylos has gradually shown dominance in Ranked matches. We hope to maintain Hylos's strong early-game performance, so this adjustment reduces his durability in the late game."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Reduced the Mana Cost of some skills to match the purple Buff adjustment. Increased base Defense to match the adjustments to defensive equipment."
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "While Hylos may have more legs than most heroes, he still lacks mobility. We've improved his ability to give chase by making some adjustments to his Skill 1 and Ultimate, while slightly tuning down his damage and survivability. This should make him a better team player."
+  },
+  {
+   "patch": "1.7.32c",
+   "type": "ADJ",
+   "date": "Nov 30, 2022",
+   "summary": "We hope Hylos can use his Ultimate more often."
+  },
+  {
+   "patch": "1.7.20b",
+   "type": "ADJ",
+   "date": "Oct 24, 2022",
+   "summary": "We want to keep his Attack Speed reduction gameplay while trimming down his other parameters."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "We're shifting some of Hylos's power to the late game."
+  },
+  {
+   "patch": "1.4.28",
+   "type": "ADJ",
+   "date": "Nov 19, 2019",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.4.20",
+   "type": "ADJ",
+   "date": "Oct 15, 2019",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Skill 2 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/hylos",
+ "updated": "2026-12-19T00:24:52Z"
+}

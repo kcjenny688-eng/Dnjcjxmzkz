@@ -1,0 +1,262 @@
+{
+ "slug": "alice",
+ "name": "Alice",
+ "title": "Queen of Blood",
+ "roles": [
+  "Tank",
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 50.29,
+ "pickRate": 0.72,
+ "banRate": 12.39,
+ "overview": "Alice is a drain-aura frontliner who wins fights by staying inside the enemy formation longer than their damage can hold. Pick her when the enemy team must stand near tanks or objectives to play the game. Avoid her when anti-heal, true damage, or repeated disengage can break the Blood Banquet loop before it pays you back.",
+ "glance": {
+  "durability": 50,
+  "offense": 50,
+  "control": 70,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/alice.webp",
+  "banner": "images/banners/alice.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_18300163a5a912a84adb52b8d59b4618.png"
+ },
+ "build": {
+  "name": "EXP Sustain Frontline",
+  "cost": 10750,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "clock-of-destiny",
+    "name": "Clock of Destiny",
+    "icon": "images/items/clock-of-destiny.webp"
+   },
+   {
+    "slug": "oracle",
+    "name": "Oracle",
+    "icon": "images/items/oracle.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "concentrated-energy",
+    "name": "Concentrated Energy",
+    "icon": "images/items/concentrated-energy.webp"
+   },
+   {
+    "slug": "brute-force-breastplate",
+    "name": "Brute Force Breastplate",
+    "icon": "images/items/brute-force-breastplate.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "tank",
+   "name": "Emblem Tank Emblem",
+   "icon": "images/emblems/tank.webp"
+  },
+  "talents": [
+   {
+    "slug": "vitality",
+    "name": "Vitality",
+    "icon": "images/talents/vitality.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "brave-smite",
+    "name": "Brave Smite",
+    "icon": "images/talents/brave-smite.webp"
+   }
+  ],
+  "spell": {
+   "slug": "vengeance",
+   "name": "Vengeance",
+   "icon": "images/spells/vengeance.webp"
+  },
+  "swaps": [
+   {
+    "item": "Dominance Ice",
+    "over": "Glowing Wand",
+    "note": "Use against sustain fighters or carries near you during Blood Banquet. Lifebane's aura suppresses healing on all nearby enemies, and Fortress Shield scales hybrid defense per enemy hero in range."
+   },
+   {
+    "item": "Queens Wings",
+    "over": "Brute Force Breastplate",
+    "note": "Use when burst damage is dropping you low before the second Doom Waltz cycle. Demonize gives 30% damage reduction below 40% HP."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Brute Force Breastplate",
+    "note": "Use against late-game pickoff comps where one stasis can buy time for your team to collapse."
+   },
+   {
+    "item": "Ice Queen Wand",
+    "over": "Concentrated Energy",
+    "note": "Use when mobile frontliners keep leaving your aura before the second skill cycle connects. Ice Bound slows on each skill hit."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "angela",
+    "name": "Angela",
+    "delta": 4.5,
+    "role": "Support",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "karrie",
+    "name": "Karrie",
+    "delta": 4.3,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "floryn",
+    "name": "Floryn",
+    "delta": 3.9,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "diggie",
+    "name": "Diggie",
+    "delta": 3.9,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "estes",
+    "name": "Estes",
+    "delta": 3.6,
+    "role": "Support",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "valir",
+    "name": "Valir",
+    "delta": 3.5,
+    "role": "Mage",
+    "tier": "S",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+  },
+  {
+   "patch": "2.1.18a",
+   "type": "BUFF",
+   "date": "Sep 29, 2025",
+   "summary": "Alice's mobility in the early-mid game was too weak, so we've strengthened her mobility when her passive is activated."
+  },
+  {
+   "patch": "2.1.18",
+   "type": "ADJ",
+   "date": "Sep 17, 2025",
+   "summary": "A Powerful Abyss Queen Who Dominates the Late Game Alice, the Blood Demon Queen, awakens to new power! The Queen makes her move in advance, preparing for the upcoming conquest of the Abyss."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "ADJ",
+   "date": "Sep 18, 2024",
+   "summary": "Increased Alice's Max Mana in conjunction with equipment adjustments."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "As one of Alice's core equipment, the revamp of Clock of Destiny slightly reduced her damage but greatly increased her survivability. We recognize this change. This time, we slightly increased her Max Mana in the early game."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Increased the Mana Regen to match the purple Buff adjustment."
+  },
+  {
+   "patch": "1.8.47b",
+   "type": "ADJ",
+   "date": "Jan 10, 2024",
+   "summary": "After the last update, Alice has become overwhelmingly powerful for other lanes as a Jungler in the mid to high Ranks. Though we'd like to see her shine in other lanes, her performance in Jungle should be more balanced."
+  },
+  {
+   "patch": "1.8.08",
+   "type": "ADJ",
+   "date": "Aug 8, 2023",
+   "summary": "We adjusted Alice's Passive against Siege Minions and changed the skill effects accordingly to balance things out."
+  },
+  {
+   "patch": "1.7.32c",
+   "type": "ADJ",
+   "date": "Nov 30, 2022",
+   "summary": "Alice's early-to-mid game performance was still below expectations, so we're improving her growth again."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "The mana cost for Alice's Ultimate was a little too harsh in the early game and limited her performance in the early-mid game. We have also optimized Alice's passive."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Currently, Alice's attributes and role make it hard for her to settle on a build. We'd like to strengthen her role as a tanky mage and promote the mechanic around her blood orbs. Compared to Magic Power, Alice will now benefit more from equipment featuring Mana and durability. We've also updated Alice's default recommended gear."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "We're lowering the mana cost of Alice's Ultimate to boost her performance in extended battles."
+  },
+  {
+   "patch": "1.5.38",
+   "type": "ADJ",
+   "date": "Dec 15, 2020",
+   "summary": "Alice appeared to become overpowering as players master the mechanics of this hero, so we've made some adjustments to the base values of her Ultimate."
+  },
+  {
+   "patch": "1.5.16b",
+   "type": "BUFF",
+   "date": "Oct 11, 2020",
+   "summary": "We’ve strengthened her in the early game."
+  },
+  {
+   "patch": "1.5.16",
+   "type": "ADJ",
+   "date": "Sep 20, 2020",
+   "summary": "As a Mage who need to fight face to face against the enemies, Alice relies heavily on her Ultimate's damage and restoration, which makes her lack combat ability during the cooldown of her Ultimate. Therefore, we have redesigned her Ultimate. We hope Alice could be a durable Mage & Tank. To ensure the balance, we have nerfed the effects of her Skill 1 and Ultimate. Besides, we have added a new effect to Skill 1 so that the player can see the location of the Blood Stream."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/alice",
+ "updated": "2026-12-19T00:23:33Z"
+}

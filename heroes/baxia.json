@@ -1,0 +1,268 @@
+{
+ "slug": "baxia",
+ "name": "Baxia",
+ "title": "Mystic Tortoise",
+ "roles": [
+  "Tank"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 45.87,
+ "pickRate": 0.05,
+ "banRate": 0.1,
+ "overview": "Baxia is the tank you pick when the enemy draft plans to win by healing through your damage. He is not a blind engage roamer. He is a moving anti-sustain zone that needs terrain, follow-up damage, and a clear target list before the lobby starts.",
+ "glance": {
+  "durability": 100,
+  "offense": 30,
+  "control": 60,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/baxia.webp",
+  "banner": "images/banners/baxia.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_80e408203869ca99302af195ac4f756c.png"
+ },
+ "build": {
+  "name": "Roam Anti-Sustain Default",
+  "cost": 11670,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "athenas-shield",
+    "name": "Athena's Shield",
+    "icon": "images/items/athenas-shield.webp"
+   },
+   {
+    "slug": "antique-cuirass",
+    "name": "Antique Cuirass",
+    "icon": "images/items/antique-cuirass.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   },
+   {
+    "slug": "guardian-helmet",
+    "name": "Guardian Helmet",
+    "icon": "images/items/guardian-helmet.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "tank",
+   "name": "Emblem Tank Emblem",
+   "icon": "images/emblems/tank.webp"
+  },
+  "talents": [
+   {
+    "slug": "vitality",
+    "name": "Vitality",
+    "icon": "images/talents/vitality.webp"
+   },
+   {
+    "slug": "tenacity",
+    "name": "Tenacity",
+    "icon": "images/talents/tenacity.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Radiant Armor",
+    "over": "Athenas Shield",
+    "note": "Use against repeated magic ticks or burn patterns instead of one burst mage opening."
+   },
+   {
+    "item": "Blade Armor",
+    "over": "Antique Cuirass",
+    "note": "Use when a basic-attack marksman is forced to keep hitting you during objective fights."
+   },
+   {
+    "item": "Warrior Boots",
+    "over": "Tough Boots",
+    "note": "Use only when the enemy damage is heavily physical and control duration is not stopping your roll."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "x-borg",
+    "name": "X.Borg",
+    "delta": 6.1,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "X.Borg's durability and kit give them a strong matchup advantage against Baxia throughout the game."
+   },
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 3.0,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Lolita's durability and kit give them a strong matchup advantage against Baxia throughout the game."
+   },
+   {
+    "slug": "karrie",
+    "name": "Karrie",
+    "delta": 2.8,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Baxia is countered by agile Marksmen who deal True Damage like Karrie and Lesley because they can easily stay out of Baxia's range while dealing massive damage to him."
+   },
+   {
+    "slug": "khaleed",
+    "name": "Khaleed",
+    "delta": 2.4,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "Khaleed's durability and kit give them a strong matchup advantage against Baxia throughout the game."
+   },
+   {
+    "slug": "fanny",
+    "name": "Fanny",
+    "delta": 2.3,
+    "role": "Assassin",
+    "tier": "D",
+    "note": null
+   },
+   {
+    "slug": "nolan",
+    "name": "Nolan",
+    "delta": 2.2,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.90",
+   "type": "NERF",
+   "date": "Jul 2, 2026",
+   "summary": "Reduced Baxia's damage output and jungling speed."
+  },
+  {
+   "patch": "2.1.40a",
+   "type": "NERF",
+   "date": "Dec 31, 2025",
+   "summary": "Slightly reduced this hero's damage in the early game."
+  },
+  {
+   "patch": "1.9.91",
+   "type": "NERF",
+   "date": "Jul 2, 2025",
+   "summary": "Reduced survivability in the early and mid game, while slightly increasing survivability in the late game."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "NERF",
+   "date": "Jun 18, 2025",
+   "summary": "Following adjustments to the equipment with Healing Reduction, the Healing Reduction of his Passive is also reduced accordingly."
+  },
+  {
+   "patch": "1.9.42e",
+   "type": "BUFF",
+   "date": "Feb 13, 2025",
+   "summary": "We want to ensure that even in the early game, Baxia's Skill 2 only enters a longer cooldown when it misses."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "Lowered early game Damage Reduction and late game skill cooldown."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Increased base Defense to match the adjustments to defensive equipment."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "The stun duration increase we introduced made Baxia's 1st Skill too good of an initiation skill in the early-to-mid game, so we're increasing its cooldown time."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Slightly enhanced the effects of his Skill 1."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "Increased Baxia's ability to counter heroes with strong HP Regen and made his second skill more forgiving to use."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "Baxia's been dominating the Jungle in the new meta. We're putting the brakes on his damage and mid-to-late game durability while still revving him on with early initiation power."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "We're boosting Baxia's initiation potential in the early game."
+  },
+  {
+   "patch": "1.5.24",
+   "type": "ADJ",
+   "date": "Oct 25, 2020",
+   "summary": "We've weakened his durability and benefits of charging, which will lead to a high requirement of the skill hit rate, while his attacks still have a great impact on enemies."
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.36",
+   "type": "ADJ",
+   "date": "Dec 17, 2019",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.28",
+   "type": "ADJ",
+   "date": "Nov 19, 2019",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/baxia",
+ "updated": "2026-12-19T00:23:48Z"
+}

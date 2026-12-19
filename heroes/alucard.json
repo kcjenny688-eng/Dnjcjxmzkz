@@ -1,0 +1,227 @@
+{
+ "slug": "alucard",
+ "name": "Alucard",
+ "title": "Demon Hunter",
+ "roles": [
+  "Fighter",
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.55,
+ "pickRate": 0.4,
+ "banRate": 0.27,
+ "overview": "Alucard is a lifesteal skirmisher, not a blind carry button. He wins when the enemy draft lets him chain skills into passive dashes without being pinned, and he looks ordinary when every entrance gets answered by suppression, knockups, or burst before his sustain starts working.",
+ "glance": {
+  "durability": 50,
+  "offense": 50,
+  "control": 10,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/alucard.webp",
+  "banner": "images/banners/alucard.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_0f51b6906e08897aa02330d65b0deeac.png"
+ },
+ "build": {
+  "name": "Jungle Sustain Default",
+  "cost": 12470,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "endless-battle",
+    "name": "Endless Battle",
+    "icon": "images/items/endless-battle.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "icon": "images/talents/weapon-master.webp"
+   },
+   {
+    "slug": "temporal-reign",
+    "name": "Temporal Reign",
+    "icon": "images/talents/temporal-reign.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Immortality",
+    "over": "Malefic Roar",
+    "note": "Use when one early death gives the enemy the Lord or the Turtle. Immortality revives you after 2.5s, with a 210s cooldown."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Malefic Roar",
+    "note": "Use when one enemy skill can kill you inside your ult window. You are untargetable for 2s but cannot move or cast while frozen."
+   },
+   {
+    "item": "Antique Cuirass",
+    "over": "Malefic Roar",
+    "note": "Use when physical skill burst reaches you before you can stack War Axe. Each skill hit cuts the attacker's physical damage by 8%, up to 3 stacks."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "khufra",
+    "name": "Khufra",
+    "delta": 3.0,
+    "role": "Tank",
+    "tier": "S",
+    "note": "Khufra's crowd control can lock down Alucard's mobility, shutting down engages before they start."
+   },
+   {
+    "slug": "fredrinn",
+    "name": "Fredrinn",
+    "delta": 2.9,
+    "role": "Tank/Fighter",
+    "tier": "A",
+    "note": "Fredrinn's durability and kit give them a strong matchup advantage against Alucard throughout the game."
+   },
+   {
+    "slug": "melissa",
+    "name": "Melissa",
+    "delta": 2.6,
+    "role": "Marksman",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "barats",
+    "name": "Barats",
+    "delta": 2.6,
+    "role": "Tank/Fighter",
+    "tier": "A",
+    "note": "Barats's crowd control can lock down Alucard's mobility, shutting down engages before they start."
+   },
+   {
+    "slug": "thamuz",
+    "name": "Thamuz",
+    "delta": 2.5,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Thamuz's durability and kit give them a strong matchup advantage against Alucard throughout the game."
+   },
+   {
+    "slug": "tigreal",
+    "name": "Tigreal",
+    "delta": 2.0,
+    "role": "Tank",
+    "tier": "D",
+    "note": "Tigreal's crowd control can lock down Alucard's mobility, shutting down engages before they start."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.30",
+   "type": "NERF",
+   "date": "Nov 4, 2025",
+   "summary": "Alucard's scaling ability is too strong in the current patch, so we've reduced his mid to late-game damage to restore balance."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "We aim to balance creep-clearing speeds across all Junglers. Currently, Alucard's creep-clearing speed is a bit too slow."
+  },
+  {
+   "patch": "1.9.42",
+   "type": "ADJ",
+   "date": "Dec 18, 2024",
+   "summary": "Slightly increased the pause after Skill and adjusted the cooldown as compensation."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Improved the smoothness of casting follow-on skills."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "We want to bridge the gap between Alucard's damage against single and multiple enemies, and improve his sustained damage without Ultimate."
+  },
+  {
+   "patch": "1.8.08",
+   "type": "ADJ",
+   "date": "Aug 8, 2023",
+   "summary": "We're optimizing Alucard's damage ratios and making him perform better without the Ultimate."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "Enhanced Alucard's mobility."
+  },
+  {
+   "patch": "1.7.32c",
+   "type": "ADJ",
+   "date": "Nov 30, 2022",
+   "summary": "We hope that the following changes will allow him more room to manoeuvre during his Ultimate, giving him an easier time in high-ranked play. We're balancing it out by reducing his Ultimate duration and mobility."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "A slight damage boost to help Alucard transition more smoothly into the late game."
+  },
+  {
+   "patch": "1.5.24b",
+   "type": "ADJ",
+   "date": "Nov 5, 2020",
+   "summary": "Skill 2 Base Damage"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/alucard",
+ "updated": "2026-12-19T00:23:35Z"
+}

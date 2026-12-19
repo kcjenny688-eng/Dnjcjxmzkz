@@ -1,0 +1,220 @@
+{
+ "slug": "nolan",
+ "name": "Nolan",
+ "title": "Cosmic Wayfinder",
+ "roles": [
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.58,
+ "pickRate": 1.7,
+ "banRate": 36.5,
+ "overview": "Nolan is the assassin whose damage does not exist until two of his rifts touch. Pick him when your draft has peel for a short setup window and a squishy backline you can actually reach. Pick anything else when the enemy already locked Phoveus, Khufra, or Franco.",
+ "glance": {
+  "durability": 30,
+  "offense": 60,
+  "control": 20,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/nolan.webp",
+  "banner": "images/banners/nolan.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_9012ee9f73fbb4db4e1953e5fb5172e1.png"
+ },
+ "build": {
+  "name": "Jungle Rift Burst",
+  "cost": 12080,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "blade-of-the-heptaseas",
+    "name": "Blade of the Heptaseas",
+    "icon": "images/items/blade-of-the-heptaseas.webp"
+   },
+   {
+    "slug": "hunter-strike",
+    "name": "Hunter Strike",
+    "icon": "images/items/hunter-strike.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   },
+   {
+    "slug": "endless-battle",
+    "name": "Endless Battle",
+    "icon": "images/items/endless-battle.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Tough Boots",
+    "over": "Magic Boots",
+    "note": "Use when the enemy has chain control and tenacity matters more than the faster rift cycles of Magic Boots."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Endless Battle",
+    "note": "Use when one burst or crowd control chain kills Nolan right after the dive. Frozen makes him untargetable for 2s."
+   },
+   {
+    "item": "Immortality",
+    "over": "Blade Of Despair",
+    "note": "Use once shutdown risk is higher than the value of the last raw damage slot, before the final objective fights."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "saber",
+    "name": "Saber",
+    "delta": 3.6,
+    "role": "Assassin",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "natalia",
+    "name": "Natalia",
+    "delta": 3.3,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Across Nolan's matchups, Nolan is weakest once matches pass 16 minutes. Take the game long with Natalia."
+   },
+   {
+    "slug": "dori",
+    "name": "Dori",
+    "delta": 1.8,
+    "role": "Mage",
+    "tier": "D",
+    "note": "Across Nolan's matchups, Nolan is weakest once matches pass 16 minutes. Take the game long with Dori."
+   },
+   {
+    "slug": "hilda",
+    "name": "Hilda",
+    "delta": 1.8,
+    "role": "Fighter/Tank",
+    "tier": "A",
+    "note": "Hilda's sustain and durability allow them to outlast Nolan's burst combos and win extended trades."
+   },
+   {
+    "slug": "masha",
+    "name": "Masha",
+    "delta": 1.7,
+    "role": "Fighter/Tank",
+    "tier": "S",
+    "note": "Masha's durability and kit give them a strong matchup advantage against Nolan throughout the game."
+   },
+   {
+    "slug": "jawhead",
+    "name": "Jawhead",
+    "delta": 1.7,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Across Nolan's matchups, Nolan is weakest once matches pass 16 minutes. Take the game long with Jawhead."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "NERF",
+   "date": "Dec 16, 2026",
+   "summary": "Slightly reduced his early-to-mid-game damage output."
+  },
+  {
+   "patch": "2.1.90",
+   "type": "BUFF",
+   "date": "Jul 2, 2026",
+   "summary": "Slightly increased Nolan's sustainability."
+  },
+  {
+   "patch": "2.1.30a",
+   "type": "BUFF",
+   "date": "Nov 27, 2025",
+   "summary": "Enhanced the hero's mobility and sustained combat capability in the mid to late game."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "Slightly increased his early-game damage and sustained combat capability."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "ADJ",
+   "date": "Sep 18, 2024",
+   "summary": "Enhancing Nolan's killing abilities while slightly reducing his mobility for balance."
+  },
+  {
+   "patch": "1.8.56",
+   "type": "ADJ",
+   "date": "Jan 31, 2024",
+   "summary": "We want to give other heroes more chances to counter Nolan's attack while improving his own lane clearing experience."
+  },
+  {
+   "patch": "1.8.30b",
+   "type": "ADJ",
+   "date": "Nov 14, 2023",
+   "summary": "Increasing Nolan's Ultimate CD has suppressed him from achieving the snowball effect, but his farm speed and high mobility are still quite strong in the early and mid game. We hope to change this with a small nerf."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "Slightly nerfed Nolan's combos in early and mid game."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "A scholar who traversed the multiverse and can cut through dimensions. The hero will be launched on 9/30/2023 (Server Time)."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/nolan",
+ "updated": "2026-12-19T00:26:05Z"
+}

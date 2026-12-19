@@ -1,0 +1,243 @@
+{
+ "slug": "change",
+ "name": "Chang'e",
+ "title": "Moon Palace Immortal",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 47.95,
+ "pickRate": 0.54,
+ "banRate": 0.29,
+ "overview": "Chang'e is a siege mage who converts mana into map pressure. Her rabbit companion grants a permanent shield, enhanced basics that chew through towers, and a Meteor Shower ultimate that turns jungle corridors into no-go zones. She is not a burst mage: she is sustained-fire artillery that forces the enemy to choose between defending a split push and contesting an objective.",
+ "glance": {
+  "durability": 40,
+  "offense": 80,
+  "control": 20,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/change.webp",
+  "banner": "images/banners/change.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_46cfe9c30e8a14f85b4d022496aca274.png"
+ },
+ "build": {
+  "name": "Mid Siege Default",
+  "cost": 12240,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "lightning-truncheon",
+    "name": "Lightning Truncheon",
+    "icon": "images/items/lightning-truncheon.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Genius Wand",
+    "over": "Wishing Lantern",
+    "note": "Use when the enemy front line stacks Magic Defense and nobody else on your team reduces it."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Wishing Lantern",
+    "note": "Use when one dive combo can break the Crescent Moon shield and kill you before Meteor Shower finishes."
+   },
+   {
+    "item": "Blood Wings",
+    "over": "Glowing Wand",
+    "note": "Use when the enemy has little healing or shielding and you need a shield to survive the first dive."
+   },
+   {
+    "item": "Immortality",
+    "over": "Wishing Lantern",
+    "note": "Use in late games where one failed escape ends the match, and your team can carry the damage."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 5.6,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Lolita's durability and kit give them a strong matchup advantage against Chang'e throughout the game."
+   },
+   {
+    "slug": "esmeralda",
+    "name": "Esmeralda",
+    "delta": 2.8,
+    "role": "Tank/Mage",
+    "tier": "C",
+    "note": "Esmeralda's durability and kit give them a strong matchup advantage against Chang'e throughout the game."
+   },
+   {
+    "slug": "gloo",
+    "name": "Gloo",
+    "delta": 2.5,
+    "role": "Tank",
+    "tier": "A",
+    "note": "Gloo's durability and kit give them a strong matchup advantage against Chang'e throughout the game."
+   },
+   {
+    "slug": "claude",
+    "name": "Claude",
+    "delta": 2.2,
+    "role": "Marksman",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "popol-and-kupa",
+    "name": "Popol and Kupa",
+    "delta": 2.1,
+    "role": "Marksman",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "irithel",
+    "name": "Irithel",
+    "delta": 2.0,
+    "role": "Marksman",
+    "tier": "A",
+    "note": "Chang'e performs well against these heroes. Consider picking Chang'e when you see them on the enemy team."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.61",
+   "type": "ADJ",
+   "date": "Mar 11, 2026",
+   "summary": "Adjusted the hero to align with Mage Attributes and Mana Cost adjustments."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "ADJ",
+   "date": "Nov 4, 2025",
+   "summary": "Chang'e's tower pushing efficiency in the early-mid game is too high compared to other Mages, so we reduced her enhanced Basic Attack Damage and balanced it by reducing Skill 1's mid-late game cooldown."
+  },
+  {
+   "patch": "1.9.64c",
+   "type": "ADJ",
+   "date": "May 14, 2025",
+   "summary": "Chang'e's damage output is relatively weak without her Ultimate, so we've reduced the Ultimate's cooldown but lowered its Magic Bonus for balance."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "We want Chang'e to be able to deal good damage without high Passive stacks, and enhance her ability to slow the enemies at the same time."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "Skill 2's casting experience optimized, Basic Attack damage increased."
+  },
+  {
+   "patch": "1.5.88",
+   "type": "ADJ",
+   "date": "Jun 14, 2021",
+   "summary": "Chang'e is puzzled, wondering why the power her Crescent Moon has been sensing is waning."
+  },
+  {
+   "patch": "1.5.16b",
+   "type": "NERF",
+   "date": "Oct 11, 2020",
+   "summary": "We’ve weakened her in the early game while keeping her the same in the late game."
+  },
+  {
+   "patch": "1.5.16",
+   "type": "ADJ",
+   "date": "Sep 20, 2020",
+   "summary": "Skill 1 Base slow effect"
+  },
+  {
+   "patch": "1.4.76",
+   "type": "ADJ",
+   "date": "May 12, 2020",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.4.70",
+   "type": "ADJ",
+   "date": "Apr 21, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.36",
+   "type": "ADJ",
+   "date": "Dec 17, 2019",
+   "summary": "Ultimate Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/change",
+ "updated": "2026-12-19T00:23:57Z"
+}

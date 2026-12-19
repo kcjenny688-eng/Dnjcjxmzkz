@@ -1,0 +1,208 @@
+{
+ "slug": "eudora",
+ "name": "Eudora",
+ "title": "Lightning Weaver",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 50.56,
+ "pickRate": 1.7,
+ "banRate": 33.24,
+ "overview": "Eudora was the throwaway tutorial mage for nine years, then patch 2.1.47 quietly turned her into a burst mage with real teamfight reach. The 2.1.88 buff (patch notes) extended Superconductor to 5 seconds, and that window now decides every fight she enters. She is no longer the joke pick, but she is also not free.",
+ "glance": {
+  "durability": 10,
+  "offense": 80,
+  "control": 80,
+  "difficulty": 20
+ },
+ "image": {
+  "portrait": "images/heroes/eudora.webp",
+  "banner": "images/banners/eudora.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_87b2a655b254c136dce8976e21935a80.png"
+ },
+ "build": {
+  "name": "Mid Burst Pickoff",
+  "cost": 11840,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "genius-wand",
+    "name": "Genius Wand",
+    "icon": "images/items/genius-wand.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "blood-wings",
+    "name": "Blood Wings",
+    "icon": "images/items/blood-wings.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Rapid Boots",
+    "over": "Arcane Boots",
+    "note": "Use when enemy slows or chain control stop you from kiting after the stun. Rapid Boots give 55 Movement Speed and 35% Slow Reduction instead of 10 Magic Penetration and 15 Magic Power."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Blood Wings",
+    "note": "Use when one diver can reach you before the stun lands and you need Frozen to survive the first commit."
+   },
+   {
+    "item": "Lightning Truncheon",
+    "over": "Glowing Wand",
+    "note": "Use when the enemy has no healing or shield sustain and you run out of Mana in long fights. It gives 400 Mana, 10% Cooldown Reduction, and an echo of 255 (+85% Total Magic Power)."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "atlas",
+    "name": "Atlas",
+    "delta": 3.0,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Atlas's durability and kit give them a strong matchup advantage against Eudora throughout the game."
+   },
+   {
+    "slug": "masha",
+    "name": "Masha",
+    "delta": 2.7,
+    "role": "Fighter/Tank",
+    "tier": "S",
+    "note": "Masha's durability and kit give them a strong matchup advantage against Eudora throughout the game."
+   },
+   {
+    "slug": "barats",
+    "name": "Barats",
+    "delta": 2.3,
+    "role": "Tank/Fighter",
+    "tier": "A",
+    "note": "Barats's durability and kit give them a strong matchup advantage against Eudora throughout the game."
+   },
+   {
+    "slug": "leomord",
+    "name": "Leomord",
+    "delta": 2.3,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "Leomord's durability and kit give them a strong matchup advantage against Eudora throughout the game."
+   },
+   {
+    "slug": "aulus",
+    "name": "Aulus",
+    "delta": 2.2,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Aulus's durability and kit give them a strong matchup advantage against Eudora throughout the game."
+   },
+   {
+    "slug": "lancelot",
+    "name": "Lancelot",
+    "delta": 1.8,
+    "role": "Assassin",
+    "tier": "D",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.16a",
+   "type": "NERF",
+   "date": "Oct 14, 2026",
+   "summary": "Eudora was too oppressive in the early to mid game, so we've slightly reduced her Ultimate's damage at all levels."
+  },
+  {
+   "patch": "2.1.90",
+   "type": "BUFF",
+   "date": "Jul 2, 2026",
+   "summary": "Slightly reduced the hero's Mana Cost."
+  },
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "We've adjusted Eudora's Skill 1 to make triggering lightning chains easier."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "BUFF",
+   "date": "Mar 11, 2026",
+   "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have also reduced her skill downtime in the early and mid game."
+  },
+  {
+   "patch": "1.9.64",
+   "type": "BUFF",
+   "date": "Mar 18, 2025",
+   "summary": "As a burst-damage Mage, Eudora was experiencing significant Mana shortages. We have optimized her skills' Mana Costs to address this issue. We will also be revamping this classic hero in the future. Stay tuned!"
+  },
+  {
+   "patch": "1.7.68",
+   "type": "ADJ",
+   "date": "Mar 22, 2023",
+   "summary": "We want players to be able to use Eudora's skills based on the situation, instead of always starting with Skill 2."
+  },
+  {
+   "patch": "1.5.88b",
+   "type": "ADJ",
+   "date": "Jul 9, 2021",
+   "summary": "Skill 1 Base Damage"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/eudora",
+ "updated": "2026-12-19T00:24:17Z"
+}

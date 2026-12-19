@@ -1,0 +1,285 @@
+{
+ "slug": "harith",
+ "name": "Harith",
+ "title": "Time Traveler",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 48.15,
+ "pickRate": 0.17,
+ "banRate": 0.07,
+ "overview": "Harith is a hybrid dash-loop mage played in the Gold Lane, not a burst mage. He does not one-shot, he does not rotate cleanly for ganks, and he does almost nothing useful for the first six minutes. What he does do is turn a single skill cast into a two-minute cooldown cycle that an unprepared draft cannot peel off a backline.",
+ "glance": {
+  "durability": 40,
+  "offense": 50,
+  "control": 10,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/harith.webp",
+  "banner": "images/banners/harith.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_d228a823b477fdf6c458c829c2e62bcf.png"
+ },
+ "build": {
+  "name": "Gold Dash Loop Default",
+  "cost": 11910,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "starlium-scythe",
+    "name": "Starlium Scythe",
+    "icon": "images/items/starlium-scythe.webp"
+   },
+   {
+    "slug": "feather-of-heaven",
+    "name": "Feather of Heaven",
+    "icon": "images/items/feather-of-heaven.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "enchanted-talisman",
+    "name": "Enchanted Talisman",
+    "icon": "images/items/enchanted-talisman.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "vengeance",
+   "name": "Vengeance",
+   "icon": "images/spells/vengeance.webp"
+  },
+  "swaps": [
+   {
+    "item": "Blood Wings",
+    "over": "Enchanted Talisman",
+    "note": "Use when the first burst decides the fight: Guard gives an 800 (+100% Total Magic Power) shield and Movement Speed for the dash loop."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Enchanted Talisman",
+    "note": "Use when one hard engage can kill you before Zaman Force gives enough dash space."
+   },
+   {
+    "item": "Concentrated Energy",
+    "over": "Enchanted Talisman",
+    "note": "Use when fights last long enough for repeated Magic Damage to stack Recharge before the backline resets."
+   },
+   {
+    "item": "Arcane Boots",
+    "over": "Magic Boots",
+    "note": "Use against low-Magic-Defense lanes when early kill pressure matters more than reaching the cooldown loop faster."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 5.6,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Phoveus's durability and kit give them a strong matchup advantage against Harith throughout the game."
+   },
+   {
+    "slug": "edith",
+    "name": "Edith",
+    "delta": 3.9,
+    "role": "Tank/Marksman",
+    "tier": "A",
+    "note": "Edith's durability and kit give them a strong matchup advantage against Harith throughout the game."
+   },
+   {
+    "slug": "minsitthar",
+    "name": "Minsitthar",
+    "delta": 3.1,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Minsitthar's CC abilities disrupt Harith's aggressive playstyle, preventing clean dives and resets."
+   },
+   {
+    "slug": "akai",
+    "name": "Akai",
+    "delta": 2.9,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Akai's CC abilities disrupt Harith's aggressive playstyle, preventing clean dives and resets."
+   },
+   {
+    "slug": "odette",
+    "name": "Odette",
+    "delta": 2.6,
+    "role": "Mage",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "freya",
+    "name": "Freya",
+    "delta": 2.3,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Freya's durability and kit give them a strong matchup advantage against Harith throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.67",
+   "type": "BUFF",
+   "date": "Apr 22, 2026",
+   "summary": "We have slightly adjusted Harith's power curve while maintaining his strong early-to-mid game performance, enabling him to take on the Jungler role."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "NERF",
+   "date": "Dec 18, 2025",
+   "summary": "Harith has been crowding out other Marksmen in the Gold Lane. To address this, his mid to late game damage has been reduced, while his survivability has been increased to adjust his power curve."
+  },
+  {
+   "patch": "1.9.64b",
+   "type": "NERF",
+   "date": "Apr 22, 2025",
+   "summary": "Increased the speed of Synchro Fission's first phase (while keeping the explosion unchanged and still occurring after the first phase) to better align with the animation. Additionally, we've fixed an issue where the skill would sometimes deal no damage. However, this makes it easier to hit targets with Skill 1, so we've decided to reduce its damage. We've observed that Harith is already quite strong in the current patch, so we're reducing the Shield value of Skill 2 in the late game."
+  },
+  {
+   "patch": "1.9.42b",
+   "type": "NERF",
+   "date": "Jan 1, 2025",
+   "summary": "After improving the control experience of Skill 2, Harith's damage output efficiency has increased too much. We plan to slightly nerf him."
+  },
+  {
+   "patch": "1.9.42",
+   "type": "BUFF",
+   "date": "Dec 18, 2024",
+   "summary": "Optimized Skill 2 control experience: Greatly increased dashing speed while slightly reducing dash distance, significantly shortening the dash duration to enhance the combo experience. Also increased Basic Attack Range to maintain the distance for following up Skill 2 with a Basic Attack."
+  },
+  {
+   "patch": "1.8.92b",
+   "type": "ADJ",
+   "date": "Jun 26, 2024",
+   "summary": "After the previous adjustment, Harith was still too powerful in the Gold Lane during the laning phase."
+  },
+  {
+   "patch": "1.8.78c",
+   "type": "ADJ",
+   "date": "May 27, 2024",
+   "summary": "Harith's suppression in the Gold Lane was a bit too high, so we reduced his survivability."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Significantly improved the smoothness of his skill combos, while slighty reducing his damage for balance."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "Experimental adjustments: Harith's Passive does not work well against the high level CCs. So, we've changed it to enhance Harith's survivability."
+  },
+  {
+   "patch": "1.7.20b",
+   "type": "ADJ",
+   "date": "Oct 24, 2022",
+   "summary": "Slightly strengthened the development of Harith's equipment in the late game."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "We're boosting Harith's combat ability in the early to mid game and reducing the mana cost of his Skill 2."
+  },
+  {
+   "patch": "1.6.58",
+   "type": "ADJ",
+   "date": "Feb 21, 2022",
+   "summary": "Early to mid game damage slightly increased."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "We want Harith's mistakes to be less punishing. Also giving him a boost in his early game performance."
+  },
+  {
+   "patch": "1.5.38",
+   "type": "ADJ",
+   "date": "Dec 15, 2020",
+   "summary": "Skill 2 Base Shield"
+  },
+  {
+   "patch": "1.5.08",
+   "type": "ADJ",
+   "date": "Aug 25, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.50",
+   "type": "ADJ",
+   "date": "Feb 11, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.36",
+   "type": "ADJ",
+   "date": "Dec 17, 2019",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.20",
+   "type": "ADJ",
+   "date": "Oct 15, 2019",
+   "summary": "Passive Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/harith",
+ "updated": "2026-12-19T00:24:42Z"
+}

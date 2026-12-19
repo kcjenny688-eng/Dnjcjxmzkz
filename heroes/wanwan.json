@@ -1,0 +1,320 @@
+{
+ "slug": "wanwan",
+ "name": "Wanwan",
+ "title": "Agile Tiger",
+ "roles": [
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 48.13,
+ "pickRate": 0.21,
+ "banRate": 0.26,
+ "overview": "Wanwan is not a marksman who farms and wins by existing. She is a draft bet that says you can flank the enemy carry four times, hit every weakness, and cash the ultimate before a suppression lands. When that bet is wrong, her ult feels like a decoration on a squishy body.",
+ "glance": {
+  "durability": 20,
+  "offense": 60,
+  "control": 30,
+  "difficulty": 80
+ },
+ "image": {
+  "portrait": "images/heroes/wanwan.webp",
+  "banner": null,
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_44bfa1dc44deb8d7620605faaa9ffae7.png"
+ },
+ "build": {
+  "name": "Gold Lane Default",
+  "cost": 12010,
+  "items": [
+   {
+    "slug": "corrosion-scythe",
+    "name": "Corrosion Scythe",
+    "icon": "images/items/corrosion-scythe.webp"
+   },
+   {
+    "slug": "windtalker",
+    "name": "Windtalker",
+    "icon": "images/items/windtalker.webp"
+   },
+   {
+    "slug": "malefic-gun",
+    "name": "Malefic Gun",
+    "icon": "images/items/malefic-gun.webp"
+   },
+   {
+    "slug": "haass-claws",
+    "name": "Haas's Claws",
+    "icon": "images/items/haass-claws.webp"
+   },
+   {
+    "slug": "rose-gold-meteor",
+    "name": "Rose Gold Meteor",
+    "icon": "images/items/rose-gold-meteor.webp"
+   },
+   {
+    "slug": "wind-of-nature",
+    "name": "Wind of Nature",
+    "icon": "images/items/wind-of-nature.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "marksman",
+   "name": "Emblem Marksman Emblem",
+   "icon": "images/emblems/marksman.webp"
+  },
+  "talents": [
+   {
+    "slug": "swift",
+    "name": "Swift",
+    "icon": "images/talents/swift.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "weakness-finder",
+    "name": "Weakness Finder",
+    "icon": "images/talents/weakness-finder.webp"
+   }
+  ],
+  "spell": {
+   "slug": "inspire",
+   "name": "Inspire",
+   "icon": "images/spells/inspire.webp"
+  },
+  "swaps": [
+   {
+    "item": "Berserkers Fury",
+    "over": "Wind Of Nature",
+    "note": "Use when the enemy has no physical burst that can reach you, and more crit damage matters more than Wind Chant."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Malefic Gun",
+    "note": "Use when shields, HP regen, or bruisers with high extra HP keep the marked target alive through Crossbow of Tang."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 7.9,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Phoveus's sustain and durability allow them to outlast Wanwan's burst combos and win extended trades."
+   },
+   {
+    "slug": "lunox",
+    "name": "Lunox",
+    "delta": 3.9,
+    "role": "Mage",
+    "tier": "A",
+    "note": "Lunox's burst damage can eliminate Wanwan before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "delta": 3.7,
+    "role": "Marksman",
+    "tier": "S",
+    "note": "Bruno's burst damage can eliminate Wanwan before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "irithel",
+    "name": "Irithel",
+    "delta": 3.6,
+    "role": "Marksman",
+    "tier": "A",
+    "note": "Irithel's burst damage can eliminate Wanwan before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "faramis",
+    "name": "Faramis",
+    "delta": 3.2,
+    "role": "Support/Mage",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "cyclops",
+    "name": "Cyclops",
+    "delta": 3.2,
+    "role": "Mage",
+    "tier": "A",
+    "note": "Across Wanwan's matchups, Wanwan is weakest in the early game. Apply pressure with Cyclops before Wanwan can scale."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "Increased Wanwan's damage in the mid-to-late game."
+  },
+  {
+   "patch": "2.1.67",
+   "type": "BUFF",
+   "date": "Apr 22, 2026",
+   "summary": "Slightly increased the hero's early-game laning capability."
+  },
+  {
+   "patch": "1.9.91",
+   "type": "NERF",
+   "date": "Jul 2, 2025",
+   "summary": "Slightly reduced Wanwan's damage in the mid to late game."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "Due to Wanwan's unique \"move after each attack\" mechanic, her sustained damage is weaker than most Marksmen. We have increased her Attack Speed to compensate for this."
+  },
+  {
+   "patch": "1.8.56",
+   "type": "ADJ",
+   "date": "Jan 31, 2024",
+   "summary": "Wanwan still has incredible agility. We tried to reduce her jump speed to balance it out, but it really affected her control experience. This time we will reduce her jump distance to weaken her ability to chase and kite with minimal impact on her control experience."
+  },
+  {
+   "patch": "1.8.20b",
+   "type": "ADJ",
+   "date": "Oct 18, 2023",
+   "summary": "We reduced Wanwan's dash speed in the last few patches to make it easier for her opponents. However, since we increased the cooldown of her control removal ability, the dash speed nerf seemed unnecessary. So we're reverting Wanwan's dash speed change to improve her gameplay."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "It is very difficult to counter a Marksman hero with unlimited dashes and control removal. In the past, we have tried different approaches to balance this between pro matches and top-level Ranked matches but none of them worked as intended. This time, we decided to adjust Wanwan's skill 2, which will require Wanwan players to be more careful about when to use this skill. However, we have also increased Wanwan's damage and mobility in the hopes that she will perform differently depending on the skill of the player."
+  },
+  {
+   "patch": "1.7.82b",
+   "type": "ADJ",
+   "date": "Jun 4, 2023",
+   "summary": "The recent Basic Attack updates have greatly enhanced Wanwan's ability to dash continuously, giving her too much mobility and survivability in the late game so we're nerfing this aspect for balance."
+  },
+  {
+   "patch": "1.7.68",
+   "type": "ADJ",
+   "date": "Mar 22, 2023",
+   "summary": "With fewer Weaknesses to hit, more players have been enjoying Wanwan, but it also made it harder for her opponents to counter her Ultimate. Therefore, we want to make it easier to escape her Ultimate while not affecting her power. After the changes, the locked target can more easily get out of lock range, and frontline heroes can move to block Wanwan's crossbow attacks to tank the damage. To compensate, we buffed Wanwan's damage, and how much she gains from Movement Speed bonuses in the early and mid game (Wanwan should get extra Movement Speed to take advantage of this)."
+  },
+  {
+   "patch": "1.7.44b",
+   "type": "ADJ",
+   "date": "Dec 23, 2022",
+   "summary": "Even with the previous nerfs, Wanwan still benefited too much from the new equipment, so we've made some additional adjustments."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "We're adjusting Wanwan's skill 1 to make it easier for her enemies, especially Marksman, to counter her in battle. Meanwhile, we're making slight adjustments and optimizations to her Ultimate by lowering the gain from Attack Effects to balance Attack Effects gained from equipment."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "We had reduced her Passive from 4 to 3 stacks to give Wanwan more chances to use her Ultimate. We want to retain this change while still giving the enemy a greater chance to counter her. Wanwan will now need to choose her targets more carefully instead of just farming stacks in the front row and locking on to squishier targets farther back."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "Wanwan's been shining a bit too bright ever since we lowered the requirement to unlock her Ultimate. We expect the following adjustment to give victims caught by her Crossbow some room for counterplay."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "We're glad to see that more and more players have mastered Wanwan since the last optimization, but she may have been rising too much in power. We're slightly nerfing her damage to address this."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "Wanwan has been many players' favorite thanks to her fun skill mechanics, but the casting difficulty of her Ultimate may have been a bit too high all this time. In this patch, we're lowering the casting difficulty in hopes of letting more players better experience her charm."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "Early game strength slightly increased."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "We don't mean to send Wanwan to the Jungle through this adjustment, but to slightly reduce the gap between her and other Marksmen's jungling speed in the late game."
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "Slightly weakened her strength in laning and optimized her gameplay about hitting enemies' Weaknesses."
+  },
+  {
+   "patch": "1.5.32",
+   "type": "ADJ",
+   "date": "Nov 24, 2020",
+   "summary": "Ultimate Physical Attack Bonus"
+  },
+  {
+   "patch": "1.4.50",
+   "type": "ADJ",
+   "date": "Feb 11, 2020",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.4.36",
+   "type": "ADJ",
+   "date": "Dec 17, 2019",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.28",
+   "type": "NEW",
+   "date": "Nov 19, 2019",
+   "summary": "Diamond 599, BP 32000, Launch week 30% Diamonds OFF. Available from November 26th. (Server Time). Hero Specialty: A smart and agile girl with hidden weapons."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Tiger Pace",
+   "desc": "Wanwan reveals the Weakness and the position of enemy Heroes hit by her weapons. She deals True Damage equal to the targets' Max HP when hitting their Weaknesses. If she hits all Weaknesses of the target, she will increase the damage dealt to the target. Wanwan can move a short distance when she throws a Sleeve Dart. The speed of this movement scales with the attack speed."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Swallow's Path",
+   "desc": "Wanwan throws a Fire Swallow in a designated direction, dealing Physical Damage to enemies along the path and triggering Tiger Pace. For every several seconds, Wanwan restores a Swallow Dagger from the Fire Swallow, dealing Physical Damage to enemies in the path and slowing them down. The enemy hit by the Swallow Dagger twice will be stunned."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Needles in Flowers",
+   "desc": "Wanwan removes all CC from herself immediately, triggers Tiger Pace and looes deadly needles to nearby enemies."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Crossbow of Tang",
+   "desc": "Wanwan activates her crossbow and shoots arrows to enemies. Each arrow deals Physical Damage. While the crossbow is activated, if Wanwan kills an enemy hero, she will switch to attacking another target, activate her crossbow for extra several more seconds, and increase her Attack Speed (capped at 3 times). When Wanwan takes back her crossbow or kills an enemy hero, Tiger Pace will be triggered. Crossbow of Tang can only be cast to enemies whose Weaknesses are all hit. The shooting of Crossbow of Tang will be regarded as Basic Attack. And the amount of the arrows she shoots scales with her Attack Speed. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/wanwan",
+ "updated": "2026-12-19T00:26:29Z"
+}

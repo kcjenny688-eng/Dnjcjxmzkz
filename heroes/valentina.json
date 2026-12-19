@@ -1,0 +1,259 @@
+{
+ "slug": "valentina",
+ "name": "Valentina",
+ "title": "Prophetess of the Night",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 43.85,
+ "pickRate": 0.14,
+ "banRate": 0.09,
+ "overview": "Valentina is not a blind-pick mage anymore. She is a draft tax on teams that bring one great ultimate and one fragile mid lane. When the enemy gives her both, she dictates the fight shape before Lord even spawns.",
+ "glance": {
+  "durability": 50,
+  "offense": 40,
+  "control": 40,
+  "difficulty": 80
+ },
+ "image": {
+  "portrait": "images/heroes/valentina.webp",
+  "banner": "images/banners/valentina.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_24837021ec9d7aaf41b13fa55b6d13c9.png"
+ },
+ "build": {
+  "name": "Mid Lane Default",
+  "cost": 12090,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "lightning-truncheon",
+    "name": "Lightning Truncheon",
+    "icon": "images/items/lightning-truncheon.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "blood-wings",
+    "name": "Blood Wings",
+    "icon": "images/items/blood-wings.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Tough Boots",
+    "over": "Magic Boots",
+    "note": "Use when the enemy chains stuns or slows and you must live through the first control before you steal."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Glowing Wand",
+    "note": "Use against a diver such as Saber when the enemy has little healing or shield value for Lifebane to cut."
+   },
+   {
+    "item": "Immortality",
+    "over": "Blood Wings",
+    "note": "Use in closing fights where one death after a stolen engage ultimate loses the game outright."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 3.2,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Phoveus's sustain and durability allow them to outlast Valentina's burst combos and win extended trades."
+   },
+   {
+    "slug": "hylos",
+    "name": "Hylos",
+    "delta": 3.0,
+    "role": "Tank",
+    "tier": "C",
+    "note": "Hylos's durability and kit give them a strong matchup advantage against Valentina throughout the game."
+   },
+   {
+    "slug": "chip",
+    "name": "Chip",
+    "delta": 2.9,
+    "role": "Support/Tank",
+    "tier": "C",
+    "note": "Chip's durability and kit give them a strong matchup advantage against Valentina throughout the game."
+   },
+   {
+    "slug": "marcel",
+    "name": "Marcel",
+    "delta": 2.8,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "minsitthar",
+    "name": "Minsitthar",
+    "delta": 2.3,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Minsitthar's durability and kit give them a strong matchup advantage against Valentina throughout the game."
+   },
+   {
+    "slug": "silvanna",
+    "name": "Silvanna",
+    "delta": 1.9,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Silvanna's durability and kit give them a strong matchup advantage against Valentina throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.61",
+   "type": "ADJ",
+   "date": "Mar 11, 2026",
+   "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution and increased the damage of Skill 1 to enhance early laning and wave-clearing capabilities."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "After several rounds of nerfs, Valentina's powerful Ultimate still makes her an irreplaceable choice in high-level matches and tournaments. This time around, we're increasing her Ultimate's cooldown once again in hopes of improving the use rate of other Mages in high-rank plays."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Valentina is far more versatile than the other Mages, so we decided to slightly reduce her damage."
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "Valentina's Ultimate can be extremely strong against certain heroes but weak against others, so we're balancing it a bit."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "Valentina can become very powerful depending on her opponents. We're making it harder for her to steal an enemy's Ultimate. Meanwhile, we're adjusting her Skill 1's control to perfom better in lower ranked matches while giving higher ranked opponents a fairer chance."
+  },
+  {
+   "patch": "1.7.20b",
+   "type": "ADJ",
+   "date": "Oct 24, 2022",
+   "summary": "Slightly reduced Valentina's durability."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Adjusted the mechanics of Valentina's Ultimate and lowered the control duration of her Skill 1 to address her irresistibility under specific conditions."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "Valentina's loomed large over higher play, so we're cutting down her early game power to give the overshadowed heroes more play time on the battlefield."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "We're hitting on Valentina's in-lane tradeoffs while slightly boosting her early game damage as compensation."
+  },
+  {
+   "patch": "1.6.58",
+   "type": "ADJ",
+   "date": "Feb 21, 2022",
+   "summary": "We're slightly lowering the uptime of Valentina's Ultimate while smoothing out her damage scaling throughout the game."
+  },
+  {
+   "patch": "1.6.42",
+   "type": "ADJ",
+   "date": "Dec 21, 2021",
+   "summary": "We're lowering Valentina's strength in the laning phase but giving her more late-game damage and access to her Ultimate as compensation."
+  },
+  {
+   "patch": "1.6.34",
+   "type": "NEW",
+   "date": "Nov 25, 2021",
+   "summary": "An unpredictable shadow predator who can siphon the power of her enemies and even turn into their forms."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Primal Force",
+   "desc": "Valentina gains EXP each time she hits an enemy hero with a skill. If the enemy hero's level is lower than or equal to Valentina's, part of the damage dealt will be converted into her HP."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Shadow Strike",
+   "desc": "Valentina launches Shadow Strike on a fan-shaped area ahead, dealing Magic Damage to enemies hit and slowing them. Also applies a Shadow Sigil to enemy heroes hit. Marked enemies that are hit by Shadow Strike again will be terrified."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Arcane Shade",
+   "desc": "Valentina fires 3 Shadow Bolts at the nearest enemy and dashes forward, dealing Magic Damage. The cooldown of Shadow Strike is reduced each time a Shadow Bolt hits an enemy. Valentina can cast this skill 2 times."
+  },
+  {
+   "label": "Ultimate",
+   "name": "I Am You",
+   "desc": "Valentina siphons the power of a designated enemy hero, gaining the ability to cast their Ultimate, and slows them. After casting the enemy's Uitimate, Valentin a will turn into the enemy hero's form and inherit their Basic Attack type. If the enemy hero is a Physical Damage hero, Valentina will gain extra Physical Attack according to her Magic Power for the duration. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/valentina",
+ "updated": "2026-12-19T00:26:27Z"
+}

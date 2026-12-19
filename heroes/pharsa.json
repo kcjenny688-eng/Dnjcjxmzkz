@@ -1,0 +1,280 @@
+{
+ "slug": "pharsa",
+ "name": "Pharsa",
+ "title": "Wings of Vengeance",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 47.01,
+ "pickRate": 0.27,
+ "banRate": 0.17,
+ "overview": "Pharsa is not a comfort blind pick. She is a mid-lane artillery piece that turns first wave control into map pressure, then turns one safe angle into an objective zone the enemy cannot stand in. Pick her when your draft can keep divers honest and the fight will be played front to back, not as a five-angle brawl.",
+ "glance": {
+  "durability": 20,
+  "offense": 90,
+  "control": 50,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/pharsa.webp",
+  "banner": "images/banners/pharsa.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_10151d43910e62f7aa9ce08df481a20f.png"
+ },
+ "build": {
+  "name": "Mid Artillery Burst",
+  "cost": 12090,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "lightning-truncheon",
+    "name": "Lightning Truncheon",
+    "icon": "images/items/lightning-truncheon.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "blood-wings",
+    "name": "Blood Wings",
+    "icon": "images/items/blood-wings.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "icon": "images/talents/weapon-master.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Genius Wand",
+    "over": "Blood Wings",
+    "note": "Use when the enemy front line stacks Magic Defense and your team has more magic damage that can use the Magic Defense reduction."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Blood Wings",
+    "note": "Use when one diver can reach your ultimate perch before Flicker creates enough space."
+   },
+   {
+    "item": "Immortality",
+    "over": "Holy Crystal",
+    "note": "Use in late Lord defense when your death would immediately lose the base or the final objective."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "natalia",
+    "name": "Natalia",
+    "delta": 2.5,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "masha",
+    "name": "Masha",
+    "delta": 1.7,
+    "role": "Fighter/Tank",
+    "tier": "S",
+    "note": "Masha's durability and kit give them a strong matchup advantage against Pharsa throughout the game."
+   },
+   {
+    "slug": "mathilda",
+    "name": "Mathilda",
+    "delta": 1.6,
+    "role": "Support/Assassin",
+    "tier": "D",
+    "note": null
+   },
+   {
+    "slug": "zetian",
+    "name": "Zetian",
+    "delta": 1.5,
+    "role": "Mage",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "gloo",
+    "name": "Gloo",
+    "delta": 1.5,
+    "role": "Tank",
+    "tier": "A",
+    "note": "Gloo's durability and kit give them a strong matchup advantage against Pharsa throughout the game."
+   },
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 3.9,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Pharsa's burst damage output overwhelms Lolita's protective abilities in team fights."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.61",
+   "type": "NERF",
+   "date": "Mar 11, 2026",
+   "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have increased the cooldown of Skill 2 and reduced her burst potential in the early and mid game."
+  },
+  {
+   "patch": "1.9.64",
+   "type": "BUFF",
+   "date": "Mar 18, 2025",
+   "summary": "Pharsa's Passive triggered too slowly in the mid-to-late game, so we've reduced the trigger interval in this phase to improve Pharsa's mid-to-late-game performance. Additionally, we've increased her flying speed while transformed to enhance her support efficiency."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "BUFF",
+   "date": "Nov 5, 2024",
+   "summary": "We've reduced the Mana Cost of Skill 2 to improve her mobility in the early and mid game. We hope this will help her return to competitive play."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "We want to improve her lane clearing abilities to give her an advantage in the Mid Lane."
+  },
+  {
+   "patch": "1.8.47b",
+   "type": "ADJ",
+   "date": "Jan 10, 2024",
+   "summary": "Reduced her Ultimate's cooldown for better mid and late game mobility."
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "Being a high-damage mage, Pharsa's mobility was a bit on the strong side."
+  },
+  {
+   "patch": "1.7.32c",
+   "type": "ADJ",
+   "date": "Nov 30, 2022",
+   "summary": "Pharsa is an all-rounder with high burst damage, extremely long range and great mobility. We're nerfing her mobility to make her more of a low mobility cannon."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Pharsa kind of lost some charm since last nerf, so we decided to partly revert previous adjustments and optimize her."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "We expect to see Pharsa's sustained damage soar into new highs as we enhance her Spiritual Unity with Verri."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "Ultimate's cooldown increased."
+  },
+  {
+   "patch": "1.6.26b",
+   "type": "ADJ",
+   "date": "Nov 1, 2021",
+   "summary": "We're trimming down Pharsa's burst damage in the early game."
+  },
+  {
+   "patch": "1.6.10",
+   "type": "ADJ",
+   "date": "Aug 23, 2021",
+   "summary": "The Passive's base damage cannot increase with hero level, so we made some adjustments. We also want her Skill 2 to be cast more frequently."
+  },
+  {
+   "patch": "1.5.38",
+   "type": "ADJ",
+   "date": "Dec 15, 2020",
+   "summary": "Ultimate Cooldown"
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.4.50",
+   "type": "ADJ",
+   "date": "Feb 11, 2020",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.36",
+   "type": "ADJ",
+   "date": "Dec 17, 2019",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Ultimate Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/pharsa",
+ "updated": "2026-12-19T00:26:10Z"
+}

@@ -1,0 +1,278 @@
+{
+ "slug": "mathilda",
+ "name": "Mathilda",
+ "title": "Swift Plume",
+ "roles": [
+  "Support",
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 45.61,
+ "pickRate": 0.23,
+ "banRate": 0.91,
+ "overview": "Mathilda is not a fighter who happens to support. She is a delivery system dressed as a hero, built to move other people where they need to be and then punish whoever they land on. Get the order of operations right and she is one of the most disruptive roamers in the game; get it wrong and she is a very fast hero with nothing useful to do.",
+ "glance": {
+  "durability": 80,
+  "offense": 20,
+  "control": 40,
+  "difficulty": 70
+ },
+ "image": {
+  "portrait": "images/heroes/mathilda.webp",
+  "banner": "images/banners/mathilda.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_24d08ed788a9f5984bcf3b732ddcaf04.png"
+ },
+ "build": {
+  "name": "Roam Favor Tempo",
+  "cost": 10720,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "flask-of-the-oasis",
+    "name": "Flask of the Oasis",
+    "icon": "images/items/flask-of-the-oasis.webp"
+   },
+   {
+    "slug": "enchanted-talisman",
+    "name": "Enchanted Talisman",
+    "icon": "images/items/enchanted-talisman.webp"
+   },
+   {
+    "slug": "blood-wings",
+    "name": "Blood Wings",
+    "icon": "images/items/blood-wings.webp"
+   },
+   {
+    "slug": "oracle",
+    "name": "Oracle",
+    "icon": "images/items/oracle.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "support",
+   "name": "Emblem Support Emblem",
+   "icon": "images/emblems/support.webp"
+  },
+  "talents": [
+   {
+    "slug": "agility",
+    "name": "Agility",
+    "icon": "images/talents/agility.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "quantum-charge",
+    "name": "Quantum Charge",
+    "icon": "images/talents/quantum-charge.webp"
+   }
+  ],
+  "spell": {
+   "slug": "revitalize",
+   "name": "Revitalize",
+   "icon": "images/spells/revitalize.webp"
+  },
+  "swaps": [
+   {
+    "item": "Warrior Boots",
+    "over": "Tough Boots",
+    "note": "Use when the enemy draft is mostly physical contact damage and has limited chain crowd control."
+   },
+   {
+    "item": "Dominance Ice",
+    "over": "Oracle",
+    "note": "Use when sustain fighters, attack-speed marksmen, or shield-heavy divers are the main problem."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Immortality",
+    "note": "Use when one predictable dive combo can be stalled after Guiding Wind or Circling Eagle has already started."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "esmeralda",
+    "name": "Esmeralda",
+    "delta": 4.1,
+    "role": "Tank/Mage",
+    "tier": "C",
+    "note": "Esmeralda's durability and kit give them a strong matchup advantage against Mathilda throughout the game."
+   },
+   {
+    "slug": "estes",
+    "name": "Estes",
+    "delta": 3.1,
+    "role": "Support",
+    "tier": "A",
+    "note": "Estes's protective abilities and vision control make it difficult for Mathilda to find isolated targets."
+   },
+   {
+    "slug": "alucard",
+    "name": "Alucard",
+    "delta": 3.0,
+    "role": "Fighter/Assassin",
+    "tier": "B",
+    "note": "Alucard's durability and kit give them a strong matchup advantage against Mathilda throughout the game."
+   },
+   {
+    "slug": "odette",
+    "name": "Odette",
+    "delta": 2.9,
+    "role": "Mage",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "cyclops",
+    "name": "Cyclops",
+    "delta": 2.8,
+    "role": "Mage",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "edith",
+    "name": "Edith",
+    "delta": 2.5,
+    "role": "Tank/Marksman",
+    "tier": "A",
+    "note": "Edith's durability and kit give them a strong matchup advantage against Mathilda throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Boosted the hero's mid-to-late game damage and optimized skill mana costs."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "NERF",
+   "date": "Jun 18, 2025",
+   "summary": "Following adjustments to the equipment with Healing Reduction, the Shield granted by Skill is reduced accordingly."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "ADJ",
+   "date": "Sep 18, 2024",
+   "summary": "Optimized the control of Skill 1, reduced the field range for Skill 2, and decreased the Mana Cost of all skills."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "When Mathilda casts her Ultimate and flies around enemy heroes, she can retreat or attack at any time, making it difficult for enemies to counter. We want to keep her offensive ability while making her harder to use."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "Mathilda's Ultimate now has more potential with the new 2nd strike option. We hope to give her opponent more ways to counter it."
+  },
+  {
+   "patch": "1.8.20b",
+   "type": "ADJ",
+   "date": "Oct 18, 2023",
+   "summary": "We're happy to see Mathilda back in action, but she was buffed a bit too much, so we're nerfing some aspects of her Ultimate to make her easier to counter."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "We're improving Mathilda's control and ease of use in hopes that the new Ultimate will make her more competitive in battle."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "Mathilda is overpowered in high-ranked and professional play, so we're slightly nerfing her abilities while boosting her burst damage on single targets in teamfights."
+  },
+  {
+   "patch": "1.6.26b",
+   "type": "ADJ",
+   "date": "Nov 1, 2021",
+   "summary": "Mathilda's damage is still a bit too high."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "We're lowering Mathilda's control difficulty and balancing out her strength in higher play."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "We're lowering Mathilda's control difficulty but slightly restricting her performance in higher play."
+  },
+  {
+   "patch": "1.5.96",
+   "type": "ADJ",
+   "date": "Jul 19, 2021",
+   "summary": "Passive Enhanced Basic Attacks' Base Damage"
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "With this round of adjustments, Mathilda's poke capabilities have been reduced, which we hope gives her opponents more room to react. To compensate for this, we've also made it possible for her to have a higher damage cap when played properly, giving players an opportunity to see if they can pull it off."
+  },
+  {
+   "patch": "1.5.46",
+   "type": "ADJ",
+   "date": "Jan 12, 2021",
+   "summary": "Mathilda was unduly powerful in harassing enemies together with minion waves in the early game, so we have nerfed her damage during that period and enhanced her role in the team."
+  },
+  {
+   "patch": "1.5.32",
+   "type": "NEW",
+   "date": "Nov 24, 2020",
+   "summary": "Mathilda will be available for free upon logging in on December 12th. Hero Feature: A flexible support hero who can grant allies the ability to fly."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Ancestral Guidance",
+   "desc": "Mathilda gains [Ancestral Guidance] while moving. When it is fully charged, her next Basic Attack will be enhanced, dealing Magic Damage to the target and increasing her Movement Speed."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Soul Bloom",
+   "desc": "Mathilda resonates with the power of ancestors and summons wisps that surround her. With the movement distance increased, more and more wisps will be attracted to her. capped at 6 wisps. After casting this skill or reaching the time limit; the power of ancestors will guide the wisps to attack nearby enemies, each time dealing Magic Damage. Damage is reduced when hitting the same target."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Guiding Wind",
+   "desc": "Mathilda creates a field surrounding her and leaps forward. Upon landing, she gains a Shield and Movement Speed. The allied units who come in contact with this field will receive the same Shield also, and Guiding Wind: After using Guiding Wind, the hero will be guided to Mathilda, and both of them will gain the same Movement Speed. When using this skill during Circling Eagle, Mathilda will not change her position. Mathilda will reclaim all Guiding Wind if it is used by any allied hero."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Circling Eagle",
+   "desc": "Mathilda applies a Soul Mark to the targeted hero and then circles around the target for up to 2s. During this period, wisps will rush to nearby enemies, each time dealing Magic Damage. After casting this skill or reaching the time limit, she will rush to the target, knocking back enemies on the path, stunning them, and dealing Magic Damage. Mathilda gains control immunity and Shield during her circling. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/mathilda",
+ "updated": "2026-12-19T00:25:51Z"
+}

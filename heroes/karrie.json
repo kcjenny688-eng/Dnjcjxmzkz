@@ -1,0 +1,267 @@
+{
+ "slug": "karrie",
+ "name": "Karrie",
+ "title": "Lost Star",
+ "roles": [
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.41,
+ "pickRate": 0.6,
+ "banRate": 0.98,
+ "overview": "Karrie is the marksman you pick when the enemy draft wants to win by standing there and being difficult to kill. She loses value the moment the game becomes a range check or a dive race, so the right Karrie game starts in draft, not after the loading screen.",
+ "glance": {
+  "durability": 30,
+  "offense": 80,
+  "control": 10,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/karrie.webp",
+  "banner": "images/banners/karrie.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_294576f2bd0dcbcc9041031969d0eb09.png"
+ },
+ "build": {
+  "name": "Gold Lane Default",
+  "cost": 11100,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "demon-hunter-sword",
+    "name": "Demon Hunter Sword",
+    "icon": "images/items/demon-hunter-sword.webp"
+   },
+   {
+    "slug": "corrosion-scythe",
+    "name": "Corrosion Scythe",
+    "icon": "images/items/corrosion-scythe.webp"
+   },
+   {
+    "slug": "golden-staff",
+    "name": "Golden Staff",
+    "icon": "images/items/golden-staff.webp"
+   },
+   {
+    "slug": "malefic-gun",
+    "name": "Malefic Gun",
+    "icon": "images/items/malefic-gun.webp"
+   },
+   {
+    "slug": "rose-gold-meteor",
+    "name": "Rose Gold Meteor",
+    "icon": "images/items/rose-gold-meteor.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "swift",
+    "name": "Swift",
+    "icon": "images/talents/swift.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "quantum-charge",
+    "name": "Quantum Charge",
+    "icon": "images/talents/quantum-charge.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Malefic Roar",
+    "over": "Malefic Gun",
+    "note": "Use when the enemy front line stacks Physical Defense and you can already hit safely. Both items have Armor Buster, which does not stack, so Roar replaces Gun."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Malefic Gun",
+    "note": "Use when a healer, shield support, or high-extra-HP fighter is keeping the first target alive."
+   },
+   {
+    "item": "Wind Of Nature",
+    "over": "Rose Gold Meteor",
+    "note": "Use against physical divers such as Natalia, Zilong, or Sun, who counter Karrie in our matchup data, when physical immunity can stop the first engage."
+   },
+   {
+    "item": "Immortality",
+    "over": "Rose Gold Meteor",
+    "note": "Use when the enemy can kill you in the first engage and a second life matters more than lifesteal."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "sun",
+    "name": "Sun",
+    "delta": 3.1,
+    "role": "Fighter",
+    "tier": "S",
+    "note": "Sun's durability and kit give them a strong matchup advantage against Karrie throughout the game."
+   },
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 3.1,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Lolita's durability and kit give them a strong matchup advantage against Karrie throughout the game."
+   },
+   {
+    "slug": "argus",
+    "name": "Argus",
+    "delta": 2.7,
+    "role": "Fighter",
+    "tier": "S",
+    "note": "Argus's burst damage can eliminate Karrie before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "minsitthar",
+    "name": "Minsitthar",
+    "delta": 2.5,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Minsitthar's durability and kit give them a strong matchup advantage against Karrie throughout the game."
+   },
+   {
+    "slug": "natalia",
+    "name": "Natalia",
+    "delta": 2.3,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Karrie performs well against these heroes. Consider picking Karrie when you see them on the enemy team."
+   },
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 4.3,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.23",
+   "type": "ADJ",
+   "date": "Nov 11, 2026",
+   "summary": "Improved Karrie's combat ability during her Ultimate, and adjusted Skill 1 to focus more on slowing enemies and forcing them to reposition in the late game. We also improved the clarity and trigger logic of some of her skills."
+  },
+  {
+   "patch": "2.1.67",
+   "type": "NERF",
+   "date": "Apr 22, 2026",
+   "summary": "Adjusted the hero to align with Marksman attributes and Mana Cost adjustments."
+  },
+  {
+   "patch": "1.9.42e",
+   "type": "BUFF",
+   "date": "Feb 13, 2025",
+   "summary": "The cooldown of Karrie's Skill 1 has a longer backswing compared to that of other Marksmen. We're optimizing it so that using Skill 1 during sustained basic attacks won't take up too much time, and the player will be able to move sooner."
+  },
+  {
+   "patch": "1.9.42b",
+   "type": "BUFF",
+   "date": "Jan 1, 2025",
+   "summary": "Compared to other Marksman heroes' projectile skills, Karrie's Skill has a relatively slow speed. We're increasing its speed to improve the hit rate."
+  },
+  {
+   "patch": "1.9.42",
+   "type": "BUFF",
+   "date": "Dec 18, 2024",
+   "summary": "As a buff-type skill, Karrie's Ultimate provides insufficient Damage Increase in the early-to-mid game."
+  },
+  {
+   "patch": "1.9.06",
+   "type": "ADJ",
+   "date": "Jul 31, 2024",
+   "summary": "Now that Karrie is no longer suitable for CD Reduction equipment, her Ultimate cooldown seems a bit long. We also hope to increase the duration of Karrie's Ultimate."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Karrie has been on a hot streak. We want to nerf her mobility to make her less competitive."
+  },
+  {
+   "patch": "1.8.56",
+   "type": "ADJ",
+   "date": "Jan 31, 2024",
+   "summary": "We noticed that Karrie was dealing a lot of damage even in a defensive build. A tanky, high-damage Marksman limits the opponent's ability to counter. So we lowered the base damage on her passive, so she now has to have a more offensive build to get the same damage output."
+  },
+  {
+   "patch": "1.7.58",
+   "type": "ADJ",
+   "date": "Feb 14, 2023",
+   "summary": "Now that Karrie triggers two Attack Effects during her Ultimate, she's triggering her passive too frequently with Golden Staff, so we're reducing her damage."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "In the current patch, Karrie's gameplay is very restricted with little room for error. Therefore. we're decreasing her cooldowns to make her more viable."
+  },
+  {
+   "patch": "1.6.58",
+   "type": "ADJ",
+   "date": "Feb 21, 2022",
+   "summary": "We're improving Karrie's strength in the early laning phase."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "We're granting Karrie more sustained damage during her Ultimate."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "We're easing up on Karrie's Mana constraints so she could be more proactive with her skills in the laning phase. Also slightly upping her early game damage."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.5.24",
+   "type": "ADJ",
+   "date": "Oct 25, 2020",
+   "summary": "We hope that Karrie can exert her strength earlier in the fight against tank heroes. Therefore, we have adjusted the early-game damage of his Passive."
+  },
+  {
+   "patch": "1.4.70",
+   "type": "ADJ",
+   "date": "Apr 21, 2020",
+   "summary": "Passive Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/karrie",
+ "updated": "2026-12-19T00:25:16Z"
+}

@@ -1,0 +1,256 @@
+{
+ "slug": "minotaur",
+ "name": "Minotaur",
+ "title": "Son of Minos",
+ "roles": [
+  "Tank",
+  "Support"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 54.53,
+ "pickRate": 0.9,
+ "banRate": 8.58,
+ "overview": "Minotaur is the only roamer in MLBB whose kit gets more dangerous the harder the enemy team hits him. Once Minoan Fury activates his enraged state, his stomp covers more ground, his Motivation Roar heals every nearby teammate simultaneously, and the passive's damage-taken HP recovery runs at double rate. The gap between his normal and enraged state is the whole game.",
+ "glance": {
+  "durability": 100,
+  "offense": 10,
+  "control": 80,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/minotaur.webp",
+  "banner": "images/banners/minotaur.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_3ecd2c0843df7ec85044dafff6bf4553.png"
+ },
+ "build": {
+  "name": "Roam Favor Sustain Initiate",
+  "cost": 10710,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "flask-of-the-oasis",
+    "name": "Flask of the Oasis",
+    "icon": "images/items/flask-of-the-oasis.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "chastise-pauldron",
+    "name": "Chastise Pauldron",
+    "icon": "images/items/chastise-pauldron.webp"
+   },
+   {
+    "slug": "oracle",
+    "name": "Oracle",
+    "icon": "images/items/oracle.webp"
+   },
+   {
+    "slug": "antique-cuirass",
+    "name": "Antique Cuirass",
+    "icon": "images/items/antique-cuirass.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "support",
+   "name": "Emblem Support Emblem",
+   "icon": "images/emblems/support.webp"
+  },
+  "talents": [
+   {
+    "slug": "firmness",
+    "name": "Firmness",
+    "icon": "images/talents/firmness.webp"
+   },
+   {
+    "slug": "pull-yourself-together",
+    "name": "Pull Yourself Together",
+    "icon": "images/talents/pull-yourself-together.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "revitalize",
+   "name": "Revitalize",
+   "icon": "images/spells/revitalize.webp"
+  },
+  "swaps": [
+   {
+    "item": "Athenas Shield",
+    "over": "Oracle",
+    "note": "Use when one magic burst combo can remove Minotaur before Motivation Roar or Minoan Fury changes the fight."
+   },
+   {
+    "item": "Radiant Armor",
+    "over": "Oracle",
+    "note": "Use against repeated magic poke or burn that keeps stacking damage before objective fights."
+   },
+   {
+    "item": "Blade Armor",
+    "over": "Antique Cuirass",
+    "note": "Use when a basic-attack marksman is the main source of damage and must hit Minotaur through the frontline."
+   },
+   {
+    "item": "Immortality",
+    "over": "Chastise Pauldron",
+    "note": "Use when the enemy team does not rely on basic attacks, so the attack speed cut of Chastise Pauldron gives little value, and a second life matters more."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "beatrix",
+    "name": "Beatrix",
+    "delta": 2.5,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "yve",
+    "name": "Yve",
+    "delta": 2.3,
+    "role": "Mage",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 2.2,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": "Alice's durability and kit give them a strong matchup advantage against Minotaur throughout the game."
+   },
+   {
+    "slug": "ixia",
+    "name": "Ixia",
+    "delta": 2.1,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "freya",
+    "name": "Freya",
+    "delta": 2.0,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Freya's durability and kit give them a strong matchup advantage against Minotaur throughout the game."
+   },
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 3.1,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Increased Minotaur's damage."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "BUFF",
+   "date": "Nov 4, 2025",
+   "summary": "As a tank-roaming hero, Minotaur's ability to provide healing and buffs to his team far exceeds his own survivability as a tank. We want his combat ability to better match his character. We've revamped the original Enraged Regen effect that enhanced Skill 2 as Minotaur's new passive to improve his durability in combat. We've also added Slow Effects to the first 2 hits of his Ultimate to improve the hit rate of the final hit's Airborne effect. For balance, we have reduced Minotaur's ability to provide healing and buffs to allies, though he remains a unique tank with the ability to heal teammates."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "As Minotaur's core mechanic relies on Airborne, he has been impacted by the new Resilience effect. To compensate, we're improving his durability."
+  },
+  {
+   "patch": "1.9.64",
+   "type": "BUFF",
+   "date": "Mar 18, 2025",
+   "summary": "Minotaur feels a bit clunky, so we hope to slightly increase his mobility."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Minotaur needs to cool down a bit after his recent overpowering performance. Increased base Defense to match the adjustments to defensive equipment"
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Minotaur should also be able to benefit from the new equipment."
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "Minotaur has learned to control his rage and unleash it at will during his Ultimate."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "We want Minotaur to use his Ultimate more often, so we have increased his Rage gain."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "Minotaur's Ultimate is formidable in teamfights, but its demanding conditions resulted in it being difficult to pull off in higher levels of play. We've reduced the requirements for Minotaur to cast his Ultimate and its effects, while increasing his skill's control capability to ensure he can perform well before LV. 4, too."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "We're slightly boosting Minotaur's strength in the non-Enraged state."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "We want Minotaur to be able to choose when to enter the Enraged state. Also making it slightly harder for him to reach the max Rage."
+  },
+  {
+   "patch": "1.5.96",
+   "type": "ADJ",
+   "date": "Jul 19, 2021",
+   "summary": "Minotaur now saves more rage due to his frustration at his lack of power."
+  },
+  {
+   "patch": "1.5.88",
+   "type": "ADJ",
+   "date": "Jun 14, 2021",
+   "summary": "He now has brand-new art assets that fit the image of this furious Minotaur better."
+  },
+  {
+   "patch": "1.5.24",
+   "type": "ADJ",
+   "date": "Oct 25, 2020",
+   "summary": "We've strengthened his damage taking ability in Rage State."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/minotaur",
+ "updated": "2026-12-19T00:25:55Z"
+}

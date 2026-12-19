@@ -1,0 +1,205 @@
+{
+ "slug": "zetian",
+ "name": "Zetian",
+ "title": "Celestial Empress",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 51.01,
+ "pickRate": 1.5,
+ "banRate": 4.28,
+ "overview": "Zetian is not a mage you pick to solo-carry from mid. She answers a specific draft problem: your team needs global reach, and the enemy composition punishes itself by clustering. Get the draft right and she wins teamfights from across the map; get it wrong and she is a paper target with no escape.",
+ "glance": {
+  "durability": 40,
+  "offense": 70,
+  "control": 50,
+  "difficulty": 10
+ },
+ "image": {
+  "portrait": "images/heroes/zetian.webp",
+  "banner": "images/banners/zetian.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_8d965f05f84621a51f799aeb8fb5f4c4.png"
+ },
+ "build": {
+  "name": "Ranked CDR Control",
+  "cost": 12040,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "fleeting-time",
+    "name": "Fleeting Time",
+    "icon": "images/items/fleeting-time.webp"
+   },
+   {
+    "slug": "lightning-truncheon",
+    "name": "Lightning Truncheon",
+    "icon": "images/items/lightning-truncheon.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Arcane Boots",
+    "over": "Magic Boots",
+    "note": "Use when your lane is free and early Magic Penetration matters more than faster global cooldown cycles."
+   },
+   {
+    "item": "Wishing Lantern",
+    "over": "Fleeting Time",
+    "note": "Use when your team rarely converts fights into kills or assists, so the Fleeting Time reset seldom triggers, and you want Butterfly Goddess damage against high-HP targets."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Holy Crystal",
+    "note": "Use when dive assassins can still reach you after Flicker and your passive shield is being forced before objectives."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "valentina",
+    "name": "Valentina",
+    "delta": 2.1,
+    "role": "Mage",
+    "tier": "D",
+    "note": "Zetian's Ultimate can strike down anywhere on the map, but having such a powerful Ult means a hero like Valentina can also use it against Zetian's team."
+   },
+   {
+    "slug": "harith",
+    "name": "Harith",
+    "delta": 2.0,
+    "role": "Mage",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "floryn",
+    "name": "Floryn",
+    "delta": 1.8,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "diggie",
+    "name": "Diggie",
+    "delta": 1.8,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "gloo",
+    "name": "Gloo",
+    "delta": 1.6,
+    "role": "Tank",
+    "tier": "A",
+    "note": "Gloo's durability and kit give them a strong matchup advantage against Zetian throughout the game."
+   },
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 4.4,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.61",
+   "type": "ADJ",
+   "date": "Mar 11, 2026",
+   "summary": "Adjusted the hero to align with Mage Attributes and Mana Cost adjustments."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "BUFF",
+   "date": "Dec 18, 2025",
+   "summary": "Adjusted Zetian's damage curve and Mana Cost to improve her late-game damage output."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "NEW",
+   "date": "Jun 18, 2025",
+   "summary": "A Celestial Empress cherished by her people, descending to bring peace to the mortal realm."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Celestial Armament",
+   "desc": "Zetian gains additional Spell Vamp after her skills hit enemy heroes. Her Phoenix Spirit also periodically protects her, knocking back and stunning nearby enemies while granting Zetian a Shield."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Phoenix Strike",
+   "desc": "Zetian unleashes Phoenix Waves in the target direction up to 3 times. The third Phoenix Wave has a larger area and pulls enemies slightly in its direction."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Phoenix Descent",
+   "desc": "Zetian summons a Phoenix Spirit at the target location, dealing Magic Damage, slowing enemies, and reducing their Magic Defense. The Phoenix Spirit can be moved to another location."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Fury of the Phoenix",
+   "desc": "Zetian grants Movement Speed to allied heroes while dealing Magic Damage and stunning enemy heroes globally. She can also see the positions of enemy heroes during the Ultimate. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/zetian",
+ "updated": "2026-12-19T00:26:35Z"
+}

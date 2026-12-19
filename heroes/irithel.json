@@ -1,0 +1,237 @@
+{
+ "slug": "irithel",
+ "name": "Irithel",
+ "title": "Jungle Heart",
+ "roles": [
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 53.26,
+ "pickRate": 0.44,
+ "banRate": 0.29,
+ "overview": "Irithel is a walking DPS turret with no brakes. She shoots while she moves, her ultimate cleaves grouped backlines, and her two-item spike ends games against tanks, but her base HP and physical defense run low while her attack growth runs high. Peel her properly and she wins the match; let an assassin touch her and she dies in under a second.",
+ "glance": {
+  "durability": 10,
+  "offense": 80,
+  "control": 10,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/irithel.webp",
+  "banner": "images/banners/irithel.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_a65d1e2ced64fbfdfcefdcfba719b3fd.png"
+ },
+ "build": {
+  "name": "Gold Lane Sprint Crit",
+  "cost": 11270,
+  "items": [
+   {
+    "slug": "warrior-boots",
+    "name": "Warrior Boots",
+    "icon": "images/items/warrior-boots.webp"
+   },
+   {
+    "slug": "haass-claws",
+    "name": "Haas's Claws",
+    "icon": "images/items/haass-claws.webp"
+   },
+   {
+    "slug": "berserkers-fury",
+    "name": "Berserker's Fury",
+    "icon": "images/items/berserkers-fury.webp"
+   },
+   {
+    "slug": "windtalker",
+    "name": "Windtalker",
+    "icon": "images/items/windtalker.webp"
+   },
+   {
+    "slug": "malefic-gun",
+    "name": "Malefic Gun",
+    "icon": "images/items/malefic-gun.webp"
+   },
+   {
+    "slug": "great-dragon-spear",
+    "name": "Great Dragon Spear",
+    "icon": "images/items/great-dragon-spear.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "fatal",
+    "name": "Fatal",
+    "icon": "images/talents/fatal.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "quantum-charge",
+    "name": "Quantum Charge",
+    "icon": "images/talents/quantum-charge.webp"
+   }
+  ],
+  "spell": {
+   "slug": "sprint",
+   "name": "Sprint",
+   "icon": "images/spells/sprint.webp"
+  },
+  "swaps": [
+   {
+    "item": "Wind Of Nature",
+    "over": "Great Dragon Spear",
+    "note": "Use when the main threat is physical burst that reaches you during Heavy Crossbow."
+   },
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Great Dragon Spear",
+    "note": "Use against magic burst or mixed dive that kills you before Sprint creates distance."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Malefic Gun",
+    "note": "Use when a healer, shield support, or high-extra-HP front liner keeps the first target alive."
+   },
+   {
+    "item": "Malefic Roar",
+    "over": "Malefic Gun",
+    "note": "Use when enemies are stacking Physical Defense and range is less important than armor scaling."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "brody",
+    "name": "Brody",
+    "delta": 2.8,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Brody's burst damage can eliminate Irithel before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "miya",
+    "name": "Miya",
+    "delta": 2.3,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "eudora",
+    "name": "Eudora",
+    "delta": 2.3,
+    "role": "Mage",
+    "tier": "A",
+    "note": "Eudora's burst damage can eliminate Irithel before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "saber",
+    "name": "Saber",
+    "delta": 2.2,
+    "role": "Assassin",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "lesley",
+    "name": "Lesley",
+    "delta": 2.0,
+    "role": "Marksman/Assassin",
+    "tier": "B",
+    "note": "Lesley's burst damage can eliminate Irithel before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "wanwan",
+    "name": "Wanwan",
+    "delta": 3.6,
+    "role": "Marksman",
+    "tier": "C",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.67",
+   "type": "ADJ",
+   "date": "Apr 22, 2026",
+   "summary": "We have reduced Irithel's mid-to-late-game durability due to her high mobility as a late-game Marksman. To balance this change, we have increased her mid-to-late-game damage."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "NERF",
+   "date": "Nov 4, 2025",
+   "summary": "Decreased Irithel's mid-to-late game damage potential."
+  },
+  {
+   "patch": "1.9.42",
+   "type": "BUFF",
+   "date": "Dec 18, 2024",
+   "summary": "We aim to enhance Irithe's damage output after activating her Ultimate in the mid-game."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "Slightly nerfed Irithel's damage in mid-to-late game."
+  },
+  {
+   "patch": "1.8.08",
+   "type": "ADJ",
+   "date": "Aug 8, 2023",
+   "summary": "Irithel was a bit weak without her Ultimate, so we reduced the cooldown time of her Ultimate while also reducing the duration of her Ultimate to balance things out."
+  },
+  {
+   "patch": "1.6.94",
+   "type": "ADJ",
+   "date": "Jun 28, 2022",
+   "summary": "Irithel and Leo have just been piercing through enemies so we're scaling back her attack growth to give other heroes time to catch up."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "Irithel's bolts will pack an extra punch with her new Passive, allowing her to deal serious damage even when her Ultimate is down."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "To balance out the strength boost from the fix of the Basic Attack issue, we're restricting some of Irithel's other powers. Additionally, we're making some optimizations to mend her weakness in early-game lane clearing."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.5.32",
+   "type": "ADJ",
+   "date": "Nov 24, 2020",
+   "summary": "In order to enhance the shooting experience during her Ultimate, we've increased her Movement Speed during her Ultimate. And we also slightly reduced her damage to maintain balance."
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Ultimate Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/irithel",
+ "updated": "2026-12-19T00:24:55Z"
+}

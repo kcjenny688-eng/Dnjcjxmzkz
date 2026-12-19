@@ -1,0 +1,207 @@
+{
+ "slug": "cyclops",
+ "name": "Cyclops",
+ "title": "Starsoul Magician",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 51.88,
+ "pickRate": 0.75,
+ "banRate": 0.65,
+ "overview": "Cyclops is a mid laner whose damage ceiling is not a stat but a cooldown equation. Every skill hit shortens every other cooldown, so a Cyclops who lands everything casts twice as often as one who whiffs. Played to that loop he is a relentless poke engine; without it he is a short-range immobile mage with only Flicker to escape.",
+ "glance": {
+  "durability": 30,
+  "offense": 100,
+  "control": 70,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/cyclops.webp",
+  "banner": "images/banners/cyclops.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_6b62c64ce43e682ee7660652d5b057e4.png"
+ },
+ "build": {
+  "name": "Mid Cooldown Default",
+  "cost": 11080,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "enchanted-talisman",
+    "name": "Enchanted Talisman",
+    "icon": "images/items/enchanted-talisman.webp"
+   },
+   {
+    "slug": "concentrated-energy",
+    "name": "Concentrated Energy",
+    "icon": "images/items/concentrated-energy.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Holy Crystal",
+    "over": "Glowing Wand",
+    "note": "Use when the enemy front line has little healing or shielding to punish and you want more Magic Power for burst."
+   },
+   {
+    "item": "Genius Wand",
+    "over": "Glowing Wand",
+    "note": "Use when the enemy front line stacks Magic Defense and your skills hit it again and again, so the Magic Defense shred adds up."
+   },
+   {
+    "item": "Blood Wings",
+    "over": "Glowing Wand",
+    "note": "Use when you are ahead and need the shield plus movement speed to keep cycling spells safely."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Glowing Wand",
+    "note": "Use when one assassin or hard-engage combo can reach you before Flicker creates enough space."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 9.3,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Lolita's durability and kit give them a strong matchup advantage against Cyclops throughout the game."
+   },
+   {
+    "slug": "estes",
+    "name": "Estes",
+    "delta": 3.9,
+    "role": "Support",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "minotaur",
+    "name": "Minotaur",
+    "delta": 2.7,
+    "role": "Tank/Support",
+    "tier": "S",
+    "note": "Minotaur's durability and kit give them a strong matchup advantage against Cyclops throughout the game."
+   },
+   {
+    "slug": "atlas",
+    "name": "Atlas",
+    "delta": 2.6,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Atlas's durability and kit give them a strong matchup advantage against Cyclops throughout the game."
+   },
+   {
+    "slug": "ixia",
+    "name": "Ixia",
+    "delta": 2.4,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Cyclops performs well against these heroes. Consider picking Cyclops when you see them on the enemy team."
+   },
+   {
+    "slug": "natalia",
+    "name": "Natalia",
+    "delta": 4.9,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.61",
+   "type": "ADJ",
+   "date": "Mar 11, 2026",
+   "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have reduced Skill 1's cooldown and damage, and adjusted Skill 2's damage scaling ratio across the early and late game."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "BUFF",
+   "date": "Nov 5, 2024",
+   "summary": "Cyclops' Ultimate Sphere moves at a slow speed. Although it is designed to have a longer Immobilizing Time the farther it goes, if the distance is too great, Cyclops usually cannot follow up with other skills. That's why we are increasing its flight speed while adjusting other skill values. Additionally, Cyclops' Skill 1 and Ultimate have a longer cast range, while Skill 2 has a shorter range. We will also increase the range of Skill 2 while slightly reducing its damage to balance it out."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Slightly buffed Cyclops' early lane-clearing speed and mobility."
+  },
+  {
+   "patch": "1.7.58",
+   "type": "ADJ",
+   "date": "Feb 14, 2023",
+   "summary": "The mana cost scaling for Planets Attack was a bit too high, forcing Cyclops to spend more on Mana Regen equipment. We're lowering the cost so he can focus on other attributes like CD Reduction and Magic Power."
+  },
+  {
+   "patch": "1.5.70",
+   "type": "ADJ",
+   "date": "Apr 12, 2021",
+   "summary": "The small can be mighty, too! Cyclops' characteristic as a high-frequency magic caster in the late game is something we've emphasized in this update."
+  },
+  {
+   "patch": "1.4.94",
+   "type": "ADJ",
+   "date": "Jul 14, 2020",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/cyclops",
+ "updated": "2026-12-19T00:24:05Z"
+}

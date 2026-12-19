@@ -1,0 +1,190 @@
+{
+ "slug": "sora",
+ "name": "Sora",
+ "title": "Shifting Cloud",
+ "roles": [
+  "Fighter",
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.74,
+ "pickRate": 0.72,
+ "banRate": 4.94,
+ "overview": "Sora is an EXP pick whose value is decided by one question before the fight even starts: is this game asking for a finisher or a starter. He looks flexible enough to solve both on command, but the hero only feels oppressive when your draft, lane state, and first target all point toward the same answer.",
+ "glance": {
+  "durability": 60,
+  "offense": 60,
+  "control": 50,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/sora.webp",
+  "banner": "images/banners/sora.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_8143d7bbd4318d7c699908e808de885e.png"
+ },
+ "build": {
+  "name": "EXP Lane Default",
+  "cost": 10940,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   },
+   {
+    "slug": "oracle",
+    "name": "Oracle",
+    "icon": "images/items/oracle.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "brute-force-breastplate",
+    "name": "Brute Force Breastplate",
+    "icon": "images/items/brute-force-breastplate.webp"
+   },
+   {
+    "slug": "rose-gold-meteor",
+    "name": "Rose Gold Meteor",
+    "icon": "images/items/rose-gold-meteor.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "vitality",
+    "name": "Vitality",
+    "icon": "images/talents/vitality.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Immortality",
+    "over": "Rose Gold Meteor",
+    "note": "Use when enemy burst can reach Sora and one fight decides the lane or objective: Immortal resurrects him 2.5s after death with 16% HP and a shield (210s cooldown)."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Oracle",
+    "note": "Use when one focus-fire combo is the risk: Frozen makes Sora untargetable and immune to damage for 2s. He cannot move or cast skills while frozen (100s cooldown)."
+   },
+   {
+    "item": "Guardian Helmet",
+    "over": "Rose Gold Meteor",
+    "note": "Use when long side-lane fights with little healing wear Sora down: Guardian Helmet gives 1800 HP and recovers 2.5% Max HP per second after 5s out of combat."
+   },
+   {
+    "item": "Antique Cuirass",
+    "over": "Dominance Ice",
+    "note": "Use when the enemy has skill-heavy physical damage dealers: Deter reduces the physical damage of an attacker hit by 8% for 2s, stacking up to 3 times."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 2.5,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Phoveus's sustain and durability allow them to outlast Sora's burst combos and win extended trades."
+   },
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 2.0,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": "Across Sora's matchups, Sora is weakest once matches pass 16 minutes. Take the game long with Alice."
+   },
+   {
+    "slug": "melissa",
+    "name": "Melissa",
+    "delta": 1.9,
+    "role": "Marksman",
+    "tier": "A",
+    "note": "Across Sora's matchups, Sora is weakest once matches pass 16 minutes. Take the game long with Melissa."
+   },
+   {
+    "slug": "khufra",
+    "name": "Khufra",
+    "delta": 1.9,
+    "role": "Tank",
+    "tier": "S",
+    "note": "Khufra's crowd control can lock down Sora's mobility, shutting down engages before they start."
+   },
+   {
+    "slug": "martis",
+    "name": "Martis",
+    "delta": 1.8,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Across Sora's matchups, Sora is weakest once matches pass 16 minutes. Take the game long with Martis."
+   },
+   {
+    "slug": "estes",
+    "name": "Estes",
+    "delta": 4.3,
+    "role": "Support",
+    "tier": "A",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+  },
+  {
+   "patch": "2.1.67",
+   "type": "NERF",
+   "date": "Apr 22, 2026",
+   "summary": "Although slightly weak in the laning phase, Sora gains extremely strong solo kill potential once he reaches Lv.4."
+  },
+  {
+   "patch": "2.1.47",
+   "type": "NERF",
+   "date": "Jan 28, 2026",
+   "summary": "Sora's Crowd Control should be decisive and used at key moments, while his entry capabilities should be frequent and fatal. Therefore, we've adjusted the cooldown of his Ultimate in different forms."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/sora",
+ "updated": "2026-12-19T00:26:19Z"
+}

@@ -1,0 +1,257 @@
+{
+ "slug": "chip",
+ "name": "Chip",
+ "title": "Phase Technician",
+ "roles": [
+  "Support",
+  "Tank"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 47.99,
+ "pickRate": 0.04,
+ "banRate": 0.24,
+ "overview": "Chip does not tank for your team in the normal sense. He is a portal with a health bar, and the health bar exists only so he can deliver the portal into the right position. His whole kit asks one question: can your team convert a teleport drop into a kill before the portal expires, and if the answer is no, the pick is wasted regardless of how well you play the hero?",
+ "glance": {
+  "durability": 80,
+  "offense": 20,
+  "control": 60,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/chip.webp",
+  "banner": "images/banners/chip.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_79224d297f14377ad2eda8543432330d.png"
+ },
+ "build": {
+  "name": "Conceal Pickoff Roam",
+  "cost": 11040,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "fleeting-time",
+    "name": "Fleeting Time",
+    "icon": "images/items/fleeting-time.webp"
+   },
+   {
+    "slug": "chastise-pauldron",
+    "name": "Chastise Pauldron",
+    "icon": "images/items/chastise-pauldron.webp"
+   },
+   {
+    "slug": "antique-cuirass",
+    "name": "Antique Cuirass",
+    "icon": "images/items/antique-cuirass.webp"
+   },
+   {
+    "slug": "radiant-armor",
+    "name": "Radiant Armor",
+    "icon": "images/items/radiant-armor.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "support",
+   "name": "Emblem Support Emblem",
+   "icon": "images/emblems/support.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Athenas Shield",
+    "over": "Radiant Armor",
+    "note": "Use against one big burst of magic damage. Athena's Shield cuts that damage by 25% for 3s, which suits a short fight better than the Radiant Armor stacks."
+   },
+   {
+    "item": "Guardian Helmet",
+    "over": "Chastise Pauldron",
+    "note": "Use when the enemy has few Attack Speed heroes. Chastise has less value then, and Guardian Helmet gives 1800 HP and regen out of combat."
+   },
+   {
+    "item": "Oracle",
+    "over": "Antique Cuirass",
+    "note": "Use when the enemy physical skill damage is low and your team gives shields or healing. Oracle adds 25% to the shields and HP regen you receive."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 3.5,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": "Across Chip's matchups, Chip is weakest in the early game. Apply pressure with Alice before Chip can scale."
+   },
+   {
+    "slug": "martis",
+    "name": "Martis",
+    "delta": 3.3,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Across Chip's matchups, Chip is weakest in the early game. Apply pressure with Martis before Chip can scale."
+   },
+   {
+    "slug": "carmilla",
+    "name": "Carmilla",
+    "delta": 3.1,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Across Chip's matchups, Chip is weakest in the early game. Apply pressure with Carmilla before Chip can scale."
+   },
+   {
+    "slug": "melissa",
+    "name": "Melissa",
+    "delta": 2.8,
+    "role": "Marksman",
+    "tier": "A",
+    "note": "Across Chip's matchups, Chip is weakest in the early game. Apply pressure with Melissa before Chip can scale."
+   },
+   {
+    "slug": "faramis",
+    "name": "Faramis",
+    "delta": 2.5,
+    "role": "Support/Mage",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "zhask",
+    "name": "Zhask",
+    "delta": 2.5,
+    "role": "Mage",
+    "tier": "A",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Increased the hero's survivability to adapt to the Roaming hero attribute adjustments."
+  },
+  {
+   "patch": "2.1.18",
+   "type": "BUFF",
+   "date": "Sep 17, 2025",
+   "summary": "Slightly improved Base Attributes to enhance the ability to help allies clear minions and creeps."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "NERF",
+   "date": "Jun 18, 2025",
+   "summary": "His Skill 4 was too unexpected, so we want to give his enemies some warning."
+  },
+  {
+   "patch": "1.9.64",
+   "type": "BUFF",
+   "date": "Mar 18, 2025",
+   "summary": "We aim to increase the flexibility of the unique skill."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "NERF",
+   "date": "Nov 5, 2024",
+   "summary": "Reduced his damage output and basic attributes. Additionally, in line with the Airborne adjustments, the original brief Airborne effect has been removed."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "ADJ",
+   "date": "Sep 18, 2024",
+   "summary": "We hope to enhance Chip's effectiveness in teamfights while significantly reducing his support capabilities."
+  },
+  {
+   "patch": "1.8.78c",
+   "type": "ADJ",
+   "date": "May 27, 2024",
+   "summary": "In some cases, it is very easy for teammates to teleport to the Main Portal and fall deeper into the enemy siege, resulting in Chip leading his teammates to their doom. Hopefully, this will happen less often. Improves Chip's survivability in multi-hero battles."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Chip's mechanics are unique, and the difficulty of mastering him exceeded our expectations. Some of his skills also lacked a satisfying experience. As a result, we have optimized the following aspects to help Chip players have a better experience when playing solo. Increased base Defense to match the adjustments to defensive equipment"
+  },
+  {
+   "patch": "1.8.66",
+   "type": "NEW",
+   "date": "Mar 13, 2024",
+   "summary": "SA Support/Tank hero who can use portals to roam the battlefield and support his allies. Available on 3/16 (Server Time). Chip is a carefree, genetically enhanced fox from Laboratory 1718. He got his name from his love of snacking on chips while lying on his hovercraft. Chip is a Support/Tank hero. He can utilize his hovercraft to teleport around (and to slack off). His Special Skill allows him to quickly traverse the map, and his Ultimate allows him to gather all his teammates in one spot."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Snack Time!",
+   "desc": "Chip starts eating potato chips when out of combat, regenerating lost HP after finishing a whole bag."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Crash Course",
+   "desc": "Chip rams his hovercraft into the ground, dealing damage and applying marks on enemy heroes while gaining a shield."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Crash Course",
+   "desc": "Chip's next Basic Attack will become ranged, hitting all nearby enemies with marks and stunning them."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Overtime",
+   "desc": "Chip rushes forward, gaining increased Movement Speed and causing his next Basic Attack to charge at the target, dealing damage and knocking them back."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Shortcut",
+   "desc": "Chip drops the Main Portal on an enemy hero, and also creates Connecting Portals near allied heroes and behind the allied Base."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Connecting Portal",
+   "desc": "Heroes can teleport from Connecting Portals to the Main Portal and gain Burst Movement Speed, or stand on the Main Portal for a period of time to return to the Connecting Portal they came from."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Main Portal",
+   "desc": "Deals damage to nearby targets after a delay and slows them. Main Portal inherits a portion of Chip's Attributes. Special Skill Why Walk? Chip has 4 Beacons on the map. Special Skill Why Walk? Chip can stand on a Beacon to enable this skill and then use it to teleport to any other Beacon. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/chip",
+ "updated": "2026-12-19T00:23:58Z"
+}

@@ -1,0 +1,238 @@
+{
+ "slug": "moskov",
+ "name": "Moskov",
+ "title": "Spear of Quiescence",
+ "roles": [
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 50.04,
+ "pickRate": 0.87,
+ "banRate": 0.27,
+ "overview": "Moskov is a marksman who turns crowded fights into bad math. He is strongest when both teams are forced to stand in narrow spaces and weakest when the game becomes a dive test. Pick him for angle control and sustained chase, not because you want a blind-safe gold laner.",
+ "glance": {
+  "durability": 20,
+  "offense": 60,
+  "control": 60,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/moskov.webp",
+  "banner": "images/banners/moskov.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_a60a866ab6752a7f66766e720da987ea.png"
+ },
+ "build": {
+  "name": "Gold Lane Default",
+  "cost": 11100,
+  "items": [
+   {
+    "slug": "warrior-boots",
+    "name": "Warrior Boots",
+    "icon": "images/items/warrior-boots.webp"
+   },
+   {
+    "slug": "corrosion-scythe",
+    "name": "Corrosion Scythe",
+    "icon": "images/items/corrosion-scythe.webp"
+   },
+   {
+    "slug": "demon-hunter-sword",
+    "name": "Demon Hunter Sword",
+    "icon": "images/items/demon-hunter-sword.webp"
+   },
+   {
+    "slug": "golden-staff",
+    "name": "Golden Staff",
+    "icon": "images/items/golden-staff.webp"
+   },
+   {
+    "slug": "malefic-gun",
+    "name": "Malefic Gun",
+    "icon": "images/items/malefic-gun.webp"
+   },
+   {
+    "slug": "rose-gold-meteor",
+    "name": "Rose Gold Meteor",
+    "icon": "images/items/rose-gold-meteor.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "marksman",
+   "name": "Emblem Marksman Emblem",
+   "icon": "images/emblems/marksman.webp"
+  },
+  "talents": [
+   {
+    "slug": "swift",
+    "name": "Swift",
+    "icon": "images/talents/swift.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "quantum-charge",
+    "name": "Quantum Charge",
+    "icon": "images/talents/quantum-charge.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Wind Of Nature",
+    "over": "Rose Gold Meteor",
+    "note": "Use against physical burst that can reach Moskov first; Wind Chant gives 2s immunity to Physical Damage."
+   },
+   {
+    "item": "Immortality",
+    "over": "Rose Gold Meteor",
+    "note": "Use when one pick loses the objective fight; Immortality revives Moskov after 2.5s with a shield."
+   },
+   {
+    "item": "Malefic Roar",
+    "over": "Malefic Gun",
+    "note": "Use when the enemy front line stacks Physical Defense and range is less important than scaling penetration."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "martis",
+    "name": "Martis",
+    "delta": 2.2,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Martis's durability and kit give them a strong matchup advantage against Moskov throughout the game."
+   },
+   {
+    "slug": "miya",
+    "name": "Miya",
+    "delta": 2.1,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "hanabi",
+    "name": "Hanabi",
+    "delta": 2.1,
+    "role": "Marksman",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "cyclops",
+    "name": "Cyclops",
+    "delta": 2.0,
+    "role": "Mage",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "alpha",
+    "name": "Alpha",
+    "delta": 2.0,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Alpha's durability and kit give them a strong matchup advantage against Moskov throughout the game."
+   },
+   {
+    "slug": "gloo",
+    "name": "Gloo",
+    "delta": 5.0,
+    "role": "Tank",
+    "tier": "A",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.67",
+   "type": "ADJ",
+   "date": "Apr 22, 2026",
+   "summary": "To match the Mana Cost adjustments for Marksmen, we've enhanced his early-game durability to balance his relatively weak early-game laning capability."
+  },
+  {
+   "patch": "1.8.92b",
+   "type": "ADJ",
+   "date": "Jun 26, 2024",
+   "summary": "After the previous adjustment, Moskov's late game damage was still too high. We have slightly reduced his damage growth."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "With the optimization of \"Move and Attack,\" Moskov, who has the fastest Attack Speed among Marksmen, has gradually shown outstanding dominance in various Ranks. We hope to weaken his power accordingly to give other Marksmen a chance to enter the battlefield."
+  },
+  {
+   "patch": "1.8.56b",
+   "type": "ADJ",
+   "date": "Feb 26, 2024",
+   "summary": "Skill 1 Mana Cost"
+  },
+  {
+   "patch": "1.8.47b",
+   "type": "ADJ",
+   "date": "Jan 10, 2024",
+   "summary": "Moskov's not dealing enough damage with slower attacks, so we're reverting the nerf on his Attack Speed."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "Pursuer & Finisher For the Moskov revamp, we optimized his Ultimate to give him new possibilities while also nerfed his other skills by reducing their power. In addition, we redesigned Moskov's look, bringing him back to his best form."
+  },
+  {
+   "patch": "1.7.58",
+   "type": "ADJ",
+   "date": "Feb 14, 2023",
+   "summary": "We're reducing Moskov's early game 1v1 and farming power."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "Even though Moskov can extend his range by penetrating targets, he's still at more risk than other Marksmen in mid and late teamfights, so we're increasing his attack range. We've also updated his build recommendations."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Increased the effect of Moskov's Ultimate to match the high difficulty of hitting an enemy from afar; also slightly reduced his Skill 1's Attack Speed boost to balance out the previous buff to Inspire."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "Skill 1 Mana Cost"
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "Enhanced his ability to farm and fight in the early to mid game."
+  },
+  {
+   "patch": "1.5.46",
+   "type": "ADJ",
+   "date": "Jan 12, 2021",
+   "summary": "Passive Penetration Damage of Basic Attacks"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/moskov",
+ "updated": "2026-12-19T00:25:58Z"
+}

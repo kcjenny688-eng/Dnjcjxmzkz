@@ -1,0 +1,257 @@
+{
+ "slug": "yi-sun-shin",
+ "name": "Yi Sun-shin",
+ "title": "Paenlong Legend",
+ "roles": [
+  "Assassin",
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.04,
+ "pickRate": 0.97,
+ "banRate": 1.7,
+ "overview": "Yi Sun-shin is a jungler for players who want one hero to scout, start, and finish the same fight. He looks like a free-carry assassin in highlights, but his real win condition is stricter: keep the weapon-switch rhythm intact, arrive after the first control lands, and make the map smaller for the enemy carries.",
+ "glance": {
+  "durability": 40,
+  "offense": 90,
+  "control": 40,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/yi-sun-shin.webp",
+  "banner": "images/banners/yi-sun-shin.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_961378be3f498d42c25b3defd1635ad1.png"
+ },
+ "build": {
+  "name": "Jungle Tempo Default",
+  "cost": 12230,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "hunter-strike",
+    "name": "Hunter Strike",
+    "icon": "images/items/hunter-strike.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "endless-battle",
+    "name": "Endless Battle",
+    "icon": "images/items/endless-battle.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "icon": "images/talents/weapon-master.webp"
+   },
+   {
+    "slug": "killing-spree",
+    "name": "Killing Spree",
+    "icon": "images/talents/killing-spree.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Magic Boots",
+    "over": "Tough Boots",
+    "note": "Use when enemy crowd control is light and Yi Sun-shin can convert cooldown reduction into more Weapon Mastery cycles."
+   },
+   {
+    "item": "Immortality",
+    "over": "Hunter Strike",
+    "note": "Use before final Lord fights if one failed entry would end the game and a revive is worth more than the chase burst."
+   },
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Blade Of Despair",
+    "note": "Use against magic burst or mixed dive when a shield helps you finish the second weapon cycle before Blade of Despair would pay off."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 2.1,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Lolita's crowd control can lock down Yi Sun-shin's mobility, shutting down engages before they start."
+   },
+   {
+    "slug": "uranus",
+    "name": "Uranus",
+    "delta": 1.7,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Uranus's durability and kit give them a strong matchup advantage against Yi Sun-shin throughout the game."
+   },
+   {
+    "slug": "karina",
+    "name": "Karina",
+    "delta": 1.7,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Across Yi Sun-shin's matchups, Yi Sun-shin is weakest once matches pass 16 minutes. Take the game long with Karina."
+   },
+   {
+    "slug": "baxia",
+    "name": "Baxia",
+    "delta": 1.6,
+    "role": "Tank",
+    "tier": "D",
+    "note": "Across Yi Sun-shin's matchups, Yi Sun-shin is weakest once matches pass 16 minutes. Take the game long with Baxia."
+   },
+   {
+    "slug": "xavier",
+    "name": "Xavier",
+    "delta": 1.4,
+    "role": "Mage",
+    "tier": "A",
+    "note": "Xavier's burst damage can eliminate Yi Sun-shin before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "thamuz",
+    "name": "Thamuz",
+    "delta": 2.2,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Across Yi Sun-shin's matchups, Yi Sun-shin is strongest in the early game. Control the tempo against Thamuz before the game opens up."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.16",
+   "type": "NERF",
+   "date": "Sep 16, 2026",
+   "summary": "Yi Sun-shin's overall mobility was too high, so we've increased Skill 1's cooldown to limit his dash frequency."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "ADJ",
+   "date": "Mar 11, 2026",
+   "summary": "Slightly reduced the strategic importance of Yi Sun-shin's Ultimate. Yi Sun-shin now needs to cast his Ultimate closer to the target to land hits more easily. Fixed an issue where the number of Enhanced Basic Attacks was abnormal at high Attack Speed. We will continue to monitor the effects of this change and may make balance adjustments in future updates."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "NERF",
+   "date": "Nov 4, 2025",
+   "summary": "Yi Sun-shin can trigger his Control Immunity too often and for too long, making him hard to counter. And we aim to reduce its duration while preserving his mobility."
+  },
+  {
+   "patch": "1.9.99a",
+   "type": "NERF",
+   "date": "Aug 26, 2025",
+   "summary": "Decreased early-to-mid game HP and mid-to-late game burst potential."
+  },
+  {
+   "patch": "1.9.64c",
+   "type": "BUFF",
+   "date": "May 14, 2025",
+   "summary": "Reduced Yi Sun-shin's downtime when Ultimate is unavailable."
+  },
+  {
+   "patch": "1.9.64b",
+   "type": "BUFF",
+   "date": "Apr 22, 2025",
+   "summary": "As an Assassin, Yi Sun-shin's playstyle doesn't quite match his intended role. His ability to secure kills in the early-to-mid game has been relatively weak, forcing him to rely on fast resource farming to gain an economic lead and take over the match. We aim to enhance his burst damage potential, and therefore we've completely redesigned his Ultimate. We've also optimized the control experience of all his other skills."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Reduced the Mana Cost of some skills to match the purple Buff adjustment."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "We're making the following adiustments to Yi Sun-shin to increase both his skill cap and early-game performance."
+  },
+  {
+   "patch": "1.6.34",
+   "type": "ADJ",
+   "date": "Nov 25, 2021",
+   "summary": "Early to mid game damage reduced."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "We still want to see Yi Sun-shin as a Jungler. This adjustment will also allow Yi Shun-shin to try Aulus's new weapon."
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "Increased the difficulty of farming for him and made it easier for enemies to counter his Turtle Ship."
+  },
+  {
+   "patch": "1.5.32",
+   "type": "ADJ",
+   "date": "Nov 24, 2020",
+   "summary": "We've increased the difficulty of using the Ultimate to expand his vision or get assists, to reduce opponents' pressure."
+  },
+  {
+   "patch": "1.5.08",
+   "type": "ADJ",
+   "date": "Aug 25, 2020",
+   "summary": "Currently, Yi Sun-shin is much stronger than other heroes in the early and middle game, especially in the high-rank matches. Therefore, we have nerfed him to some extent and will continue to consider future adjustments according to the performance."
+  },
+  {
+   "patch": "1.4.94",
+   "type": "ADJ",
+   "date": "Jul 14, 2020",
+   "summary": "Slightly shortened the backswing of his Basic Attack."
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "One of the main feature of Yi Sun-shin is that he can switch his weapons flexibly according to his distance from the target. However, actually in most of the cases he was playing a ranged role instead of taking advantage of his glaive. Therefore, in this revamp, we have added powerful effects to his each weapon swap, which boosts his melee ability and provides him with more possibilities. As a result, Yi Sun-shin is given another new role: Assassin, apart from his original role Marksman. The Admiral who can fight using different weapons."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/yi-sun-shin",
+ "updated": "2026-12-19T00:26:32Z"
+}

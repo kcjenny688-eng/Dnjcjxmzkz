@@ -1,0 +1,241 @@
+{
+ "slug": "kalea",
+ "name": "Kalea",
+ "title": "Surging Wave",
+ "roles": [
+  "Support",
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 51.78,
+ "pickRate": 0.65,
+ "banRate": 8.46,
+ "overview": "Kalea is not a teamfight tank. She is a single-target hook that only pays off when somebody else on your team is built to finish the hero she hands them. Lock her in the drafts where that follow-up exists; bench her in the drafts where it does not.",
+ "glance": {
+  "durability": 60,
+  "offense": 20,
+  "control": 90,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/kalea.webp",
+  "banner": "images/banners/kalea.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_4f3d4649e301c76daf20bd8811f3095c.png"
+ },
+ "build": {
+  "name": "Roam Conceal Pickoff",
+  "cost": 10860,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "chastise-pauldron",
+    "name": "Chastise Pauldron",
+    "icon": "images/items/chastise-pauldron.webp"
+   },
+   {
+    "slug": "oracle",
+    "name": "Oracle",
+    "icon": "images/items/oracle.webp"
+   },
+   {
+    "slug": "fleeting-time",
+    "name": "Fleeting Time",
+    "icon": "images/items/fleeting-time.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "tank",
+   "name": "Emblem Tank Emblem",
+   "icon": "images/emblems/tank.webp"
+  },
+  "talents": [
+   {
+    "slug": "vitality",
+    "name": "Vitality",
+    "icon": "images/talents/vitality.webp"
+   },
+   {
+    "slug": "pull-yourself-together",
+    "name": "Pull Yourself Together",
+    "icon": "images/talents/pull-yourself-together.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Athenas Shield",
+    "over": "Dominance Ice",
+    "note": "Use against one-rotation magic burst when Kalea dies before Oracle healing or passive resets matter."
+   },
+   {
+    "item": "Antique Cuirass",
+    "over": "Dominance Ice",
+    "note": "Use when physical skill damage from fighters or assassins is the main threat after Kalea starts the pickoff."
+   },
+   {
+    "item": "Radiant Armor",
+    "over": "Dominance Ice",
+    "note": "Use against repeated magic poke or burn damage that chips Kalea before Conceal can create the grab angle."
+   },
+   {
+    "item": "Thunder Belt",
+    "over": "Immortality",
+    "note": "Use when the enemy has no attack-speed carry and you need the basic-attack slow to hold a grabbed target for your finisher."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "hanabi",
+    "name": "Hanabi",
+    "delta": 2.6,
+    "role": "Marksman",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "balmond",
+    "name": "Balmond",
+    "delta": 2.3,
+    "role": "Fighter",
+    "tier": "D",
+    "note": "Across Kalea's matchups, Kalea is weakest once matches pass 16 minutes. Take the game long with Balmond."
+   },
+   {
+    "slug": "miya",
+    "name": "Miya",
+    "delta": 2.0,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Across Kalea's matchups, Kalea is weakest once matches pass 16 minutes. Take the game long with Miya."
+   },
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 1.9,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Across Kalea's matchups, Kalea is weakest once matches pass 16 minutes. Take the game long with Phoveus."
+   },
+   {
+    "slug": "tigreal",
+    "name": "Tigreal",
+    "delta": 1.9,
+    "role": "Tank",
+    "tier": "D",
+    "note": "Across Kalea's matchups, Kalea is weakest once matches pass 16 minutes. Take the game long with Tigreal."
+   },
+   {
+    "slug": "yve",
+    "name": "Yve",
+    "delta": 3.0,
+    "role": "Mage",
+    "tier": "B",
+    "note": "Kalea can close the gap on Yve and win fights at close range where mages are vulnerable."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "NERF",
+   "date": "Dec 16, 2026",
+   "summary": "Kalea was a little too strong, so we've reduced her early-game combat power."
+  },
+  {
+   "patch": "2.2.16a",
+   "type": "BUFF",
+   "date": "Oct 14, 2026",
+   "summary": "Kalea couldn't effectively threaten the enemy backline on her own and remained heavily reliant on her allies. Therefore, we've increased her solo kill potential."
+  },
+  {
+   "patch": "2.2.16",
+   "type": "BUFF",
+   "date": "Sep 16, 2026",
+   "summary": "Kalea's damage and survivability as a Fighter-Support have both fallen short this patch, making her one of the weakest supports right now. To address this, we've decided to give her a comprehensive buff so she can truly perform as a Fighter-Support."
+  },
+  {
+   "patch": "2.1.88",
+   "type": "NERF",
+   "date": "Jun 17, 2026",
+   "summary": "Slightly reduced the cast frequency of her control and mobility skills, and adjusted her damage curve to reduce early-game damage and increase late-game damage."
+  },
+  {
+   "patch": "2.1.40a",
+   "type": "NERF",
+   "date": "Dec 31, 2025",
+   "summary": "Kalea's Ultimate is difficult to counter, so we've reduced its casting frequency."
+  },
+  {
+   "patch": "1.9.91",
+   "type": "NERF",
+   "date": "Jul 2, 2025",
+   "summary": "Kalea's healing capability in the early to mid game has been reduced."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "NERF",
+   "date": "Jun 18, 2025",
+   "summary": "Following the Resilience adjustments, this attribute now reduces the duration of most Airborne control effects (except for Kalea). For balance, we'll be implementing other nerfs to Kalea."
+  },
+  {
+   "patch": "1.9.64",
+   "type": "NEW",
+   "date": "Mar 18, 2025",
+   "summary": "Hero Feature: Descendant of the Great Serpent that swims gracefully through the Vonetis Sea with her serpent tail."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Surge of Life",
+   "desc": "After casting a skill, Kalea creates a Water Zonel on the ground. When Kalea casts a skill within Water Zone], she absorbs the [Water Zone] to enhance her next three Basic Attacks. The enhanced attacks will heal Kalea and the nearby ally with the lowest HP."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Wavebreaker",
+   "desc": "Kalea slams her fist into the ground, creating a wave that deals Physical Damage to nearby enemies and slows them."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Tidal Strike",
+   "desc": "Kalea charges forward and body slams the first enemy hero she encounters, knocking them airborne for a short duration while dealing Physical Damage. If she collides with an obstacle or touches the edge of a [Water Zone] during her charge, Kalea will leap into the air. Cast the skill again to slam down at a target location, dealing Physical Damage and knocking enemies airborne."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Tsunami Slam",
+   "desc": "Kalea grabs an enemy hero with her tail and slams them down in the Joystick's direction (drag the Joystick to change landing spot). She gains Control Immunity during this process. Upon landing, deals Physical Damage to nearby enemies. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/kalea",
+ "updated": "2026-12-19T00:25:12Z"
+}

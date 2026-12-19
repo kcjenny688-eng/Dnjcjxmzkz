@@ -1,0 +1,215 @@
+{
+ "slug": "faramis",
+ "name": "Faramis",
+ "title": "Soul Binder",
+ "roles": [
+  "Support",
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.8,
+ "pickRate": 0.08,
+ "banRate": 0.32,
+ "overview": "Faramis is a resurrection button wrapped in a mage kit. Every skill exists to get his team back into a fight they should have lost, and the player's only real job is casting Nether Realm at the exact moment the teamfight is about to collapse. Draft him when your team groups; bench him when they do not.",
+ "glance": {
+  "durability": 40,
+  "offense": 60,
+  "control": 10,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/faramis.webp",
+  "banner": "images/banners/faramis.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_04e575d648d7f7ac1174f4369595c3a2.png"
+ },
+ "build": {
+  "name": "Mid Magic Burst",
+  "cost": 12090,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "lightning-truncheon",
+    "name": "Lightning Truncheon",
+    "icon": "images/items/lightning-truncheon.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "blood-wings",
+    "name": "Blood Wings",
+    "icon": "images/items/blood-wings.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "icon": "images/talents/weapon-master.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "purify",
+   "name": "Purify",
+   "icon": "images/spells/purify.webp"
+  },
+  "swaps": [
+   {
+    "item": "Wishing Lantern",
+    "over": "Lightning Truncheon",
+    "note": "Use when the enemy front line is tanky: Butterfly Goddess deals extra Magic Damage equal to 8% of the target's current HP for every 900 Magic Damage you deal to a hero."
+   },
+   {
+    "item": "Genius Wand",
+    "over": "Blood Wings",
+    "note": "Use when the enemy heroes have high Magic Defense: each skill hit lowers it by 2.5 (+0.5 per hero level) for 2s, up to 3 stacks."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Blood Wings",
+    "note": "Use when a dive hero can kill Faramis before Nether Realm is cast: Frozen makes him untargetable for 2s, but he cannot cast skills while frozen."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "estes",
+    "name": "Estes",
+    "delta": 4.6,
+    "role": "Support",
+    "tier": "A",
+    "note": "Across Faramis's matchups, Faramis is weakest in the early game. Apply pressure with Estes before Faramis can scale."
+   },
+   {
+    "slug": "julian",
+    "name": "Julian",
+    "delta": 3.5,
+    "role": "Assassin/Fighter",
+    "tier": "B",
+    "note": "Across Faramis's matchups, Faramis is weakest in the early game. Apply pressure with Julian before Faramis can scale."
+   },
+   {
+    "slug": "floryn",
+    "name": "Floryn",
+    "delta": 3.4,
+    "role": "Support",
+    "tier": "S",
+    "note": "Across Faramis's matchups, Faramis is weakest in the early game. Apply pressure with Floryn before Faramis can scale."
+   },
+   {
+    "slug": "angela",
+    "name": "Angela",
+    "delta": 3.1,
+    "role": "Support",
+    "tier": "B",
+    "note": "Across Faramis's matchups, Faramis is weakest in the early game. Apply pressure with Angela before Faramis can scale."
+   },
+   {
+    "slug": "melissa",
+    "name": "Melissa",
+    "delta": 3.0,
+    "role": "Marksman",
+    "tier": "A",
+    "note": "Across Faramis's matchups, Faramis is weakest in the early game. Apply pressure with Melissa before Faramis can scale."
+   },
+   {
+    "slug": "luo-yi",
+    "name": "Luo Yi",
+    "delta": 2.9,
+    "role": "Mage",
+    "tier": "D",
+    "note": "Across Faramis's matchups, Faramis is weakest in the early game. Apply pressure with Luo Yi before Faramis can scale."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.61",
+   "type": "ADJ",
+   "date": "Mar 11, 2026",
+   "summary": "To align with the adjustments to Mage attributes and Mana Costs, we've adjusted the Ultimate's early and late game cooldown."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "BUFF",
+   "date": "Nov 4, 2025",
+   "summary": "Optimized Skill 2's Mana Cost and the controls of the Ultimate to make HP support for allies more timely."
+  },
+  {
+   "patch": "1.8.08",
+   "type": "ADJ",
+   "date": "Aug 8, 2023",
+   "summary": "We've slightly increased the damage of his Skill 2 based on each hero hit, but lowered the max number of bounces. (The damage on 3 hero hits remains the same.)"
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "Faramis has been performing too well in teamfights, so we've reduced his survivability."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "Even after numerous nerfs, Faramis is still performing above expectation. Therefore, we're increasing the skill ceiling for his Ultimate's range."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Tuned down Faramis's power as he was incredibly powerful in both Ranked and pro matches."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "We're optimizing Faramis's skill casting experience while balancing the extra HP from his Ultimate."
+  },
+  {
+   "patch": "1.6.94b",
+   "type": "ADJ",
+   "date": "Jul 12, 2022",
+   "summary": "We're slightly amping up Faramis's mobility and damage abilities."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/faramis",
+ "updated": "2026-12-19T00:24:16Z"
+}

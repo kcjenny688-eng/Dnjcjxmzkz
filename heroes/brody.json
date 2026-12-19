@@ -1,0 +1,259 @@
+{
+ "slug": "brody",
+ "name": "Brody",
+ "title": "The Lone Star",
+ "roles": [
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 50.44,
+ "pickRate": 0.76,
+ "banRate": 1.15,
+ "overview": "Brody is the marksman you draft when every basic attack has to land harder than the other guy's, not faster. He trades attack speed for the heaviest per-hit number in the role, a ramping passive that rewards staying on a single target, and an ultimate that detonates harder the lower your enemies' health drops. No crit scaling, one stun, zero room for error.",
+ "glance": {
+  "durability": 40,
+  "offense": 70,
+  "control": 50,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/brody.webp",
+  "banner": "images/banners/brody.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_cbb309b63cdf838fce79bd9cb95d4ed7.png"
+ },
+ "build": {
+  "name": "Gold Lane Default",
+  "cost": 10370,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "blade-of-the-heptaseas",
+    "name": "Blade of the Heptaseas",
+    "icon": "images/items/blade-of-the-heptaseas.webp"
+   },
+   {
+    "slug": "sky-piercer",
+    "name": "Sky Piercer",
+    "icon": "images/items/sky-piercer.webp"
+   },
+   {
+    "slug": "malefic-gun",
+    "name": "Malefic Gun",
+    "icon": "images/items/malefic-gun.webp"
+   },
+   {
+    "slug": "rose-gold-meteor",
+    "name": "Rose Gold Meteor",
+    "icon": "images/items/rose-gold-meteor.webp"
+   },
+   {
+    "slug": "sea-halberd",
+    "name": "Sea Halberd",
+    "icon": "images/items/sea-halberd.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "tenacity",
+    "name": "Tenacity",
+    "icon": "images/talents/tenacity.webp"
+   },
+   {
+    "slug": "quantum-charge",
+    "name": "Quantum Charge",
+    "icon": "images/talents/quantum-charge.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Immortality",
+    "over": "Sea Halberd",
+    "note": "Use in the late game when one death decides the match and the enemy has little healing or shielding for Sea Halberd to cut."
+   },
+   {
+    "item": "Wind Of Nature",
+    "over": "Sea Halberd",
+    "note": "Use against Saber, Hanzo or other physical burst heroes that reach you first. Wind Chant blocks all Physical Damage for 2s."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Sea Halberd",
+    "note": "Use against magic burst or mixed burst. Frozen blocks all damage for 2s, but you cannot move or cast skills while frozen."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "barats",
+    "name": "Barats",
+    "delta": 2.5,
+    "role": "Tank/Fighter",
+    "tier": "A",
+    "note": "Barats's durability and kit give them a strong matchup advantage against Brody throughout the game."
+   },
+   {
+    "slug": "saber",
+    "name": "Saber",
+    "delta": 2.2,
+    "role": "Assassin",
+    "tier": "A",
+    "note": "Across Brody's matchups, Brody is weakest once matches pass 16 minutes. Take the game long with Saber."
+   },
+   {
+    "slug": "masha",
+    "name": "Masha",
+    "delta": 2.1,
+    "role": "Fighter/Tank",
+    "tier": "S",
+    "note": "Across Brody's matchups, Brody is weakest once matches pass 16 minutes. Take the game long with Masha."
+   },
+   {
+    "slug": "khufra",
+    "name": "Khufra",
+    "delta": 2.0,
+    "role": "Tank",
+    "tier": "S",
+    "note": "Across Brody's matchups, Brody is weakest once matches pass 16 minutes. Take the game long with Khufra."
+   },
+   {
+    "slug": "diggie",
+    "name": "Diggie",
+    "delta": 1.7,
+    "role": "Support",
+    "tier": "S",
+    "note": "Across Brody's matchups, Brody is weakest once matches pass 16 minutes. Take the game long with Diggie."
+   },
+   {
+    "slug": "karina",
+    "name": "Karina",
+    "delta": 4.0,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Across Brody's matchups, Brody is strongest in the early game. Control the tempo against Karina before the game opens up."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.67",
+   "type": "ADJ",
+   "date": "Apr 22, 2026",
+   "summary": "Adjusted Brody's power curve by buffing his early and late game while slightly tuning down his mid-game strength. Also optimized Skill 1's mechanics to make its logic more intuitive."
+  },
+  {
+   "patch": "1.9.64",
+   "type": "BUFF",
+   "date": "Mar 18, 2025",
+   "summary": "Brody didn't benefit from the recent control experience optimizations for Marksmen, so we've made individual improvements to his control experience."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "BUFF",
+   "date": "Nov 5, 2024",
+   "summary": "Slightly increased his damage in the late game."
+  },
+  {
+   "patch": "1.8.47b",
+   "type": "ADJ",
+   "date": "Jan 10, 2024",
+   "summary": "We want his Ultimate to be used more cautiously for reaping instead of clearing lanes."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "Brody has powerful early-game and burst abilities, but his sustained damage isn't so great in the mid and late game. We're now making it slightly higher."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "We're boosting Brody's sustained damage so it's similar to that of regular Marksmen."
+  },
+  {
+   "patch": "1.6.18b",
+   "type": "ADJ",
+   "date": "Sep 27, 2021",
+   "summary": "Farming ability in the mid and late games increased."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "Adjusted Brody to restrain his power when he was equipped with defensive equipment. To further aid opponents in dealing with him, he can no longer Basic Attack within his Skill 2's duration."
+  },
+  {
+   "patch": "1.5.46",
+   "type": "ADJ",
+   "date": "Jan 12, 2021",
+   "summary": "Through the previous adjustments, we improved the gaming experience in the early and late game for using Brody. Now we are going to deal with the problem regarding his Basic Attacks. With his unique Basic Attack mechanism, Brody is not restricted by the slow casting of Basic Attacks, because of the high damage output of single attacks in the early game and critical attacks in the late game. Therefore, his performance is always surprisingly overpowered. We've decreased his early-game Basic Attack Damage and mid- and late-game Crit Damage by the adjustments below. As compensation, his normal Basic Attack Damage in the middle game has been increased, which can last for a relatively long time. We will continue to observe his performance in the Advanced Server."
+  },
+  {
+   "patch": "1.5.32",
+   "type": "ADJ",
+   "date": "Nov 24, 2020",
+   "summary": "Although Brody's overall data is acceptably set, his suppressing and snowballing abilities seem to be overpowered in the early game, and it's hard for him to compete with regular Marksmen in sustainable damage due to his low Attack Speed. After making several adjustments on the Advanced Server, we have concluded that a straightforward solution should be useful to address these issues, which is to weaken his damage in early game and increase his Attack Speed in late game. This might make Brody's characteristics less distinctive slightly, but we think such moderate changes would not unduly affect player experience. We'll be paying close attention to subsequent effects in the game."
+  },
+  {
+   "patch": "1.5.16",
+   "type": "NEW",
+   "date": "Sep 20, 2020",
+   "summary": "Brody will be available on October 16th. Launch week 30% OFF. Hero Feature: A ranged shooter launching heavy attacks on enemies."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Abyss Corrosion",
+   "desc": "Brody is able to move while winding up his Basic Attacks (which will be interrupted when casting skills), at the cost of having longer Basic Attack Animation and lower Attack Speed Bonus. Each Basic Attack increases his Movement Speed and inflicts 1 stack of \"Abyss Mark\" on the enemy. Each stack of \"Abyss Mark\" increases Brody's damage against the target, capped at 4 stacks."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Abyss Impact",
+   "desc": "Brody launches a shock wave in the designated direction, dealing damage to enemies and applying 1 stack of \"Abyss Mark\" to enemies hit. As the shock wave travels for each enemy it hits, it deals extra damage and applies an additional stack of \"Abyss Mark\"."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Corrosive Strike",
+   "desc": "Brody dashes to an enemy, dealing damage to it, stunning it, and inflicting 1 stack of \"Abyss Mark\". Upon hitting the target, he is able to move one more time in the movement direction."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Torn-Apart Memory",
+   "desc": "Brody locks on all the targets within 8 yards, dealing damage to the target according to the stack number of \"Abyss Mark\" that the target has. All the \"Abyss Mark” on the target will be reset. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/brody",
+ "updated": "2026-12-19T00:23:53Z"
+}

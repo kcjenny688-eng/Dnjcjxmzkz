@@ -1,0 +1,269 @@
+{
+ "slug": "aamon",
+ "name": "Aamon",
+ "title": "Duke of Shards",
+ "roles": [
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 48.97,
+ "pickRate": 0.78,
+ "banRate": 3.16,
+ "overview": "Aamon is a magic assassin whose real job starts after somebody else has damaged the target. His camouflage lets him choose the second entry, his shards punish runners, and his ultimate converts low health into a kill. Pick him when your team can start fights without him; lose with him when you ask him to start them.",
+ "glance": {
+  "durability": 30,
+  "offense": 70,
+  "control": 10,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/aamon.webp",
+  "banner": "images/banners/aamon.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_b3a7602fe7ffd1e54bf8ea79ceadfa72.png"
+ },
+ "build": {
+  "name": "Jungle Burst Default",
+  "cost": 11820,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "genius-wand",
+    "name": "Genius Wand",
+    "icon": "images/items/genius-wand.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "feather-of-heaven",
+    "name": "Feather of Heaven",
+    "icon": "images/items/feather-of-heaven.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "blood-wings",
+    "name": "Blood Wings",
+    "icon": "images/items/blood-wings.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "killing-spree",
+    "name": "Killing Spree",
+    "icon": "images/talents/killing-spree.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Glowing Wand",
+    "over": "Blood Wings",
+    "note": "Use when healing or shields keep targets above 30% HP, where Endless Shards deals its full damage."
+   },
+   {
+    "item": "Tough Boots",
+    "over": "Arcane Boots",
+    "note": "Use when crowd control is the main reason Aamon dies after revealing from camouflage."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Blood Wings",
+    "note": "Use when one burst hero waits for Aamon's reveal and kills him before the combo ends."
+   },
+   {
+    "item": "Immortality",
+    "over": "Blood Wings",
+    "note": "Use for the late Lord fights, when one death of Aamon loses the game."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "gloo",
+    "name": "Gloo",
+    "delta": 4.8,
+    "role": "Tank",
+    "tier": "A",
+    "note": "Gloo's durability and kit give them a strong matchup advantage against Aamon throughout the game."
+   },
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 3.2,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Lolita's crowd control can lock down Aamon's mobility, shutting down engages before they start."
+   },
+   {
+    "slug": "masha",
+    "name": "Masha",
+    "delta": 3.1,
+    "role": "Fighter/Tank",
+    "tier": "S",
+    "note": "Masha's durability and kit give them a strong matchup advantage against Aamon throughout the game."
+   },
+   {
+    "slug": "hayabusa",
+    "name": "Hayabusa",
+    "delta": 2.7,
+    "role": "Assassin",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "silvanna",
+    "name": "Silvanna",
+    "delta": 2.6,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Silvanna's durability and kit give them a strong matchup advantage against Aamon throughout the game."
+   },
+   {
+    "slug": "gusion",
+    "name": "Gusion",
+    "delta": 2.1,
+    "role": "Assassin",
+    "tier": "C",
+    "note": "Aamon performs well against these heroes. Consider picking Aamon when you see them on the enemy team."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.47",
+   "type": "NERF",
+   "date": "Jan 28, 2026",
+   "summary": "Fixed some issues and reduced his damage against high-HP targets."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "Improved Aamon's hit-and-run capability and Ultimate shard generation."
+  },
+  {
+   "patch": "1.8.78c",
+   "type": "ADJ",
+   "date": "May 27, 2024",
+   "summary": "Increased his Jungling Speed and reduced skill cooldown."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Reduced the Mana Cost of some skills to match the purple Buff adjustment."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "The last adjustment has nerfed Aamon's Ultimate too much, so we are reverting part of the adjustment."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "We're buffing the damage of Aamon's enhanced Basic Attacks to make him a proper melee assassin."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "A simple buff to help the Duke of Shards stand out among his fellow assassins."
+  },
+  {
+   "patch": "1.6.72",
+   "type": "ADJ",
+   "date": "Apr 11, 2022",
+   "summary": "We're infusing more power into Amon's mana shards to help the duke stand out a bit more in the early game."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "We're reverting the previous nerfs on Aamon's Skill 2 while putting a few restrictions in other directions."
+  },
+  {
+   "patch": "1.6.42",
+   "type": "ADJ",
+   "date": "Dec 21, 2021",
+   "summary": "We're further restricting Aamon's access to the Camouflage state while slightly buffing his enhanced Basic Attacks as compensation."
+  },
+  {
+   "patch": "1.6.34",
+   "type": "ADJ",
+   "date": "Nov 25, 2021",
+   "summary": "We hope these adjustments could give Aamon's opponents a fighting chance against him."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "NEW",
+   "date": "Oct 26, 2021",
+   "summary": "A master assassin wielding lethal mana shards."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Invisible Armor",
+   "desc": "Aamon enters the Camouflage state each time he hits an enemy with a skill, during which he cannot be targeted, restores HP, and gains a burst of extra Movement Speed. The Camouflage state will end on Aamon's next attack, after which he can perform enhanced Basic Attacks within the next few seconds. Each enhanced Basic Attack reduces the cooldowns of Aamon's other skills."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Passive",
+   "desc": "Aamon charges his armor each time he casts a skill or hits an enemy with a skill or enhanced Basic Attack. At 5 charges, Aamon throws 5 shards at the target on his next attack, dealing damage. The shards will then scatter around the target."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Active",
+   "desc": "Aamon throws a shard at a nearby enemy, dealing damage."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Slayer Shards",
+   "desc": "Aamon throws a shard forward, dealing damage to the first non-minion enemy hit and slowing them. The shard will then return to Aamon immediately. If the shard fails to hit an enemy, it'll return to Aamon after a short delay and allow him to enter the Camouflage state."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Endless Shards",
+   "desc": "After a short period of channeling, Aamon throws 8-25 shards at a designated enemy, dealing high Magic Damage. The number of shards thrown increases with Aamon's armor charges and the shards on the ground. The damage dealt increases with the target's lost HP. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/aamon",
+ "updated": "2026-12-19T00:23:31Z"
+}

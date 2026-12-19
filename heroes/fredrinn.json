@@ -1,0 +1,271 @@
+{
+ "slug": "fredrinn",
+ "name": "Fredrinn",
+ "title": "Rogue Appraiser",
+ "roles": [
+  "Tank",
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 51.68,
+ "pickRate": 0.53,
+ "banRate": 1.69,
+ "overview": "Fredrinn reads as a tank with damage scaling, but that framing hides the real mechanic. He is a delayed-reaction bruiser whose entire sustain engine runs on what the enemy team throws at him. If they refuse to commit damage, his Crystal Energy never stacks and the kit collapses into a mediocre taunt bot.",
+ "glance": {
+  "durability": 80,
+  "offense": 50,
+  "control": 60,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/fredrinn.webp",
+  "banner": "images/banners/fredrinn.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_dea170bfd5f26c41fb04e5edf72afedb.png"
+ },
+ "build": {
+  "name": "Jungle Default Tank",
+  "cost": 11500,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "brute-force-breastplate",
+    "name": "Brute Force Breastplate",
+    "icon": "images/items/brute-force-breastplate.webp"
+   },
+   {
+    "slug": "oracle",
+    "name": "Oracle",
+    "icon": "images/items/oracle.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   },
+   {
+    "slug": "chastise-pauldron",
+    "name": "Chastise Pauldron",
+    "icon": "images/items/chastise-pauldron.webp"
+   },
+   {
+    "slug": "guardian-helmet",
+    "name": "Guardian Helmet",
+    "icon": "images/items/guardian-helmet.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "support",
+   "name": "Emblem Support Emblem",
+   "icon": "images/emblems/support.webp"
+  },
+  "talents": [
+   {
+    "slug": "vitality",
+    "name": "Vitality",
+    "icon": "images/talents/vitality.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Radiant Armor",
+    "over": "Oracle",
+    "note": "Use against repeated magic damage. Valir (4.09 pp) and Gord (3.01 pp) counter Fredrinn most. Radiant Armor adds Magic Defense with each magic hit."
+   },
+   {
+    "item": "Immortality",
+    "over": "Guardian Helmet",
+    "note": "Use in long games where one death can end the match. Immortality revives Fredrinn after 2.5s with 16% HP and a shield."
+   },
+   {
+    "item": "War Axe",
+    "over": "Oracle",
+    "note": "Use when the enemy team has little burst and your team needs more damage from Fredrinn. War Axe adds 35 Physical Attack and true damage at full stacks."
+   },
+   {
+    "item": "Dominance Ice",
+    "over": "Oracle",
+    "note": "Use against healers and shield heroes. Lifebane cuts their shield and HP Regen to 60% when they are near Fredrinn."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "valir",
+    "name": "Valir",
+    "delta": 4.4,
+    "role": "Mage",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "alpha",
+    "name": "Alpha",
+    "delta": 2.8,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Alpha's durability and kit give them a strong matchup advantage against Fredrinn throughout the game."
+   },
+   {
+    "slug": "karrie",
+    "name": "Karrie",
+    "delta": 2.8,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Fredrinn is countered by Marksman heroes who can deal True Damage, as they can take him down very easily. Heroes like Kerrie and Lesley are good examples here."
+   },
+   {
+    "slug": "x-borg",
+    "name": "X.Borg",
+    "delta": 2.6,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "X.Borg's durability and kit give them a strong matchup advantage against Fredrinn throughout the game."
+   },
+   {
+    "slug": "ixia",
+    "name": "Ixia",
+    "delta": 2.5,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "gord",
+    "name": "Gord",
+    "delta": 2.5,
+    "role": "Mage",
+    "tier": "A",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "ADJ",
+   "date": "Dec 16, 2026",
+   "summary": "Attribute Role"
+  },
+  {
+   "patch": "2.1.90",
+   "type": "NERF",
+   "date": "Jul 2, 2026",
+   "summary": "Slightly reduced Fredrinn's jungle clear speed and early-game durability."
+  },
+  {
+   "patch": "1.9.64b",
+   "type": "BUFF",
+   "date": "Apr 22, 2025",
+   "summary": "Slightly increased early-game Jungling speed and reduced late-game skill downtime."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "BUFF",
+   "date": "Nov 5, 2024",
+   "summary": "Currently, most Tank Junglers are relatively weak. We reverted some previous nerfs to bring him back into the spotlight."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "Fredrinn has overwhelming power in early and mid game team fights. We nerfed him while keeping his late game power the same."
+  },
+  {
+   "patch": "1.8.78c",
+   "type": "ADJ",
+   "date": "May 27, 2024",
+   "summary": "Fredrinn's control was a little too frequent. We hope to increase the downtime between combos while maintaining the experience of a full combo."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Increased base Defense to match the adjustments to defensive equipment."
+  },
+  {
+   "patch": "1.8.56b",
+   "type": "ADJ",
+   "date": "Feb 26, 2024",
+   "summary": "We want Fredrinn to clear lanes a little faster in the early game."
+  },
+  {
+   "patch": "1.8.20b",
+   "type": "ADJ",
+   "date": "Oct 18, 2023",
+   "summary": "Fredrinn seems overly powerful and too versatile in the high-ranked play and tournaments, so we toned down his survivability."
+  },
+  {
+   "patch": "1.7.68",
+   "type": "ADJ",
+   "date": "Mar 22, 2023",
+   "summary": "Slightly reduced the damage of Fredrinn's Ultimate when not enhanced."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "We want Fredrinn to be able to control his Crystal Energy more precisely, but also increase the decay rate of Crystal Energy for better balance."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Optimized the casting experience of some skills."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "NEW",
+   "date": "Aug 9, 2022",
+   "summary": "A tank/fighter who can form a variety of attacks with different skill combos."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Crystalline Armor",
+   "desc": "Part of the damage Fredrinn receives will be stored as Crystal Energy. He can convert the Crystal Energy into HP by part of his damage dealt."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Piercing Strike",
+   "desc": "Fredrinn deals damage to enemies in a narrow area in the target direction and enhances his next Basic Attack. The enhanced Basic Attack gains extra attack range and deals extra damage."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Brave Assault",
+   "desc": "Fredrinn dashes in the target direction, dealing damage to the first non-minion enemy hit while enhancing his next Basic Attack. The enhanced Basic Attack knocks the target hit airborne."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Energy Eruption",
+   "desc": "Fredrinn deals damage to nearby enemies and taunts them. Hitting an non-minion enemy with this skill reduces the cooldowns of his regular skills and grants him extra Physical and Magic Defense. Enhanced Ultimate Appraiser's Wrath Fredrinn deals high damage to enemies in a cone in the target direction. This damage is increased with his stored Crystal Energy. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/fredrinn",
+ "updated": "2026-12-19T00:24:24Z"
+}

@@ -1,0 +1,233 @@
+{
+ "slug": "arlott",
+ "name": "Arlott",
+ "title": "Lone Lancer",
+ "roles": [
+  "Fighter",
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 47.63,
+ "pickRate": 0.55,
+ "banRate": 1.02,
+ "overview": "Arlott is a fighter whose value lives inside one condition: someone near him must be marked before he commits. He can look unfair when a CC-heavy team feeds him Vengeance resets, but he becomes ordinary when the draft gives him no setup, no clumped targets, and no time to farm Thunder Belt.",
+ "glance": {
+  "durability": 60,
+  "offense": 60,
+  "control": 50,
+  "difficulty": 70
+ },
+ "image": {
+  "portrait": "images/heroes/arlott.webp",
+  "banner": "images/banners/arlott.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_f666faa5ec6be5353f10dcd1d8997a42.png"
+ },
+ "build": {
+  "name": "EXP Lane Default",
+  "cost": 11040,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "oracle",
+    "name": "Oracle",
+    "icon": "images/items/oracle.webp"
+   },
+   {
+    "slug": "chastise-pauldron",
+    "name": "Chastise Pauldron",
+    "icon": "images/items/chastise-pauldron.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "brave-smite",
+    "name": "Brave Smite",
+    "icon": "images/talents/brave-smite.webp"
+   }
+  ],
+  "spell": {
+   "slug": "petrify",
+   "name": "Petrify",
+   "icon": "images/spells/petrify.webp"
+  },
+  "swaps": [
+   {
+    "item": "Immortality",
+    "over": "Queens Wings",
+    "note": "Use when one more death would lose Lord, the base, or the late game. Immortality revives you 2.5s after death with a shield."
+   },
+   {
+    "item": "Athenas Shield",
+    "over": "Chastise Pauldron",
+    "note": "Use against a team whose main damage is magic burst. Athena's Shield reduces Magic Damage taken by 25% for 3s."
+   },
+   {
+    "item": "Antique Cuirass",
+    "over": "Chastise Pauldron",
+    "note": "Use against physical skill damage dealers. Each skill hit reduces the attacker's Physical Damage by 8% for 2s, up to 3 stacks."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "zhask",
+    "name": "Zhask",
+    "delta": 2.1,
+    "role": "Mage",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "argus",
+    "name": "Argus",
+    "delta": 2.1,
+    "role": "Fighter",
+    "tier": "S",
+    "note": "Across Arlott's matchups, Arlott is weakest once matches pass 16 minutes. Take the game long with Argus."
+   },
+   {
+    "slug": "jawhead",
+    "name": "Jawhead",
+    "delta": 1.9,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Jawhead's durability and kit give them a strong matchup advantage against Arlott throughout the game."
+   },
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 1.8,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Phoveus's sustain and durability allow them to outlast Arlott's burst combos and win extended trades."
+   },
+   {
+    "slug": "lukas",
+    "name": "Lukas",
+    "delta": 1.8,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Lukas's sustain and durability allow them to outlast Arlott's burst combos and win extended trades."
+   },
+   {
+    "slug": "x-borg",
+    "name": "X.Borg",
+    "delta": 2.3,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "Across Arlott's matchups, Arlott is strongest in the early game. Control the tempo against X.Borg before the game opens up."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "NERF",
+   "date": "Nov 4, 2025",
+   "summary": "Arlott's damage was too high with the defense build, so we've slightly reduced his Base Damage."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "Improved Arlott's flexibility with defensive builds and Skill 2 control."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "ADJ",
+   "date": "Sep 18, 2024",
+   "summary": "Removed Arlott's Mana and slightly enhanced his laning capability when his Ultimate is unavailable."
+  },
+  {
+   "patch": "1.8.56",
+   "type": "ADJ",
+   "date": "Jan 31, 2024",
+   "summary": "Increase Arlott's gain on attack equipment."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "The buff from the last patch didn't meet our expectations. We'll continue to buff their damage."
+  },
+  {
+   "patch": "1.8.20b",
+   "type": "ADJ",
+   "date": "Oct 18, 2023",
+   "summary": "Arlott's opponents now have enough time to react to his Ultimate after we increased the skill's animation time, so we are reverting the rest of the previous nerf."
+  },
+  {
+   "patch": "1.8.08",
+   "type": "ADJ",
+   "date": "Aug 8, 2023",
+   "summary": "It's quite terrible to be on the receiving end of Arlott's Ultimate, so we've decided to give his enemy more time to react by slightly increasing the cooldown time of his Ultimate."
+  },
+  {
+   "patch": "1.7.82b",
+   "type": "ADJ",
+   "date": "Jun 4, 2023",
+   "summary": "Further reduced the damage potential of a Defense build Arlott."
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "Slightly reduced Arlott's power in the early to mid game."
+  },
+  {
+   "patch": "1.7.58",
+   "type": "ADJ",
+   "date": "Feb 14, 2023",
+   "summary": "Launching on February 14, 0:00 (Server Time) A Fighter that can utilize his and his teammate's crowd control effects to maintain continuous mobility and burst damage."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/arlott",
+ "updated": "2026-12-19T00:23:38Z"
+}

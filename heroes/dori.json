@@ -1,0 +1,120 @@
+{
+ "slug": "dori",
+ "name": "Dori",
+ "title": "Shepherd of Smiles",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 43.4,
+ "pickRate": 0.18,
+ "banRate": 4.41,
+ "overview": "In mid-to-late game teamfights, use Dori's long-range CC to support allies and weave in her 2nd Skill whenever it's ready to keep up the pressure.",
+ "glance": {
+  "durability": 20,
+  "offense": 90,
+  "control": 50,
+  "difficulty": 10
+ },
+ "image": {
+  "portrait": "images/heroes/dori.webp",
+  "banner": "images/banners/dori.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_85508d0fc419b16bc58e9e52db4ff44f.png"
+ },
+ "build": {
+  "name": "This hero does not have a curated build review yet. Use the build simulator to test a six-item path while this page waits for a dedicated build pass.",
+  "cost": null,
+  "items": [],
+  "talents": [],
+  "swaps": []
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "lapu-lapu",
+    "name": "Lapu-Lapu",
+    "delta": 3.0,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Lapu-Lapu's durability and kit give them a strong matchup advantage against Dori throughout the game."
+   },
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 2.9,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Phoveus's durability and kit give them a strong matchup advantage against Dori throughout the game."
+   },
+   {
+    "slug": "uranus",
+    "name": "Uranus",
+    "delta": 2.6,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Uranus's durability and kit give them a strong matchup advantage against Dori throughout the game."
+   },
+   {
+    "slug": "lancelot",
+    "name": "Lancelot",
+    "delta": 2.4,
+    "role": "Assassin",
+    "tier": "D",
+    "note": null
+   },
+   {
+    "slug": "alucard",
+    "name": "Alucard",
+    "delta": 2.3,
+    "role": "Fighter/Assassin",
+    "tier": "B",
+    "note": "Alucard's durability and kit give them a strong matchup advantage against Dori throughout the game."
+   },
+   {
+    "slug": "masha",
+    "name": "Masha",
+    "delta": 6.7,
+    "role": "Fighter/Tank",
+    "tier": "S",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "NEW",
+   "date": "Dec 16, 2026",
+   "summary": "Meet the cheerful troupe floor captain of the Whimsical Wonders, a Nature Spirit born with the ability to sense emotions and a Mage who wields a banner as her weapon."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": ": Merry Mark Note",
+   "desc": "Dori's skills apply a mark to the target. Hitting a marked enemy with a skill again deals extra damage. Dori gains Movement Speed each time she casts a skill."
+  },
+  {
+   "label": "Skill 1",
+   "name": ": Timid Courage Note",
+   "desc": "Dori deals damage to nearby enemies, knocks them back, and gains a shield."
+  },
+  {
+   "label": "Skill 2",
+   "name": ": Banner Twirl Note",
+   "desc": "Dori deals damage to enemies within a ring area and slows them."
+  },
+  {
+   "label": "Skill 3",
+   "name": ": Starlit Parade Note",
+   "desc": "Dori deals damage and stuns enemies within a larger ring area."
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/dori",
+ "updated": "2026-12-19T00:24:06Z"
+}

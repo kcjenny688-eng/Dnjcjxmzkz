@@ -1,0 +1,255 @@
+{
+ "slug": "yin",
+ "name": "Yin",
+ "title": "Martial Genius",
+ "roles": [
+  "Fighter",
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.34,
+ "pickRate": 0.58,
+ "banRate": 1.83,
+ "overview": "Yin is a jungle fighter built around one question: can you find the right target and beat them alone in eight seconds? Everything in his kit feeds that question, and understanding its limits is what separates players who win with him from players who feed their own team.",
+ "glance": {
+  "durability": 50,
+  "offense": 60,
+  "control": 80,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/yin.webp",
+  "banner": "images/banners/yin.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_ee1c12c84f49514a30e405fb5c617796.png"
+ },
+ "build": {
+  "name": "Jungle Pickoff Default",
+  "cost": 11950,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "hunter-strike",
+    "name": "Hunter Strike",
+    "icon": "images/items/hunter-strike.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   },
+   {
+    "slug": "sea-halberd",
+    "name": "Sea Halberd",
+    "icon": "images/items/sea-halberd.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "icon": "images/talents/weapon-master.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Warrior Boots",
+    "over": "Rapid Boots",
+    "note": "Use when the enemy draft is mostly physical and crowd control is not the main reason your domain fails."
+   },
+   {
+    "item": "Immortality",
+    "over": "Sea Halberd",
+    "note": "Use when the enemy can kill Yin before the domain starts and a revive matters more than cutting shields and regen."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Malefic Roar",
+    "note": "Use against burst that can kill Yin on entry, when 2s of untargetable time saves the first fight more than armor penetration."
+   },
+   {
+    "item": "Queens Wings",
+    "over": "Sea Halberd",
+    "note": "Use when Yin is ahead but the target survives long enough that a low-HP damage reduction window matters."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "wanwan",
+    "name": "Wanwan",
+    "delta": 4.9,
+    "role": "Marksman",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "esmeralda",
+    "name": "Esmeralda",
+    "delta": 3.1,
+    "role": "Tank/Mage",
+    "tier": "C",
+    "note": "Across Yin's matchups, Yin is weakest in the early game. Apply pressure with Esmeralda before Yin can scale."
+   },
+   {
+    "slug": "gloo",
+    "name": "Gloo",
+    "delta": 2.5,
+    "role": "Tank",
+    "tier": "A",
+    "note": "Across Yin's matchups, Yin is weakest in the early game. Apply pressure with Gloo before Yin can scale."
+   },
+   {
+    "slug": "hirara",
+    "name": "Hirara",
+    "delta": 2.5,
+    "role": "Assassin",
+    "tier": "A",
+    "note": "Across Yin's matchups, Yin is weakest in the early game. Apply pressure with Hirara before Yin can scale."
+   },
+   {
+    "slug": "lancelot",
+    "name": "Lancelot",
+    "delta": 2.5,
+    "role": "Assassin",
+    "tier": "D",
+    "note": "Across Yin's matchups, Yin is weakest in the early game. Apply pressure with Lancelot before Yin can scale."
+   },
+   {
+    "slug": "uranus",
+    "name": "Uranus",
+    "delta": 2.5,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Across Yin's matchups, Yin is weakest in the early game. Apply pressure with Uranus before Yin can scale."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "1.8.47b",
+   "type": "ADJ",
+   "date": "Jan 10, 2024",
+   "summary": "We want Yin to have more operative opportunities without Ultimate's form."
+  },
+  {
+   "patch": "1.7.58",
+   "type": "ADJ",
+   "date": "Feb 14, 2023",
+   "summary": "We want Yin to have more opportunities in the EXP Lane instead of only the Jungle."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "The nerf to Yin in the previous patch was a little harsh, so we've buffed his survivability while his Ultimate is active to make up for it."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Increased the delay before Yin can pull his target into his domain so they may have more time to reposition themselves or move away from Yin. This will also help them keep their distance from Yin when they're sent out of the domain."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "To give Yin's opponents a chance to fight back in his Domain, we're nerfing the control effects of his enhanced Skill 2 while increasing the skill's uptime as compensation."
+  },
+  {
+   "patch": "1.6.58",
+   "type": "ADJ",
+   "date": "Feb 21, 2022",
+   "summary": "Yin's damage was slightly lower than we'd expected, so we're slightly buffing his damage in the transformed state in the early to mid game."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "NEW",
+   "date": "Jan 17, 2022",
+   "summary": "A gifted Kung fu boy possessed by an Evil God."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Leave It to Me",
+   "desc": "Yin deals significantly increased damage when there are no allied heroes around."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Charged Punch",
+   "desc": "Yin gains extra Movement Speed and launches a Charged Punch on his next Basic Attack, dealing massive damage to enemies in the path."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Charged Punch",
+   "desc": "Lieh"
+  },
+  {
+   "label": "Skill 1",
+   "name": "Charged Punch",
+   "desc": "Lieh smashes an area ahead successively, inflicting high damage and slow. The smashing speed will gradually increase over the duration."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Instant Blast",
+   "desc": "Yin dashes forward, dealing damage while leaving a Golden Ring behind. He gains extra Damage Reduction if an enemy hero is hit. After a short delay, the Golden Ring will catch up with Yin, dealing damage and stunning enemies it passes through."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Instant Blast",
+   "desc": "Lieh"
+  },
+  {
+   "label": "Skill 2",
+   "name": "Instant Blast",
+   "desc": "Lieh strikes a flying kick forward, dealing damage while leaving a Golden Ring behind. Enemies hit will also be knocked back slightly. He gains extra Damage Reduction if an enemy hero is hit. After a short delay, the Golden Ring will catch up with Lieh, dealing damage and stunning enemies it passes through."
+  },
+  {
+   "label": "Ultimate",
+   "name": "My Turn",
+   "desc": "Yin pulls a designated enemy hero into his domain and turns into Lieh. When in the domain, the two cannot be affected by other heroes' skills. If Yin successfully kills the enemy, he'll leave the domain with the cooldowns of his non-ultimate skills reset and continue to fight as Lieh for a while. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/yin",
+ "updated": "2026-12-19T00:26:33Z"
+}

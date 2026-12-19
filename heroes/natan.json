@@ -1,0 +1,318 @@
+{
+ "slug": "natan",
+ "name": "Natan",
+ "title": "Spacetime Walker",
+ "roles": [
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 52.65,
+ "pickRate": 0.4,
+ "banRate": 0.22,
+ "overview": "Natan is not a backline turret. He is a geometry marksman whose damage only looks unfair when the clone, the target, and your own firing line cut through the same fight. Pick him when your draft can pin enemies in place and protect one long damage window, and leave him alone when the game is about surviving repeated dives.",
+ "glance": {
+  "durability": 20,
+  "offense": 60,
+  "control": 20,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/natan.webp",
+  "banner": "images/banners/natan.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_da02742f59013365923b216420bc4082.png"
+ },
+ "build": {
+  "name": "Gold Magic DPS",
+  "cost": 11620,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "feather-of-heaven",
+    "name": "Feather of Heaven",
+    "icon": "images/items/feather-of-heaven.webp"
+   },
+   {
+    "slug": "concentrated-energy",
+    "name": "Concentrated Energy",
+    "icon": "images/items/concentrated-energy.webp"
+   },
+   {
+    "slug": "windtalker",
+    "name": "Windtalker",
+    "icon": "images/items/windtalker.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "swift",
+    "name": "Swift",
+    "icon": "images/talents/swift.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "weakness-finder",
+    "name": "Weakness Finder",
+    "icon": "images/talents/weakness-finder.webp"
+   }
+  ],
+  "spell": {
+   "slug": "aegis",
+   "name": "Aegis",
+   "icon": "images/spells/aegis.webp"
+  },
+  "swaps": [
+   {
+    "item": "Wishing Lantern",
+    "over": "Holy Crystal",
+    "note": "Use against HP-stacking frontliners when repeated skill and return-basic hits trigger the current-HP damage reliably."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Holy Crystal",
+    "note": "Use against single-lock assassins or pick tools that force Natan to survive the first dive before re-entering with Entropy."
+   },
+   {
+    "item": "Immortality",
+    "over": "Holy Crystal",
+    "note": "Use in the late fight that decides the game, when a revive is worth more than the Magic Power of the replaced item."
+   },
+   {
+    "item": "Tough Boots",
+    "over": "Arcane Boots",
+    "note": "Use when chain control and slows can catch Natan before he swaps with the Reverse-Clone. Fortitude cuts CC and slow duration by 25%."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 2.5,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Across Natan's matchups, Natan is weakest once matches pass 16 minutes. Take the game long with Lolita."
+   },
+   {
+    "slug": "beatrix",
+    "name": "Beatrix",
+    "delta": 2.4,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Across Natan's matchups, Natan is weakest once matches pass 16 minutes. Take the game long with Beatrix."
+   },
+   {
+    "slug": "granger",
+    "name": "Granger",
+    "delta": 2.3,
+    "role": "Marksman",
+    "tier": "D",
+    "note": "Granger's burst damage can eliminate Natan before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "arlott",
+    "name": "Arlott",
+    "delta": 2.3,
+    "role": "Fighter/Assassin",
+    "tier": "C",
+    "note": "Arlott's burst damage can eliminate Natan before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "fanny",
+    "name": "Fanny",
+    "delta": 2.1,
+    "role": "Assassin",
+    "tier": "D",
+    "note": "Across Natan's matchups, Natan is weakest once matches pass 16 minutes. Take the game long with Fanny."
+   },
+   {
+    "slug": "sun",
+    "name": "Sun",
+    "delta": 5.9,
+    "role": "Fighter",
+    "tier": "S",
+    "note": "Across Natan's matchups, Natan is strongest in the early game. Control the tempo against Sun before the game opens up."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "Slightly improved Natan's combat performance in situations without minion waves."
+  },
+  {
+   "patch": "2.1.67",
+   "type": "NERF",
+   "date": "Apr 22, 2026",
+   "summary": "Adjusted the hero to align with Marksman attributes and Mana Cost adjustments."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "NERF",
+   "date": "Nov 4, 2025",
+   "summary": "Decreased the hero's mid-to-late game damage potential."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "Following the previous optimization, Natan can maintain his Passive more easily, but the stack count still depends on skill hits. We've slightly reduced his Skill 1 cooldown to help him stack his Passive more effectively."
+  },
+  {
+   "patch": "1.9.64b",
+   "type": "BUFF",
+   "date": "Apr 22, 2025",
+   "summary": "We aim to optimize Natan's Basic Attack output experience. Now, he can follow up with Basic Attacks more quickly after using skills and maintain his Passive stacks more easily during extended fights. To balance these changes, we've slightly reduced his Base Attack and Passive's base duration."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "Natan's damage in the mid and late game is too high, so we will reduce the Magic Power Bonus of his skills by the same percentage. In addition, Natan's Reverse-Clone inherits too much proportion of attack effects and will be reduced to half of Natan's."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Reduced the Mana Cost of some skills and simplified the cooldown mechanism of Natan's Ultimate."
+  },
+  {
+   "patch": "1.8.66",
+   "type": "ADJ",
+   "date": "Mar 13, 2024",
+   "summary": "Natan is too powerful with the new Radiant Armor, so we've lowered his late-game damage abilities while shortening his Ultimate's foreswing to make him easier and more flexible to use."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "Natan relies heavily on his Ultimate to deal damage. We're going to reduce the cooldown of his Ultimate slightly."
+  },
+  {
+   "patch": "1.7.58",
+   "type": "ADJ",
+   "date": "Feb 14, 2023",
+   "summary": "We're slightly increasing Natan's early-game damage and late-game sustainability."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "We're hoping that Natan can be more of a fast-attacking Marksman that deals Magic Damage. Since Natan now benefits more from Magic and Attack Effect equipment, we've also updated up his build recommendations."
+  },
+  {
+   "patch": "1.6.94b",
+   "type": "ADJ",
+   "date": "Jul 12, 2022",
+   "summary": "Skill 1 Base Damage"
+  },
+  {
+   "patch": "1.6.94",
+   "type": "ADJ",
+   "date": "Jun 28, 2022",
+   "summary": "Natan will be slicing through space and time with even greater power all thanks to a slight damage boost."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "We're giving a slight boost to Natan's sustained damage during his Ultimate by increasing his Reverse-Clone's inherited attributes."
+  },
+  {
+   "patch": "1.6.72",
+   "type": "ADJ",
+   "date": "Apr 11, 2022",
+   "summary": "We're giving Natan a simple buff to his raw power to boost his presence in the current meta."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "We're restricting Natan's access to his Ultimate."
+  },
+  {
+   "patch": "1.6.42",
+   "type": "ADJ",
+   "date": "Dec 21, 2021",
+   "summary": "Early to mid game strength reduced."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "Early game damage slightly reduced."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "As we all know, Natan's from the future Land of Dawn, so the properties of the current time and space had caused him much trouble. Now, he's adapted and adjusted his way of guiding and manipulating the coherence of elementary particles, which resulted in some changes to his skills."
+  },
+  {
+   "patch": "1.6.10",
+   "type": "ADJ",
+   "date": "Aug 23, 2021",
+   "summary": "Natan could have double the amount of Penetration. Although the gains were not obvious or even negative most of the time, it could be too strong in certain cases. We also want to slightly improve the casting experience of his current Ultimate."
+  },
+  {
+   "patch": "1.5.96",
+   "type": "NEW",
+   "date": "Jul 19, 2021",
+   "summary": "Will be available on July 23rd (Server Time). Launch week 30% OFF. The savior who travels through time and space, and a magic Marksman who can inflict damage to enemies within a specific area."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Theory of Everything",
+   "desc": "Each time Natan's skills hit an enemy, he gains a stack of \"Entanglement\" that provides additional Attack Speed and Movement Speed."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Superposition",
+   "desc": "Natan shoots a dense mass of energy in the designated direction, dealing damage to enemies along its path."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Interference!",
+   "desc": "Natan launches a gravitational attractor in the designated direction. The attractor explodes upon reaching the end, knocking back nearby enemies and dealing damage to them."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Entropy?",
+   "desc": "Natan summons a Reverse-Clone at a target location. It inherits some of his attack attributes and copies all of Natan's movements and attacks reversely. Natan can use the skill multiple times to dash towards his Reverse-Clone. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/natan",
+ "updated": "2026-12-19T00:26:06Z"
+}

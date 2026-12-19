@@ -1,0 +1,231 @@
+{
+ "slug": "hanabi",
+ "name": "Hanabi",
+ "title": "Scarlet Flower",
+ "roles": [
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 52.71,
+ "pickRate": 2.41,
+ "banRate": 3.88,
+ "overview": "Hanabi is a draft-dependent gold laner whose real weapon is not raw range but the freedom to stand in a fight while everyone else is getting displaced. Pick her when the enemy wants to enter through one lane, one choke, or one front line, and skip her when your own draft cannot buy her eight clean minutes.",
+ "glance": {
+  "durability": 20,
+  "offense": 70,
+  "control": 80,
+  "difficulty": 10
+ },
+ "image": {
+  "portrait": "images/heroes/hanabi.webp",
+  "banner": "images/banners/hanabi.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_8a9c1966feb34e85d7bdcc1ed01ffb5d.png"
+ },
+ "build": {
+  "name": "Gold Lane Shield DPS",
+  "cost": 11100,
+  "items": [
+   {
+    "slug": "swift-boots",
+    "name": "Swift Boots",
+    "icon": "images/items/swift-boots.webp"
+   },
+   {
+    "slug": "corrosion-scythe",
+    "name": "Corrosion Scythe",
+    "icon": "images/items/corrosion-scythe.webp"
+   },
+   {
+    "slug": "demon-hunter-sword",
+    "name": "Demon Hunter Sword",
+    "icon": "images/items/demon-hunter-sword.webp"
+   },
+   {
+    "slug": "golden-staff",
+    "name": "Golden Staff",
+    "icon": "images/items/golden-staff.webp"
+   },
+   {
+    "slug": "malefic-gun",
+    "name": "Malefic Gun",
+    "icon": "images/items/malefic-gun.webp"
+   },
+   {
+    "slug": "rose-gold-meteor",
+    "name": "Rose Gold Meteor",
+    "icon": "images/items/rose-gold-meteor.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "swift",
+    "name": "Swift",
+    "icon": "images/talents/swift.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "weakness-finder",
+    "name": "Weakness Finder",
+    "icon": "images/talents/weakness-finder.webp"
+   }
+  ],
+  "spell": {
+   "slug": "aegis",
+   "name": "Aegis",
+   "icon": "images/spells/aegis.webp"
+  },
+  "swaps": [
+   {
+    "item": "Sea Halberd",
+    "over": "Malefic Gun",
+    "note": "Use against enemy healing or shields: Lifebane cuts their Shield and HP Regen effects to 60% for 3s, and Punish adds 8% damage against heroes with higher extra HP."
+   },
+   {
+    "item": "Wind Of Nature",
+    "over": "Rose Gold Meteor",
+    "note": "Use against physical burst that reaches you after your Equinox shield has already been forced. Wind Chant gives 2s of physical immunity (90s cooldown)."
+   },
+   {
+    "item": "Immortality",
+    "over": "Rose Gold Meteor",
+    "note": "Use when one engage can kill you: Immortality revives you after 2.5s with 16% HP and a shield (210s cooldown)."
+   },
+   {
+    "item": "Malefic Roar",
+    "over": "Malefic Gun",
+    "note": "Use against front lines that stack Physical Defense: Breaker adds up to 30% more Physical Penetration, scaled by the Physical Defense of the target."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 3.9,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Lolita's durability and kit give them a strong matchup advantage against Hanabi throughout the game."
+   },
+   {
+    "slug": "beatrix",
+    "name": "Beatrix",
+    "delta": 3.0,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "wanwan",
+    "name": "Wanwan",
+    "delta": 3.0,
+    "role": "Marksman",
+    "tier": "C",
+    "note": "Wanwan's burst damage can eliminate Hanabi before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "joy",
+    "name": "Joy",
+    "delta": 2.8,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "benedetta",
+    "name": "Benedetta",
+    "delta": 2.7,
+    "role": "Assassin/Fighter",
+    "tier": "B",
+    "note": "Benedetta's burst damage can eliminate Hanabi before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "lapu-lapu",
+    "name": "Lapu-Lapu",
+    "delta": 2.3,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Lapu-Lapu's burst damage can eliminate Hanabi before they can deal sustained damage in team fights."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.16",
+   "type": "NERF",
+   "date": "Sep 16, 2026",
+   "summary": "Hanabi dealt excessive damage to a single target through consecutive Petal Blade bounces in small-scale team fights. To preserve her single-target poke during the laning phase, we haven't changed her base bounce damage. Instead, we've added a bounce damage falloff: when a Basic Attack or skill bounces repeatedly hits the same target, subsequent bounces deal less damage, limiting her sustained output against a single target within a short time."
+  },
+  {
+   "patch": "2.1.67",
+   "type": "NERF",
+   "date": "Apr 22, 2026",
+   "summary": "Adjusted the hero to align with Marksman attributes and Mana Cost adjustments."
+  },
+  {
+   "patch": "1.9.42e",
+   "type": "ADJ",
+   "date": "Feb 13, 2025",
+   "summary": "Hanabi relied heavily on equipment providing extra Attack Speed, and her late-game damage was underwhelming. Therefore, we aim to balance her performance across different game stages and with different equipment builds."
+  },
+  {
+   "patch": "1.8.56",
+   "type": "ADJ",
+   "date": "Jan 31, 2024",
+   "summary": "Hanabi's performance shouldn't vary so much from rank to rank, so we lowered her laning ability in the early and mid game, and increased her self-defense in the late game."
+  },
+  {
+   "patch": "1.7.58",
+   "type": "ADJ",
+   "date": "Feb 14, 2023",
+   "summary": "We hope to enhance the teamwork between Hanabi and her teammates to increase her skill cap in mid-to-high rank matches."
+  },
+  {
+   "patch": "1.7.44c",
+   "type": "ADJ",
+   "date": "Dec 28, 2022",
+   "summary": "Passive Petal Blade bounce damage decay"
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "We've optimized the flow of Hanabi's gameplay and gave her more leeway to stay in the fight as a basic attack hero. We've also updated her build recommendations. Marksman with a special bounce mechanic that shines in crowded teamfights."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "Although Hanabi will be revamped soon, we're still making some optimizations to her skill values to make her more competitive in the new season."
+  },
+  {
+   "patch": "1.5.46",
+   "type": "ADJ",
+   "date": "Jan 12, 2021",
+   "summary": "Passive Conversion Ratio of HP Regen to Shield"
+  },
+  {
+   "patch": "1.4.36",
+   "type": "ADJ",
+   "date": "Dec 17, 2019",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/hanabi",
+ "updated": "2026-12-19T00:24:38Z"
+}

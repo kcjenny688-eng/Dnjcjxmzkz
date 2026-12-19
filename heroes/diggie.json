@@ -1,0 +1,243 @@
+{
+ "slug": "diggie",
+ "name": "Diggie",
+ "title": "Timekeeper",
+ "roles": [
+  "Support"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 55.3,
+ "pickRate": 0.21,
+ "banRate": 4.33,
+ "overview": "Diggie is not a support you pick because you like playing support. He is a veto button drafted into the game specifically to cancel the enemy team's ultimates, and if their draft has nothing worth cancelling, you have wasted a slot. The gap between his ban rate and his pick rate tells you everything: teams remove him from the pool far more often than they play him, because they would rather not watch their engage do nothing.",
+ "glance": {
+  "durability": 40,
+  "offense": 40,
+  "control": 20,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/diggie.webp",
+  "banner": "images/banners/diggie.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_b1bdf46136cb8a7903dae6d58e8349cb.png"
+ },
+ "build": {
+  "name": "Roam Default: Mana and Sustain",
+  "cost": 11390,
+  "items": [
+   {
+    "slug": "demon-boots",
+    "name": "Demon Boots",
+    "icon": "images/items/demon-boots.webp"
+   },
+   {
+    "slug": "flask-of-the-oasis",
+    "name": "Flask of the Oasis",
+    "icon": "images/items/flask-of-the-oasis.webp"
+   },
+   {
+    "slug": "fleeting-time",
+    "name": "Fleeting Time",
+    "icon": "images/items/fleeting-time.webp"
+   },
+   {
+    "slug": "guardian-helmet",
+    "name": "Guardian Helmet",
+    "icon": "images/items/guardian-helmet.webp"
+   },
+   {
+    "slug": "athenas-shield",
+    "name": "Athena's Shield",
+    "icon": "images/items/athenas-shield.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "support",
+   "name": "Emblem Support Emblem",
+   "icon": "images/emblems/support.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "pull-yourself-together",
+    "name": "Pull Yourself Together",
+    "icon": "images/talents/pull-yourself-together.webp"
+   },
+   {
+    "slug": "focusing-mark",
+    "name": "Focusing Mark",
+    "icon": "images/talents/focusing-mark.webp"
+   }
+  ],
+  "spell": {
+   "slug": "revitalize",
+   "name": "Revitalize",
+   "icon": "images/spells/revitalize.webp"
+  },
+  "swaps": [
+   {
+    "item": "Antique Cuirass",
+    "over": "Athenas Shield",
+    "note": "Use when the enemy has several physical damage heroes, such as Sun, Layla or Yin, which counter Diggie. Deter cuts the physical damage of each attacker that hits you with a skill by 8%, up to 3 stacks."
+   },
+   {
+    "item": "Dominance Ice",
+    "over": "Athenas Shield",
+    "note": "Use when the enemy relies on shields or healing, or when many enemies fight you at close range. Lifebane cuts their shield and HP regen near you, and Fortress Shield adds defense for each close enemy."
+   },
+   {
+    "item": "Magic Boots",
+    "over": "Demon Boots",
+    "note": "Use when your mana is enough for your skills and you want 10% more cooldown reduction and 150 HP for more bombs and a faster Time Journey."
+   },
+   {
+    "item": "Tough Boots",
+    "over": "Demon Boots",
+    "note": "Use when the enemy has chain control, such as Franco or Grock, which counter Diggie. Fortitude cuts CC and slow duration by 25% so you can press Time Journey."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "change",
+    "name": "Chang'e",
+    "delta": 3.9,
+    "role": "Mage",
+    "tier": "C",
+    "note": "Across Diggie's matchups, Diggie is weakest once matches pass 16 minutes. Take the game long with Chang'e."
+   },
+   {
+    "slug": "zhask",
+    "name": "Zhask",
+    "delta": 3.5,
+    "role": "Mage",
+    "tier": "A",
+    "note": "Across Diggie's matchups, Diggie is weakest once matches pass 16 minutes. Take the game long with Zhask."
+   },
+   {
+    "slug": "franco",
+    "name": "Franco",
+    "delta": 3.4,
+    "role": "Tank",
+    "tier": "D",
+    "note": "Franco's durability and kit give them a strong matchup advantage against Diggie throughout the game."
+   },
+   {
+    "slug": "yin",
+    "name": "Yin",
+    "delta": 3.2,
+    "role": "Fighter/Assassin",
+    "tier": "B",
+    "note": "Across Diggie's matchups, Diggie is weakest once matches pass 16 minutes. Take the game long with Yin."
+   },
+   {
+    "slug": "layla",
+    "name": "Layla",
+    "delta": 3.1,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Across Diggie's matchups, Diggie is weakest once matches pass 16 minutes. Take the game long with Layla."
+   },
+   {
+    "slug": "hanzo",
+    "name": "Hanzo",
+    "delta": 3.0,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Across Diggie's matchups, Diggie is weakest once matches pass 16 minutes. Take the game long with Hanzo."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "ADJ",
+   "date": "Jun 17, 2026",
+   "summary": "Adjusted the hero to align with Roaming hero attribute changes, and adjusted skill Mana costs."
+  },
+  {
+   "patch": "1.9.64c",
+   "type": "BUFF",
+   "date": "May 14, 2025",
+   "summary": "Practice makes perfect, the little owl can now cast skills more quickly."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "Diggie's Ultimate counters a lot of heroes who are good at control. We want to slightly nerf that"
+  },
+  {
+   "patch": "1.8.66",
+   "type": "ADJ",
+   "date": "Mar 13, 2024",
+   "summary": "Diggie's early-game damage is too powerful against the soloing enemy."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Adjusted the Magic Power bonus of his skills as part of the healing and shield skill adjustment plan."
+  },
+  {
+   "patch": "1.7.32c",
+   "type": "ADJ",
+   "date": "Nov 30, 2022",
+   "summary": "We want Diggie to be more cautious as to when to use his Ultimate."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.6.58",
+   "type": "ADJ",
+   "date": "Feb 21, 2022",
+   "summary": "We're buffing Diggie's sustainability and giving him a new way to enhance his owl alarm bombs."
+  },
+  {
+   "patch": "1.5.78",
+   "type": "ADJ",
+   "date": "May 10, 2021",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.70",
+   "type": "ADJ",
+   "date": "Apr 21, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.50",
+   "type": "ADJ",
+   "date": "Feb 11, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.28",
+   "type": "ADJ",
+   "date": "Nov 19, 2019",
+   "summary": "Skill 2 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/diggie",
+ "updated": "2026-12-19T00:24:05Z"
+}

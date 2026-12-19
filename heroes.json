@@ -1,0 +1,1913 @@
+[
+ {
+  "slug": "aamon",
+  "name": "Aamon",
+  "roles": [
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 48.97,
+  "pickRate": 0.78,
+  "banRate": 3.16,
+  "lane": null,
+  "title": "Duke of Shards",
+  "image": "images/heroes/aamon.webp"
+ },
+ {
+  "slug": "akai",
+  "name": "Akai",
+  "roles": [
+   "Tank"
+  ],
+  "tier": null,
+  "winRate": 50.28,
+  "pickRate": 0.31,
+  "banRate": 0.97,
+  "lane": null,
+  "title": "Panda Warrior",
+  "image": "images/heroes/akai.webp"
+ },
+ {
+  "slug": "aldous",
+  "name": "Aldous",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 52.69,
+  "pickRate": 0.57,
+  "banRate": 0.82,
+  "lane": null,
+  "title": "Soul Contractor",
+  "image": "images/heroes/aldous.webp"
+ },
+ {
+  "slug": "alice",
+  "name": "Alice",
+  "roles": [
+   "Tank",
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 50.29,
+  "pickRate": 0.72,
+  "banRate": 12.39,
+  "lane": null,
+  "title": "Queen of Blood",
+  "image": "images/heroes/alice.webp"
+ },
+ {
+  "slug": "alpha",
+  "name": "Alpha",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 48.4,
+  "pickRate": 1.17,
+  "banRate": 0.74,
+  "lane": null,
+  "title": "Blade of Enmity",
+  "image": "images/heroes/alpha.webp"
+ },
+ {
+  "slug": "alucard",
+  "name": "Alucard",
+  "roles": [
+   "Fighter",
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 49.55,
+  "pickRate": 0.4,
+  "banRate": 0.27,
+  "lane": null,
+  "title": "Demon Hunter",
+  "image": "images/heroes/alucard.webp"
+ },
+ {
+  "slug": "angela",
+  "name": "Angela",
+  "roles": [
+   "Support"
+  ],
+  "tier": null,
+  "winRate": 50.02,
+  "pickRate": 1.77,
+  "banRate": 12.67,
+  "lane": null,
+  "title": "Bunnylove",
+  "image": "images/heroes/angela.webp"
+ },
+ {
+  "slug": "argus",
+  "name": "Argus",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 57.09,
+  "pickRate": 0.64,
+  "banRate": 1.42,
+  "lane": null,
+  "title": "Dark Angel",
+  "image": "images/heroes/argus.webp"
+ },
+ {
+  "slug": "arlott",
+  "name": "Arlott",
+  "roles": [
+   "Fighter",
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 47.63,
+  "pickRate": 0.55,
+  "banRate": 1.02,
+  "lane": null,
+  "title": "Lone Lancer",
+  "image": "images/heroes/arlott.webp"
+ },
+ {
+  "slug": "atlas",
+  "name": "Atlas",
+  "roles": [
+   "Tank"
+  ],
+  "tier": null,
+  "winRate": 50.53,
+  "pickRate": 0.68,
+  "banRate": 5.3,
+  "lane": null,
+  "title": "Ocean Gladiator",
+  "image": "images/heroes/atlas.webp"
+ },
+ {
+  "slug": "aulus",
+  "name": "Aulus",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 53.46,
+  "pickRate": 0.4,
+  "banRate": 4.3,
+  "lane": null,
+  "title": "Warrior of Ferocity",
+  "image": "images/heroes/aulus.webp"
+ },
+ {
+  "slug": "aurora",
+  "name": "Aurora",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 48.91,
+  "pickRate": 0.73,
+  "banRate": 0.45,
+  "lane": null,
+  "title": "Maiden of the Glacier",
+  "image": "images/heroes/aurora.webp"
+ },
+ {
+  "slug": "badang",
+  "name": "Badang",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 50.09,
+  "pickRate": 1.31,
+  "banRate": 3.93,
+  "lane": null,
+  "title": "Tribal Warrior",
+  "image": "images/heroes/badang.webp"
+ },
+ {
+  "slug": "balmond",
+  "name": "Balmond",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 46.09,
+  "pickRate": 0.58,
+  "banRate": 0.4,
+  "lane": null,
+  "title": "Bloody Beast",
+  "image": "images/heroes/balmond.webp"
+ },
+ {
+  "slug": "bane",
+  "name": "Bane",
+  "roles": [
+   "Fighter",
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 52.2,
+  "pickRate": 0.41,
+  "banRate": 0.36,
+  "lane": null,
+  "title": "Frozen King",
+  "image": "images/heroes/bane.webp"
+ },
+ {
+  "slug": "barats",
+  "name": "Barats",
+  "roles": [
+   "Tank",
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 51.78,
+  "pickRate": 0.48,
+  "banRate": 1.56,
+  "lane": null,
+  "title": "Dino Rider",
+  "image": "images/heroes/barats.webp"
+ },
+ {
+  "slug": "baxia",
+  "name": "Baxia",
+  "roles": [
+   "Tank"
+  ],
+  "tier": null,
+  "winRate": 45.87,
+  "pickRate": 0.05,
+  "banRate": 0.1,
+  "lane": null,
+  "title": "Mystic Tortoise",
+  "image": "images/heroes/baxia.webp"
+ },
+ {
+  "slug": "beatrix",
+  "name": "Beatrix",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 50.17,
+  "pickRate": 0.68,
+  "banRate": 0.47,
+  "lane": null,
+  "title": "Dawnbreak Soldier",
+  "image": "images/heroes/beatrix.webp"
+ },
+ {
+  "slug": "belerick",
+  "name": "Belerick",
+  "roles": [
+   "Tank"
+  ],
+  "tier": null,
+  "winRate": 52.25,
+  "pickRate": 1.57,
+  "banRate": 52.28,
+  "lane": null,
+  "title": "Guard of Nature",
+  "image": "images/heroes/belerick.webp"
+ },
+ {
+  "slug": "benedetta",
+  "name": "Benedetta",
+  "roles": [
+   "Assassin",
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 51.79,
+  "pickRate": 0.44,
+  "banRate": 0.45,
+  "lane": null,
+  "title": "Shadow Ranger",
+  "image": "images/heroes/benedetta.webp"
+ },
+ {
+  "slug": "brody",
+  "name": "Brody",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 50.44,
+  "pickRate": 0.76,
+  "banRate": 1.15,
+  "lane": null,
+  "title": "The Lone Star",
+  "image": "images/heroes/brody.webp"
+ },
+ {
+  "slug": "bruno",
+  "name": "Bruno",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 54.91,
+  "pickRate": 0.91,
+  "banRate": 1.07,
+  "lane": null,
+  "title": "The Protector",
+  "image": "images/heroes/bruno.webp"
+ },
+ {
+  "slug": "carmilla",
+  "name": "Carmilla",
+  "roles": [
+   "Support",
+   "Tank"
+  ],
+  "tier": null,
+  "winRate": 52.91,
+  "pickRate": 1.27,
+  "banRate": 21.82,
+  "lane": null,
+  "title": "Shadow of Twilight",
+  "image": "images/heroes/carmilla.webp"
+ },
+ {
+  "slug": "cecilion",
+  "name": "Cecilion",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 50.46,
+  "pickRate": 0.65,
+  "banRate": 0.21,
+  "lane": null,
+  "title": "Embrace of Night",
+  "image": "images/heroes/cecilion.webp"
+ },
+ {
+  "slug": "change",
+  "name": "Chang'e",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 47.95,
+  "pickRate": 0.54,
+  "banRate": 0.29,
+  "lane": null,
+  "title": "Moon Palace Immortal",
+  "image": "images/heroes/change.webp"
+ },
+ {
+  "slug": "chip",
+  "name": "Chip",
+  "roles": [
+   "Support",
+   "Tank"
+  ],
+  "tier": null,
+  "winRate": 47.99,
+  "pickRate": 0.04,
+  "banRate": 0.24,
+  "lane": null,
+  "title": "Phase Technician",
+  "image": "images/heroes/chip.webp"
+ },
+ {
+  "slug": "chou",
+  "name": "Chou",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 44.62,
+  "pickRate": 1.08,
+  "banRate": 2.94,
+  "lane": null,
+  "title": "Kung Fu Boy",
+  "image": "images/heroes/chou.webp"
+ },
+ {
+  "slug": "cici",
+  "name": "Cici",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 48.6,
+  "pickRate": 0.52,
+  "banRate": 1.15,
+  "lane": null,
+  "title": "Buoyant Performer",
+  "image": "images/heroes/cici.webp"
+ },
+ {
+  "slug": "claude",
+  "name": "Claude",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 48.39,
+  "pickRate": 0.75,
+  "banRate": 0.23,
+  "lane": null,
+  "title": "Master Thief",
+  "image": "images/heroes/claude.webp"
+ },
+ {
+  "slug": "clint",
+  "name": "Clint",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 49.83,
+  "pickRate": 0.71,
+  "banRate": 0.66,
+  "lane": null,
+  "title": "West Justice",
+  "image": "images/heroes/clint.webp"
+ },
+ {
+  "slug": "cyclops",
+  "name": "Cyclops",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 51.88,
+  "pickRate": 0.75,
+  "banRate": 0.65,
+  "lane": null,
+  "title": "Starsoul Magician",
+  "image": "images/heroes/cyclops.webp"
+ },
+ {
+  "slug": "diggie",
+  "name": "Diggie",
+  "roles": [
+   "Support"
+  ],
+  "tier": null,
+  "winRate": 55.3,
+  "pickRate": 0.21,
+  "banRate": 4.33,
+  "lane": null,
+  "title": "Timekeeper",
+  "image": "images/heroes/diggie.webp"
+ },
+ {
+  "slug": "dori",
+  "name": "Dori",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 43.4,
+  "pickRate": 0.18,
+  "banRate": 4.41,
+  "lane": null,
+  "title": "Shepherd of Smiles",
+  "image": "images/heroes/dori.webp"
+ },
+ {
+  "slug": "dyrroth",
+  "name": "Dyrroth",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 49.15,
+  "pickRate": 1.62,
+  "banRate": 1.72,
+  "lane": null,
+  "title": "Prince of the Abyss",
+  "image": "images/heroes/dyrroth.webp"
+ },
+ {
+  "slug": "edith",
+  "name": "Edith",
+  "roles": [
+   "Tank",
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 53.09,
+  "pickRate": 0.24,
+  "banRate": 0.12,
+  "lane": null,
+  "title": "Ancient Guard",
+  "image": "images/heroes/edith.webp"
+ },
+ {
+  "slug": "esmeralda",
+  "name": "Esmeralda",
+  "roles": [
+   "Tank",
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 47.44,
+  "pickRate": 0.78,
+  "banRate": 2.18,
+  "lane": null,
+  "title": "Astrologer",
+  "image": "images/heroes/esmeralda.webp"
+ },
+ {
+  "slug": "estes",
+  "name": "Estes",
+  "roles": [
+   "Support"
+  ],
+  "tier": null,
+  "winRate": 52.49,
+  "pickRate": 0.58,
+  "banRate": 45.55,
+  "lane": null,
+  "title": "Moon Elf King",
+  "image": "images/heroes/estes.webp"
+ },
+ {
+  "slug": "eudora",
+  "name": "Eudora",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 50.56,
+  "pickRate": 1.7,
+  "banRate": 33.24,
+  "lane": null,
+  "title": "Lightning Weaver",
+  "image": "images/heroes/eudora.webp"
+ },
+ {
+  "slug": "fanny",
+  "name": "Fanny",
+  "roles": [
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 42.58,
+  "pickRate": 0.67,
+  "banRate": 2.1,
+  "lane": null,
+  "title": "Blade Dancer",
+  "image": "images/heroes/fanny.webp"
+ },
+ {
+  "slug": "faramis",
+  "name": "Faramis",
+  "roles": [
+   "Support",
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 49.8,
+  "pickRate": 0.08,
+  "banRate": 0.32,
+  "lane": null,
+  "title": "Soul Binder",
+  "image": "images/heroes/faramis.webp"
+ },
+ {
+  "slug": "floryn",
+  "name": "Floryn",
+  "roles": [
+   "Support"
+  ],
+  "tier": null,
+  "winRate": 54.81,
+  "pickRate": 1.02,
+  "banRate": 14.66,
+  "lane": null,
+  "title": "Budding Hope",
+  "image": "images/heroes/floryn.webp"
+ },
+ {
+  "slug": "franco",
+  "name": "Franco",
+  "roles": [
+   "Tank"
+  ],
+  "tier": null,
+  "winRate": 43.27,
+  "pickRate": 1.18,
+  "banRate": 3.74,
+  "lane": null,
+  "title": "Frozen Warrior",
+  "image": "images/heroes/franco.webp"
+ },
+ {
+  "slug": "fredrinn",
+  "name": "Fredrinn",
+  "roles": [
+   "Tank",
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 51.68,
+  "pickRate": 0.53,
+  "banRate": 1.69,
+  "lane": null,
+  "title": "Rogue Appraiser",
+  "image": "images/heroes/fredrinn.webp"
+ },
+ {
+  "slug": "freya",
+  "name": "Freya",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 51.5,
+  "pickRate": 1.23,
+  "banRate": 15.31,
+  "lane": null,
+  "title": "Valkyrie",
+  "image": "images/heroes/freya.webp"
+ },
+ {
+  "slug": "gatotkaca",
+  "name": "Gatotkaca",
+  "roles": [
+   "Tank",
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 45.17,
+  "pickRate": 0.52,
+  "banRate": 0.31,
+  "lane": null,
+  "title": "Mighty Legend",
+  "image": "images/heroes/gatotkaca.webp"
+ },
+ {
+  "slug": "gloo",
+  "name": "Gloo",
+  "roles": [
+   "Tank"
+  ],
+  "tier": null,
+  "winRate": 52.06,
+  "pickRate": 0.62,
+  "banRate": 30.48,
+  "lane": null,
+  "title": "Swamp Spirits",
+  "image": "images/heroes/gloo.webp"
+ },
+ {
+  "slug": "gord",
+  "name": "Gord",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 52.09,
+  "pickRate": 0.54,
+  "banRate": 0.56,
+  "lane": null,
+  "title": "Professor of the Mystics",
+  "image": "images/heroes/gord.webp"
+ },
+ {
+  "slug": "granger",
+  "name": "Granger",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 43.53,
+  "pickRate": 1.41,
+  "banRate": 2.02,
+  "lane": null,
+  "title": "Death Chanter",
+  "image": "images/heroes/granger.webp"
+ },
+ {
+  "slug": "grock",
+  "name": "Grock",
+  "roles": [
+   "Tank",
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 46.7,
+  "pickRate": 0.34,
+  "banRate": 0.71,
+  "lane": null,
+  "title": "Fortress Titan",
+  "image": "images/heroes/grock.webp"
+ },
+ {
+  "slug": "guinevere",
+  "name": "Guinevere",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 51.94,
+  "pickRate": 1.11,
+  "banRate": 2.2,
+  "lane": null,
+  "title": "Ms. Violet",
+  "image": "images/heroes/guinevere.webp"
+ },
+ {
+  "slug": "gusion",
+  "name": "Gusion",
+  "roles": [
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 48.44,
+  "pickRate": 1.27,
+  "banRate": 3.03,
+  "lane": null,
+  "title": "Holy Blade",
+  "image": "images/heroes/gusion.webp"
+ },
+ {
+  "slug": "hanabi",
+  "name": "Hanabi",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 52.71,
+  "pickRate": 2.41,
+  "banRate": 3.88,
+  "lane": null,
+  "title": "Scarlet Flower",
+  "image": "images/heroes/hanabi.webp"
+ },
+ {
+  "slug": "hanzo",
+  "name": "Hanzo",
+  "roles": [
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 49.57,
+  "pickRate": 0.35,
+  "banRate": 3.72,
+  "lane": null,
+  "title": "Akuma Ninja",
+  "image": "images/heroes/hanzo.webp"
+ },
+ {
+  "slug": "harith",
+  "name": "Harith",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 48.15,
+  "pickRate": 0.17,
+  "banRate": 0.07,
+  "lane": null,
+  "title": "Time Traveler",
+  "image": "images/heroes/harith.webp"
+ },
+ {
+  "slug": "harley",
+  "name": "Harley",
+  "roles": [
+   "Assassin",
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 47.75,
+  "pickRate": 0.77,
+  "banRate": 2.57,
+  "lane": null,
+  "title": "Mage Genius",
+  "image": "images/heroes/harley.webp"
+ },
+ {
+  "slug": "hayabusa",
+  "name": "Hayabusa",
+  "roles": [
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 47.92,
+  "pickRate": 0.74,
+  "banRate": 1.39,
+  "lane": null,
+  "title": "Crimson Shadow",
+  "image": "images/heroes/hayabusa.webp"
+ },
+ {
+  "slug": "helcurt",
+  "name": "Helcurt",
+  "roles": [
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 47.25,
+  "pickRate": 0.66,
+  "banRate": 4.57,
+  "lane": null,
+  "title": "Shadowbringer",
+  "image": "images/heroes/helcurt.webp"
+ },
+ {
+  "slug": "hilda",
+  "name": "Hilda",
+  "roles": [
+   "Fighter",
+   "Tank"
+  ],
+  "tier": null,
+  "winRate": 50.86,
+  "pickRate": 0.57,
+  "banRate": 15.45,
+  "lane": null,
+  "title": "Power of Megalith",
+  "image": "images/heroes/hilda.webp"
+ },
+ {
+  "slug": "hirara",
+  "name": "Hirara",
+  "roles": [
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 51.09,
+  "pickRate": 0.68,
+  "banRate": 64.59,
+  "lane": null,
+  "title": "Fallen Scarlet",
+  "image": "images/heroes/hirara.webp"
+ },
+ {
+  "slug": "hylos",
+  "name": "Hylos",
+  "roles": [
+   "Tank"
+  ],
+  "tier": null,
+  "winRate": 49.05,
+  "pickRate": 0.24,
+  "banRate": 0.21,
+  "lane": null,
+  "title": "Grand Warden",
+  "image": "images/heroes/hylos.webp"
+ },
+ {
+  "slug": "irithel",
+  "name": "Irithel",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 53.26,
+  "pickRate": 0.44,
+  "banRate": 0.29,
+  "lane": null,
+  "title": "Jungle Heart",
+  "image": "images/heroes/irithel.webp"
+ },
+ {
+  "slug": "ixia",
+  "name": "Ixia",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 49.89,
+  "pickRate": 0.83,
+  "banRate": 0.95,
+  "lane": null,
+  "title": "Arclight Outlaw",
+  "image": "images/heroes/ixia.webp"
+ },
+ {
+  "slug": "jawhead",
+  "name": "Jawhead",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 48.03,
+  "pickRate": 0.38,
+  "banRate": 0.42,
+  "lane": null,
+  "title": "Steel Sweetheart",
+  "image": "images/heroes/jawhead.webp"
+ },
+ {
+  "slug": "johnson",
+  "name": "Johnson",
+  "roles": [
+   "Tank",
+   "Support"
+  ],
+  "tier": null,
+  "winRate": 49.41,
+  "pickRate": 0.77,
+  "banRate": 2.03,
+  "lane": null,
+  "title": "Wild Engine",
+  "image": "images/heroes/johnson.webp"
+ },
+ {
+  "slug": "joy",
+  "name": "Joy",
+  "roles": [
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 50.04,
+  "pickRate": 0.28,
+  "banRate": 0.74,
+  "lane": null,
+  "title": "Pirate Fairy",
+  "image": "images/heroes/joy.webp"
+ },
+ {
+  "slug": "julian",
+  "name": "Julian",
+  "roles": [
+   "Assassin",
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 49.47,
+  "pickRate": 0.68,
+  "banRate": 0.76,
+  "lane": null,
+  "title": "Scarlet Raven",
+  "image": "images/heroes/julian.webp"
+ },
+ {
+  "slug": "kadita",
+  "name": "Kadita",
+  "roles": [
+   "Mage",
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 50.79,
+  "pickRate": 0.8,
+  "banRate": 2.48,
+  "lane": null,
+  "title": "Ocean Goddess",
+  "image": "images/heroes/kadita.webp"
+ },
+ {
+  "slug": "kagura",
+  "name": "Kagura",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 51.08,
+  "pickRate": 0.73,
+  "banRate": 1.33,
+  "lane": null,
+  "title": "Onmyouji Master",
+  "image": "images/heroes/kagura.webp"
+ },
+ {
+  "slug": "kaja",
+  "name": "Kaja",
+  "roles": [
+   "Support"
+  ],
+  "tier": null,
+  "winRate": 50.04,
+  "pickRate": 0.6,
+  "banRate": 15.29,
+  "lane": null,
+  "title": "Nazar King",
+  "image": "images/heroes/kaja.webp"
+ },
+ {
+  "slug": "kalea",
+  "name": "Kalea",
+  "roles": [
+   "Support",
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 51.78,
+  "pickRate": 0.65,
+  "banRate": 8.46,
+  "lane": null,
+  "title": "Surging Wave",
+  "image": "images/heroes/kalea.webp"
+ },
+ {
+  "slug": "karina",
+  "name": "Karina",
+  "roles": [
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 49.38,
+  "pickRate": 1.02,
+  "banRate": 9.59,
+  "lane": null,
+  "title": "Shadow Blade",
+  "image": "images/heroes/karina.webp"
+ },
+ {
+  "slug": "karrie",
+  "name": "Karrie",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 49.41,
+  "pickRate": 0.6,
+  "banRate": 0.98,
+  "lane": null,
+  "title": "Lost Star",
+  "image": "images/heroes/karrie.webp"
+ },
+ {
+  "slug": "khaleed",
+  "name": "Khaleed",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 50.66,
+  "pickRate": 0.12,
+  "banRate": 0.1,
+  "lane": null,
+  "title": "Desert Scimitar",
+  "image": "images/heroes/khaleed.webp"
+ },
+ {
+  "slug": "khufra",
+  "name": "Khufra",
+  "roles": [
+   "Tank"
+  ],
+  "tier": null,
+  "winRate": 55.83,
+  "pickRate": 0.41,
+  "banRate": 3.21,
+  "lane": null,
+  "title": "Desert Tyrant",
+  "image": "images/heroes/khufra.webp"
+ },
+ {
+  "slug": "kimmy",
+  "name": "Kimmy",
+  "roles": [
+   "Marksman",
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 47.79,
+  "pickRate": 0.69,
+  "banRate": 0.54,
+  "lane": null,
+  "title": "Hoverjet Outrider",
+  "image": "images/heroes/kimmy.webp"
+ },
+ {
+  "slug": "lancelot",
+  "name": "Lancelot",
+  "roles": [
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 44.31,
+  "pickRate": 0.59,
+  "banRate": 0.66,
+  "lane": null,
+  "title": "Blade of Roses",
+  "image": "images/heroes/lancelot.webp"
+ },
+ {
+  "slug": "lapu-lapu",
+  "name": "Lapu-Lapu",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 48.74,
+  "pickRate": 0.38,
+  "banRate": 0.32,
+  "lane": null,
+  "title": "Courageous Blade",
+  "image": "images/heroes/lapu-lapu.webp"
+ },
+ {
+  "slug": "layla",
+  "name": "Layla",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 49.0,
+  "pickRate": 1.39,
+  "banRate": 1.48,
+  "lane": null,
+  "title": "Energy Gunner",
+  "image": "images/heroes/layla.webp"
+ },
+ {
+  "slug": "leomord",
+  "name": "Leomord",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 50.24,
+  "pickRate": 0.21,
+  "banRate": 0.55,
+  "lane": null,
+  "title": "Sworn Sword",
+  "image": "images/heroes/leomord.webp"
+ },
+ {
+  "slug": "lesley",
+  "name": "Lesley",
+  "roles": [
+   "Marksman",
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 48.17,
+  "pickRate": 2.15,
+  "banRate": 10.8,
+  "lane": null,
+  "title": "Deadly Sniper",
+  "image": "images/heroes/lesley.webp"
+ },
+ {
+  "slug": "ling",
+  "name": "Ling",
+  "roles": [
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 52.17,
+  "pickRate": 0.71,
+  "banRate": 0.71,
+  "lane": null,
+  "title": "Cyan Finch",
+  "image": "images/heroes/ling.webp"
+ },
+ {
+  "slug": "lolita",
+  "name": "Lolita",
+  "roles": [
+   "Support",
+   "Tank"
+  ],
+  "tier": null,
+  "winRate": 54.67,
+  "pickRate": 0.07,
+  "banRate": 0.2,
+  "lane": null,
+  "title": "Steel Elf",
+  "image": "images/heroes/lolita.webp"
+ },
+ {
+  "slug": "lukas",
+  "name": "Lukas",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 51.71,
+  "pickRate": 0.64,
+  "banRate": 11.27,
+  "lane": null,
+  "title": "Beast of Light",
+  "image": "images/heroes/lukas.webp"
+ },
+ {
+  "slug": "lunox",
+  "name": "Lunox",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 52.23,
+  "pickRate": 0.64,
+  "banRate": 1.8,
+  "lane": null,
+  "title": "Twilight Goddess",
+  "image": "images/heroes/lunox.webp"
+ },
+ {
+  "slug": "luo-yi",
+  "name": "Luo Yi",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 46.61,
+  "pickRate": 0.14,
+  "banRate": 0.07,
+  "lane": null,
+  "title": "Yin-yang Geomancer",
+  "image": "images/heroes/luo-yi.webp"
+ },
+ {
+  "slug": "lylia",
+  "name": "Lylia",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 48.81,
+  "pickRate": 0.53,
+  "banRate": 0.45,
+  "lane": null,
+  "title": "Little Witch",
+  "image": "images/heroes/lylia.webp"
+ },
+ {
+  "slug": "marcel",
+  "name": "Marcel",
+  "roles": [
+   "Support"
+  ],
+  "tier": null,
+  "winRate": 57.47,
+  "pickRate": 0.27,
+  "banRate": 42.66,
+  "lane": null,
+  "title": "Split-Soul Artist",
+  "image": "images/heroes/marcel.webp"
+ },
+ {
+  "slug": "martis",
+  "name": "Martis",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 47.26,
+  "pickRate": 0.54,
+  "banRate": 0.41,
+  "lane": null,
+  "title": "Ashura King",
+  "image": "images/heroes/martis.webp"
+ },
+ {
+  "slug": "masha",
+  "name": "Masha",
+  "roles": [
+   "Fighter",
+   "Tank"
+  ],
+  "tier": null,
+  "winRate": 58.43,
+  "pickRate": 0.41,
+  "banRate": 33.0,
+  "lane": null,
+  "title": "Wild-oats Fist",
+  "image": "images/heroes/masha.webp"
+ },
+ {
+  "slug": "mathilda",
+  "name": "Mathilda",
+  "roles": [
+   "Support",
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 45.61,
+  "pickRate": 0.23,
+  "banRate": 0.91,
+  "lane": null,
+  "title": "Swift Plume",
+  "image": "images/heroes/mathilda.webp"
+ },
+ {
+  "slug": "melissa",
+  "name": "Melissa",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 51.85,
+  "pickRate": 0.43,
+  "banRate": 0.83,
+  "lane": null,
+  "title": "Cursed Needle",
+  "image": "images/heroes/melissa.webp"
+ },
+ {
+  "slug": "minotaur",
+  "name": "Minotaur",
+  "roles": [
+   "Tank",
+   "Support"
+  ],
+  "tier": null,
+  "winRate": 54.53,
+  "pickRate": 0.9,
+  "banRate": 8.58,
+  "lane": null,
+  "title": "Son of Minos",
+  "image": "images/heroes/minotaur.webp"
+ },
+ {
+  "slug": "minsitthar",
+  "name": "Minsitthar",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 52.89,
+  "pickRate": 0.59,
+  "banRate": 2.96,
+  "lane": null,
+  "title": "Courageous Warrior",
+  "image": "images/heroes/minsitthar.webp"
+ },
+ {
+  "slug": "miya",
+  "name": "Miya",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 49.3,
+  "pickRate": 2.06,
+  "banRate": 3.35,
+  "lane": null,
+  "title": "Moonlight Archer",
+  "image": "images/heroes/miya.webp"
+ },
+ {
+  "slug": "moskov",
+  "name": "Moskov",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 50.04,
+  "pickRate": 0.87,
+  "banRate": 0.27,
+  "lane": null,
+  "title": "Spear of Quiescence",
+  "image": "images/heroes/moskov.webp"
+ },
+ {
+  "slug": "nana",
+  "name": "Nana",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 47.03,
+  "pickRate": 1.47,
+  "banRate": 3.18,
+  "lane": null,
+  "title": "Feline Wizard",
+  "image": "images/heroes/nana.webp"
+ },
+ {
+  "slug": "natalia",
+  "name": "Natalia",
+  "roles": [
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 50.46,
+  "pickRate": 0.32,
+  "banRate": 2.22,
+  "lane": null,
+  "title": "Bright Claw",
+  "image": "images/heroes/natalia.webp"
+ },
+ {
+  "slug": "natan",
+  "name": "Natan",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 52.65,
+  "pickRate": 0.4,
+  "banRate": 0.22,
+  "lane": null,
+  "title": "Spacetime Walker",
+  "image": "images/heroes/natan.webp"
+ },
+ {
+  "slug": "nolan",
+  "name": "Nolan",
+  "roles": [
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 49.58,
+  "pickRate": 1.7,
+  "banRate": 36.5,
+  "lane": null,
+  "title": "Cosmic Wayfinder",
+  "image": "images/heroes/nolan.webp"
+ },
+ {
+  "slug": "novaria",
+  "name": "Novaria",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 48.47,
+  "pickRate": 1.19,
+  "banRate": 3.55,
+  "lane": null,
+  "title": "Star Rebel",
+  "image": "images/heroes/novaria.webp"
+ },
+ {
+  "slug": "obsidia",
+  "name": "Obsidia",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 52.63,
+  "pickRate": 1.94,
+  "banRate": 53.71,
+  "lane": null,
+  "title": "Sovereign of Dark's End",
+  "image": "images/heroes/obsidia.webp"
+ },
+ {
+  "slug": "odette",
+  "name": "Odette",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 49.76,
+  "pickRate": 0.54,
+  "banRate": 0.26,
+  "lane": null,
+  "title": "Swan Princess",
+  "image": "images/heroes/odette.webp"
+ },
+ {
+  "slug": "paquito",
+  "name": "Paquito",
+  "roles": [
+   "Fighter",
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 49.89,
+  "pickRate": 1.06,
+  "banRate": 7.42,
+  "lane": null,
+  "title": "The Heavenly Fist",
+  "image": "images/heroes/paquito.webp"
+ },
+ {
+  "slug": "pharsa",
+  "name": "Pharsa",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 47.01,
+  "pickRate": 0.27,
+  "banRate": 0.17,
+  "lane": null,
+  "title": "Wings of Vengeance",
+  "image": "images/heroes/pharsa.webp"
+ },
+ {
+  "slug": "phoveus",
+  "name": "Phoveus",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 49.3,
+  "pickRate": 0.27,
+  "banRate": 1.13,
+  "lane": null,
+  "title": "Chains of Sin",
+  "image": "images/heroes/phoveus.webp"
+ },
+ {
+  "slug": "popol-and-kupa",
+  "name": "Popol and Kupa",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 52.18,
+  "pickRate": 0.35,
+  "banRate": 0.52,
+  "lane": null,
+  "title": "Icefield Companions",
+  "image": "images/heroes/popol-and-kupa.webp"
+ },
+ {
+  "slug": "rafaela",
+  "name": "Rafaela",
+  "roles": [
+   "Support"
+  ],
+  "tier": null,
+  "winRate": 54.11,
+  "pickRate": 0.66,
+  "banRate": 6.78,
+  "lane": null,
+  "title": "Wings of Holiness",
+  "image": "images/heroes/rafaela.webp"
+ },
+ {
+  "slug": "roger",
+  "name": "Roger",
+  "roles": [
+   "Fighter",
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 48.42,
+  "pickRate": 0.22,
+  "banRate": 0.09,
+  "lane": null,
+  "title": "Dire Wolf Hunter",
+  "image": "images/heroes/roger.webp"
+ },
+ {
+  "slug": "ruby",
+  "name": "Ruby",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 49.65,
+  "pickRate": 0.34,
+  "banRate": 0.41,
+  "lane": null,
+  "title": "Little Red Hood",
+  "image": "images/heroes/ruby.webp"
+ },
+ {
+  "slug": "saber",
+  "name": "Saber",
+  "roles": [
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 51.17,
+  "pickRate": 1.14,
+  "banRate": 28.66,
+  "lane": null,
+  "title": "Wandering Sword",
+  "image": "images/heroes/saber.webp"
+ },
+ {
+  "slug": "selena",
+  "name": "Selena",
+  "roles": [
+   "Assassin",
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 48.75,
+  "pickRate": 1.13,
+  "banRate": 2.79,
+  "lane": null,
+  "title": "Abyssal Witch",
+  "image": "images/heroes/selena.webp"
+ },
+ {
+  "slug": "silvanna",
+  "name": "Silvanna",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 51.8,
+  "pickRate": 0.98,
+  "banRate": 2.32,
+  "lane": null,
+  "title": "Imperial Knightess",
+  "image": "images/heroes/silvanna.webp"
+ },
+ {
+  "slug": "sora",
+  "name": "Sora",
+  "roles": [
+   "Fighter",
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 49.74,
+  "pickRate": 0.72,
+  "banRate": 4.94,
+  "lane": null,
+  "title": "Shifting Cloud",
+  "image": "images/heroes/sora.webp"
+ },
+ {
+  "slug": "sun",
+  "name": "Sun",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 53.22,
+  "pickRate": 1.65,
+  "banRate": 50.99,
+  "lane": null,
+  "title": "Monkey King",
+  "image": "images/heroes/sun.webp"
+ },
+ {
+  "slug": "suyou",
+  "name": "Suyou",
+  "roles": [
+   "Assassin",
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 49.68,
+  "pickRate": 1.77,
+  "banRate": 3.76,
+  "lane": null,
+  "title": "Mask of the Immortal",
+  "image": "images/heroes/suyou.webp"
+ },
+ {
+  "slug": "terizla",
+  "name": "Terizla",
+  "roles": [
+   "Fighter",
+   "Tank"
+  ],
+  "tier": null,
+  "winRate": 50.99,
+  "pickRate": 0.32,
+  "banRate": 0.18,
+  "lane": null,
+  "title": "Executioner",
+  "image": "images/heroes/terizla.webp"
+ },
+ {
+  "slug": "thamuz",
+  "name": "Thamuz",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 48.78,
+  "pickRate": 0.88,
+  "banRate": 1.79,
+  "lane": null,
+  "title": "Lord Lava",
+  "image": "images/heroes/thamuz.webp"
+ },
+ {
+  "slug": "tigreal",
+  "name": "Tigreal",
+  "roles": [
+   "Tank"
+  ],
+  "tier": null,
+  "winRate": 45.54,
+  "pickRate": 2.01,
+  "banRate": 8.04,
+  "lane": null,
+  "title": "Warrior of Dawn",
+  "image": "images/heroes/tigreal.webp"
+ },
+ {
+  "slug": "uranus",
+  "name": "Uranus",
+  "roles": [
+   "Tank"
+  ],
+  "tier": null,
+  "winRate": 50.27,
+  "pickRate": 0.27,
+  "banRate": 0.33,
+  "lane": null,
+  "title": "Aesthereal Defender",
+  "image": "images/heroes/uranus.webp"
+ },
+ {
+  "slug": "vale",
+  "name": "Vale",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 50.01,
+  "pickRate": 0.47,
+  "banRate": 0.2,
+  "lane": null,
+  "title": "Windtalker",
+  "image": "images/heroes/vale.webp"
+ },
+ {
+  "slug": "valentina",
+  "name": "Valentina",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 43.85,
+  "pickRate": 0.14,
+  "banRate": 0.09,
+  "lane": null,
+  "title": "Prophetess of the Night",
+  "image": "images/heroes/valentina.webp"
+ },
+ {
+  "slug": "valir",
+  "name": "Valir",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 53.49,
+  "pickRate": 1.28,
+  "banRate": 6.09,
+  "lane": null,
+  "title": "Son of Flames",
+  "image": "images/heroes/valir.webp"
+ },
+ {
+  "slug": "vexana",
+  "name": "Vexana",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 49.15,
+  "pickRate": 1.29,
+  "banRate": 1.0,
+  "lane": null,
+  "title": "Shimmer of Hope",
+  "image": "images/heroes/vexana.webp"
+ },
+ {
+  "slug": "wanwan",
+  "name": "Wanwan",
+  "roles": [
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 48.13,
+  "pickRate": 0.21,
+  "banRate": 0.26,
+  "lane": null,
+  "title": "Agile Tiger",
+  "image": "images/heroes/wanwan.webp"
+ },
+ {
+  "slug": "x-borg",
+  "name": "X.Borg",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 49.87,
+  "pickRate": 0.52,
+  "banRate": 1.86,
+  "lane": null,
+  "title": "Firaga Armor",
+  "image": "images/heroes/x-borg.webp"
+ },
+ {
+  "slug": "xavier",
+  "name": "Xavier",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 52.28,
+  "pickRate": 1.85,
+  "banRate": 2.27,
+  "lane": null,
+  "title": "Defier of Light",
+  "image": "images/heroes/xavier.webp"
+ },
+ {
+  "slug": "yi-sun-shin",
+  "name": "Yi Sun-shin",
+  "roles": [
+   "Assassin",
+   "Marksman"
+  ],
+  "tier": null,
+  "winRate": 49.04,
+  "pickRate": 0.97,
+  "banRate": 1.7,
+  "lane": null,
+  "title": "Paenlong Legend",
+  "image": "images/heroes/yi-sun-shin.webp"
+ },
+ {
+  "slug": "yin",
+  "name": "Yin",
+  "roles": [
+   "Fighter",
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 49.34,
+  "pickRate": 0.58,
+  "banRate": 1.83,
+  "lane": null,
+  "title": "Martial Genius",
+  "image": "images/heroes/yin.webp"
+ },
+ {
+  "slug": "yu-zhong",
+  "name": "Yu Zhong",
+  "roles": [
+   "Fighter"
+  ],
+  "tier": null,
+  "winRate": 49.09,
+  "pickRate": 0.7,
+  "banRate": 0.9,
+  "lane": null,
+  "title": "Black Dragon",
+  "image": "images/heroes/yu-zhong.webp"
+ },
+ {
+  "slug": "yve",
+  "name": "Yve",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 51.05,
+  "pickRate": 0.05,
+  "banRate": 0.04,
+  "lane": null,
+  "title": "Astrowarden",
+  "image": "images/heroes/yve.webp"
+ },
+ {
+  "slug": "zetian",
+  "name": "Zetian",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 51.01,
+  "pickRate": 1.5,
+  "banRate": 4.28,
+  "lane": null,
+  "title": "Celestial Empress",
+  "image": "images/heroes/zetian.webp"
+ },
+ {
+  "slug": "zhask",
+  "name": "Zhask",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 52.43,
+  "pickRate": 0.32,
+  "banRate": 0.43,
+  "lane": null,
+  "title": "The King of Swarms",
+  "image": "images/heroes/zhask.webp"
+ },
+ {
+  "slug": "zhuxin",
+  "name": "Zhuxin",
+  "roles": [
+   "Mage"
+  ],
+  "tier": null,
+  "winRate": 50.05,
+  "pickRate": 0.17,
+  "banRate": 0.32,
+  "lane": null,
+  "title": "Beacon of Spirits",
+  "image": "images/heroes/zhuxin.webp"
+ },
+ {
+  "slug": "zilong",
+  "name": "Zilong",
+  "roles": [
+   "Fighter",
+   "Assassin"
+  ],
+  "tier": null,
+  "winRate": 45.91,
+  "pickRate": 0.89,
+  "banRate": 0.68,
+  "lane": null,
+  "title": "Spear of Dragon",
+  "image": "images/heroes/zilong.webp"
+ }
+]

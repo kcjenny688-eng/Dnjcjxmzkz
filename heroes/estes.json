@@ -1,0 +1,213 @@
+{
+ "slug": "estes",
+ "name": "Estes",
+ "title": "Moon Elf King",
+ "roles": [
+  "Support"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 52.49,
+ "pickRate": 0.58,
+ "banRate": 45.55,
+ "overview": "Estes is not a healer. He is a link economy, a five-second tether that keeps one specific teammate alive while the rest of your team plays around an indestructible target. The pick wins when your draft has that target, and loses hard when it does not.",
+ "glance": {
+  "durability": 70,
+  "offense": 10,
+  "control": 20,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/estes.webp",
+  "banner": "images/banners/estes.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_ff4de3b0aabd1d2f6e184db1c831f6a9.png"
+ },
+ "build": {
+  "name": "Roam Favor Purify Default",
+  "cost": 10700,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "flask-of-the-oasis",
+    "name": "Flask of the Oasis",
+    "icon": "images/items/flask-of-the-oasis.webp"
+   },
+   {
+    "slug": "enchanted-talisman",
+    "name": "Enchanted Talisman",
+    "icon": "images/items/enchanted-talisman.webp"
+   },
+   {
+    "slug": "fleeting-time",
+    "name": "Fleeting Time",
+    "icon": "images/items/fleeting-time.webp"
+   },
+   {
+    "slug": "winter-crown",
+    "name": "Winter Crown",
+    "icon": "images/items/winter-crown.webp"
+   },
+   {
+    "slug": "chastise-pauldron",
+    "name": "Chastise Pauldron",
+    "icon": "images/items/chastise-pauldron.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "support",
+   "name": "Emblem Support Emblem",
+   "icon": "images/emblems/support.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "focusing-mark",
+    "name": "Focusing Mark",
+    "icon": "images/talents/focusing-mark.webp"
+   }
+  ],
+  "spell": {
+   "slug": "purify",
+   "name": "Purify",
+   "icon": "images/spells/purify.webp"
+  },
+  "swaps": [
+   {
+    "item": "Antique Cuirass",
+    "over": "Chastise Pauldron",
+    "note": "Use against physical skill burst from assassins or fighters that dive straight onto Estes, rather than attack-speed carriers."
+   },
+   {
+    "item": "Athenas Shield",
+    "over": "Chastise Pauldron",
+    "note": "Use against magic burst that can reach Estes before the first healing cycle finishes."
+   },
+   {
+    "item": "Radiant Armor",
+    "over": "Chastise Pauldron",
+    "note": "Use against repeated magic poke or burn rather than a single mage burst combo."
+   },
+   {
+    "item": "Dominance Ice",
+    "over": "Chastise Pauldron",
+    "note": "Use when enemy sustain keeps fighting through the first healing cycle and Estes can stay within 5 units of them."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "ixia",
+    "name": "Ixia",
+    "delta": 5.4,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "beatrix",
+    "name": "Beatrix",
+    "delta": 5.3,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Across Estes's matchups, Estes is weakest once matches pass 16 minutes. Take the game long with Beatrix."
+   },
+   {
+    "slug": "sora",
+    "name": "Sora",
+    "delta": 4.3,
+    "role": "Fighter/Assassin",
+    "tier": "B",
+    "note": "Sora's durability and kit give them a strong matchup advantage against Estes throughout the game."
+   },
+   {
+    "slug": "nolan",
+    "name": "Nolan",
+    "delta": 3.8,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Across Estes's matchups, Estes is weakest once matches pass 16 minutes. Take the game long with Nolan."
+   },
+   {
+    "slug": "atlas",
+    "name": "Atlas",
+    "delta": 3.0,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Across Estes's matchups, Estes is weakest once matches pass 16 minutes. Take the game long with Atlas."
+   },
+   {
+    "slug": "luo-yi",
+    "name": "Luo Yi",
+    "delta": 2.9,
+    "role": "Mage",
+    "tier": "D",
+    "note": "Across Estes's matchups, Estes is weakest once matches pass 16 minutes. Take the game long with Luo Yi."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Adjusted the hero to align with Roaming hero attribute changes. Also adjusted the hero's early-to-late game power curve and optimized skill mana costs."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "BUFF",
+   "date": "Dec 18, 2025",
+   "summary": "Enhanced Estes's sustained healing and the ability to protect fragile heroes."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "ADJ",
+   "date": "Jun 18, 2025",
+   "summary": "Following adjustments to the equipment with Healing Reduction, the HP Regen of his skill is reduced accordingly. We want to expand Estes' utility beyond healing, so we've added an effect that increases an ally's Hybrid Defense."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Adjusted the Magic Power bonus of his skills as part of the healing and shield skill adjustment plan. Enhanced the durability with Magic Power equipment."
+  },
+  {
+   "patch": "1.5.70",
+   "type": "ADJ",
+   "date": "Apr 12, 2021",
+   "summary": "We increased Estes' early game protective capabilities, and gave him greater fighting capabilities when he's linked with multiple allies."
+  },
+  {
+   "patch": "1.5.38",
+   "type": "ADJ",
+   "date": "Dec 15, 2020",
+   "summary": "Skill 1 New Effect"
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/estes",
+ "updated": "2026-12-19T00:24:13Z"
+}

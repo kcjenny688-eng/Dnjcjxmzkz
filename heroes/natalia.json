@@ -1,0 +1,226 @@
+{
+ "slug": "natalia",
+ "name": "Natalia",
+ "title": "Bright Claw",
+ "roles": [
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 50.46,
+ "pickRate": 0.32,
+ "banRate": 2.22,
+ "overview": "Natalia is not a jungler you draft for raw damage output. She is a pressure system: enemies who ordinarily walk the map alone now need escorts, and carries who stand at the edge of vision start hugging their tower instead. That psychological weight disappears the moment a Franco hook or a Saber spin enters the picture.",
+ "glance": {
+  "durability": 10,
+  "offense": 60,
+  "control": 60,
+  "difficulty": 90
+ },
+ "image": {
+  "portrait": "images/heroes/natalia.webp",
+  "banner": "images/banners/natalia.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_fbb5065b6ff174d1a20ccf5b7f523514.png"
+ },
+ "build": {
+  "name": "Jungle Pickoff Default",
+  "cost": 12270,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "blade-of-the-heptaseas",
+    "name": "Blade of the Heptaseas",
+    "icon": "images/items/blade-of-the-heptaseas.webp"
+   },
+   {
+    "slug": "berserkers-fury",
+    "name": "Berserker's Fury",
+    "icon": "images/items/berserkers-fury.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   },
+   {
+    "slug": "great-dragon-spear",
+    "name": "Great Dragon Spear",
+    "icon": "images/items/great-dragon-spear.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "fatal",
+    "name": "Fatal",
+    "icon": "images/talents/fatal.webp"
+   },
+   {
+    "slug": "master-assassin",
+    "name": "Master Assassin",
+    "icon": "images/talents/master-assassin.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Immortality",
+    "over": "Blade Of Despair",
+    "note": "Use when enemy burst can kill Natalia before she exits, or before a Lord fight where one death loses the objective. The revive gives a second try."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Great Dragon Spear",
+    "note": "Use when healing, shields, or high extra-HP fighters keep the target above kill range. It cuts Shield and HP Regen to 60% for 3s."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Blade Of Despair",
+    "note": "Use against drafts with lethal burst on Natalia. The 2s freeze makes her untargetable and immune to damage, but she cannot move or cast."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "mathilda",
+    "name": "Mathilda",
+    "delta": 5.0,
+    "role": "Support/Assassin",
+    "tier": "D",
+    "note": "Mathilda's protective abilities and vision control make it difficult for Natalia to find isolated targets."
+   },
+   {
+    "slug": "cyclops",
+    "name": "Cyclops",
+    "delta": 4.9,
+    "role": "Mage",
+    "tier": "A",
+    "note": "Across Natalia's matchups, Natalia is weakest in the early game. Apply pressure with Cyclops before Natalia can scale."
+   },
+   {
+    "slug": "karina",
+    "name": "Karina",
+    "delta": 4.6,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Across Natalia's matchups, Natalia is weakest in the early game. Apply pressure with Karina before Natalia can scale."
+   },
+   {
+    "slug": "dori",
+    "name": "Dori",
+    "delta": 4.1,
+    "role": "Mage",
+    "tier": "D",
+    "note": "Across Natalia's matchups, Natalia is weakest in the early game. Apply pressure with Dori before Natalia can scale."
+   },
+   {
+    "slug": "rafaela",
+    "name": "Rafaela",
+    "delta": 3.6,
+    "role": "Support",
+    "tier": "S",
+    "note": "Rafaela's protective abilities and vision control make it difficult for Natalia to find isolated targets."
+   },
+   {
+    "slug": "paquito",
+    "name": "Paquito",
+    "delta": 3.6,
+    "role": "Fighter/Assassin",
+    "tier": "B",
+    "note": "Across Natalia's matchups, Natalia is weakest in the early game. Apply pressure with Paquito before Natalia can scale."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "1.9.64",
+   "type": "BUFF",
+   "date": "Mar 18, 2025",
+   "summary": "After the Dire Hit adjustments, Natalia's effectiveness as a roamer has been affected, while her impact as a jungler in the mid-to-late game remains limited. We aim to improve this by reducing the downtime between Natalia's skills in the mid-to-late game."
+  },
+  {
+   "patch": "1.8.08",
+   "type": "ADJ",
+   "date": "Aug 8, 2023",
+   "summary": "Escaping the enemy's vision is a unique part of Natalia's gameplay. However, the rules surrounding how this works were often difficult to understand, and enemies had a hard time countering it. With this round of adjustments, we're making it easier for Natalia to enter and maintain her Camouflage state for ganking. We're also increasing visibility of this for the enemy, in the hopes that both sides will have a more enjoyable experience. Meanwhile, we're adjusting Natalia's damage calculations to make things easier to understand and more effective."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "We wanted to give other heroes a better chance against her, so we nerfed her ability to silence enemies and enhanced her Basic Attacks."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "Roaming Natalia's been rising in presence across all levels of play. We're slightly reducing her base damage while significantly increasing her jungling abilities."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "Natalia's refined her creep hunting tools."
+  },
+  {
+   "patch": "1.5.88",
+   "type": "ADJ",
+   "date": "Jun 14, 2021",
+   "summary": "Knowing that she must first survive to have another chance at assassination, Natalia has learned survival skills from Tigreal."
+  },
+  {
+   "patch": "1.5.70",
+   "type": "ADJ",
+   "date": "Apr 12, 2021",
+   "summary": "Having taken everyone's suggestions into consideration, we've decided to keep all of Natalia's characteristics intact; however, we've changed how you silence enemies to delay silencing effects. We've also made her mid-to-late game damage dealing and survivability stronger. We hope this all serves to strengthen her overall performance a little, while still leaving room for enemies to deal with her."
+  },
+  {
+   "patch": "1.5.08",
+   "type": "ADJ",
+   "date": "Aug 25, 2020",
+   "summary": "Natalia's enhanced Basic Attack has different damage amount in the early and late game. Its critical damage is also hard to predict. We have balanced her damage in different stages in order to enable her users and opponents to predict her damage more precisely."
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.20",
+   "type": "ADJ",
+   "date": "Oct 15, 2019",
+   "summary": "Passive Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/natalia",
+ "updated": "2026-12-19T00:26:03Z"
+}

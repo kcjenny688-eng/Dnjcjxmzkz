@@ -1,0 +1,244 @@
+{
+ "slug": "angela",
+ "name": "Angela",
+ "title": "Bunnylove",
+ "roles": [
+  "Support"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 50.02,
+ "pickRate": 1.77,
+ "banRate": 12.67,
+ "overview": "Angela is a support who trades her own body on the map for the right to upgrade one teammate at the exact moment a fight breaks open. She is not a generic healer. Pick her when your draft has a diver worth attaching to, and avoid her when the enemy can cancel her channel or isolate her before Heartguard lands.",
+ "glance": {
+  "durability": 30,
+  "offense": 20,
+  "control": 50,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/angela.webp",
+  "banner": "images/banners/angela.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_c7e0183956b2c2fd6d3fa0b18fe46917.png"
+ },
+ "build": {
+  "name": "Roam Favor Default",
+  "cost": 11710,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "flask-of-the-oasis",
+    "name": "Flask of the Oasis",
+    "icon": "images/items/flask-of-the-oasis.webp"
+   },
+   {
+    "slug": "fleeting-time",
+    "name": "Fleeting Time",
+    "icon": "images/items/fleeting-time.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "ice-queen-wand",
+    "name": "Ice Queen Wand",
+    "icon": "images/items/ice-queen-wand.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "support",
+   "name": "Emblem Support Emblem",
+   "icon": "images/emblems/support.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "focusing-mark",
+    "name": "Focusing Mark",
+    "icon": "images/talents/focusing-mark.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Immortality",
+    "over": "Ice Queen Wand",
+    "note": "Use in long games where one death ends the fight: Immortality revives the wearer after 2.5s, once every 210s."
+   },
+   {
+    "item": "Athenas Shield",
+    "over": "Ice Queen Wand",
+    "note": "Use against one-shot magic burst: Athena's Shield cuts magic damage taken by 25% for 3s."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Ice Queen Wand",
+    "note": "Use when a single dive combo is killing Angela: Frozen makes her untargetable for 2s, but she cannot move or cast while frozen."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 3.6,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Lolita's durability and kit give them a strong matchup advantage against Angela throughout the game."
+   },
+   {
+    "slug": "franco",
+    "name": "Franco",
+    "delta": 2.6,
+    "role": "Tank",
+    "tier": "D",
+    "note": "Franco's durability and kit give them a strong matchup advantage against Angela throughout the game."
+   },
+   {
+    "slug": "edith",
+    "name": "Edith",
+    "delta": 2.1,
+    "role": "Tank/Marksman",
+    "tier": "A",
+    "note": "Edith's durability and kit give them a strong matchup advantage against Angela throughout the game."
+   },
+   {
+    "slug": "silvanna",
+    "name": "Silvanna",
+    "delta": 2.1,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Silvanna's durability and kit give them a strong matchup advantage against Angela throughout the game."
+   },
+   {
+    "slug": "minsitthar",
+    "name": "Minsitthar",
+    "delta": 1.9,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Minsitthar's durability and kit give them a strong matchup advantage against Angela throughout the game."
+   },
+   {
+    "slug": "marcel",
+    "name": "Marcel",
+    "delta": 4.6,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "ADJ",
+   "date": "Dec 16, 2026",
+   "summary": "We've improved the minimap display when Angela attaches to an ally with her Ultimate. Once Angela attaches to an ally, her minimap portrait disappears immediately. A special marker appears on the ally's portrait to show who she's attached to."
+  },
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Optimized the Mana Cost of her skills."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "ADJ",
+   "date": "Dec 18, 2025",
+   "summary": "Increased the duration of Angela's Ultimate when attached to allies and the cast frequency of Skill 1. Additionally, the cooldown now runs while attached. To balance, we've reduced the Movement Speed boost of the Passive and increased the cooldown of the Ultimate."
+  },
+  {
+   "patch": "2.1.18",
+   "type": "BUFF",
+   "date": "Sep 17, 2025",
+   "summary": "We've significantly reduced her Ultimate's cooldown and optimized her Ultimate's auto-targeting logic to increase players' Ultimate usage frequency and support efficiency. We've also made experience improvements to her Passive and Skill 2."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "NERF",
+   "date": "Jun 18, 2025",
+   "summary": "Following adjustments to the equipment with Healing Reduction, the Shield granted by her Ultimate is reduced accordingly."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "We noticed that Angela was being used for Mid Lane in higher play and tournament matches. We feel that this will reduce the usage rate of Mage Heroes, so we are nerfing Angela's lane-clearing efficiency to make her less competitive and take longer to reach maximum speed."
+  },
+  {
+   "patch": "1.8.20b",
+   "type": "ADJ",
+   "date": "Oct 18, 2023",
+   "summary": "Compared to other \"backline Supports\", Angela can benefit more from equipment with Magic Bonuses because she can attach to teammates to avoid taking damage. So we're nerfing the Magic Bonuses for her skills."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Adjusted the Magic Power bonus of her skills as part of the healing and shield skill adjustment plan."
+  },
+  {
+   "patch": "1.7.82b",
+   "type": "ADJ",
+   "date": "Jun 4, 2023",
+   "summary": "Angela has been a bit weak lately, so we hope to strengthen her single-target protection ability."
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "Angela's Skill 1 granted too many effects, and we'd like to make the usage of each of her skills clearer. As such, we've buffed this skill's damage and healing, but nerfed its stow effect. Her Ultimate has also been buffed slightly."
+  },
+  {
+   "patch": "1.4.70",
+   "type": "ADJ",
+   "date": "Apr 21, 2020",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/angela",
+ "updated": "2026-12-19T00:23:38Z"
+}

@@ -1,0 +1,214 @@
+{
+ "slug": "layla",
+ "name": "Layla",
+ "title": "Energy Gunner",
+ "roles": [
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.0,
+ "pickRate": 1.39,
+ "banRate": 1.48,
+ "overview": "Layla is a gold-lane siege cannon, not a mercy pick for drafts that already look fragile. She wins when your team can keep one layer of peel in front of her, the fight stays front-to-back, and the enemy has to walk through vision just to touch her.",
+ "glance": {
+  "durability": 10,
+  "offense": 80,
+  "control": 10,
+  "difficulty": 20
+ },
+ "image": {
+  "portrait": "images/heroes/layla.webp",
+  "banner": "images/banners/layla.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_b2b38e9406ea0de0b866db7674feea0f.png"
+ },
+ "build": {
+  "name": "Gold Lane Crit Range",
+  "cost": 11180,
+  "items": [
+   {
+    "slug": "warrior-boots",
+    "name": "Warrior Boots",
+    "icon": "images/items/warrior-boots.webp"
+   },
+   {
+    "slug": "windtalker",
+    "name": "Windtalker",
+    "icon": "images/items/windtalker.webp"
+   },
+   {
+    "slug": "berserkers-fury",
+    "name": "Berserker's Fury",
+    "icon": "images/items/berserkers-fury.webp"
+   },
+   {
+    "slug": "haass-claws",
+    "name": "Haas's Claws",
+    "icon": "images/items/haass-claws.webp"
+   },
+   {
+    "slug": "malefic-gun",
+    "name": "Malefic Gun",
+    "icon": "images/items/malefic-gun.webp"
+   },
+   {
+    "slug": "sea-halberd",
+    "name": "Sea Halberd",
+    "icon": "images/items/sea-halberd.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "fatal",
+    "name": "Fatal",
+    "icon": "images/talents/fatal.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "quantum-charge",
+    "name": "Quantum Charge",
+    "icon": "images/talents/quantum-charge.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Sea Halberd",
+    "note": "Use when enemy burst can take you below 30% HP before you fire: it gives a shield and Movement Speed at that point."
+   },
+   {
+    "item": "Wind Of Nature",
+    "over": "Sea Halberd",
+    "note": "Use against physical assassins or marksmen who can reach you: it gives 2s of immunity to Physical Damage on a 90s cooldown."
+   },
+   {
+    "item": "Blade Of Despair",
+    "over": "Sea Halberd",
+    "note": "Use when the enemy has little healing, shielding, or extra HP and you need more burst: it adds 160 Physical Attack."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "atlas",
+    "name": "Atlas",
+    "delta": 3.7,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Atlas's durability and kit give them a strong matchup advantage against Layla throughout the game."
+   },
+   {
+    "slug": "sun",
+    "name": "Sun",
+    "delta": 3.3,
+    "role": "Fighter",
+    "tier": "S",
+    "note": "Sun's durability and kit give them a strong matchup advantage against Layla throughout the game."
+   },
+   {
+    "slug": "johnson",
+    "name": "Johnson",
+    "delta": 3.0,
+    "role": "Tank/Support",
+    "tier": "B",
+    "note": "Johnson's durability and kit give them a strong matchup advantage against Layla throughout the game."
+   },
+   {
+    "slug": "khufra",
+    "name": "Khufra",
+    "delta": 2.5,
+    "role": "Tank",
+    "tier": "S",
+    "note": "Khufra's durability and kit give them a strong matchup advantage against Layla throughout the game."
+   },
+   {
+    "slug": "hanzo",
+    "name": "Hanzo",
+    "delta": 2.0,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Hanzo's burst damage can eliminate Layla before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "grock",
+    "name": "Grock",
+    "delta": 1.9,
+    "role": "Tank/Fighter",
+    "tier": "D",
+    "note": "Grock's durability and kit give them a strong matchup advantage against Layla throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.67",
+   "type": "ADJ",
+   "date": "Apr 22, 2026",
+   "summary": "To balance Layla's relatively weak early-game laning as a Marksman, we've enhanced her early-game durability. As she lacks movement skills, we have increased her base Movement Speed. We have also reduced her late-game physical attack growth and increased her low Mana Cost for balance."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "BUFF",
+   "date": "Nov 4, 2025",
+   "summary": "As a late-game Marksman, Layla's farming speed was greatly affected by the decrease in Gold from Minions. Therefore, we've slightly increased her damage in the mid to late game."
+  },
+  {
+   "patch": "2.1.18b",
+   "type": "BUFF",
+   "date": "Oct 24, 2025",
+   "summary": "As a late-game Marksman, Layla's farming speed was greatly affected by the decrease in Gold from Minions. Therefore, we've slightly increased her damage in the mid to late game."
+  },
+  {
+   "patch": "1.9.42e",
+   "type": "NERF",
+   "date": "Feb 13, 2025",
+   "summary": "With the new Malefic Gun, Layla has been performing exceptionally well. We want to preserve her long-range characteristic while slightly toning down her late-game damage output."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Without Blink skills, Layla needs smoother skills to improve her kiting."
+  },
+  {
+   "patch": "1.8.66",
+   "type": "ADJ",
+   "date": "Mar 13, 2024",
+   "summary": "Due to her Passive, Layla can only deal a lot of damage to enemies from a distance, but her lack of mobility makes it difficult for her to get away from enemies. So we'll lower the damage bonus and increase her attack instead."
+  },
+  {
+   "patch": "1.7.68",
+   "type": "ADJ",
+   "date": "Mar 22, 2023",
+   "summary": "As a Marksman without Blink, Layla has trouble with survivability. We hope the following changes will allow her to kite enemies more efficiently and increase her skill cap. We've reduced a bit of her damage to balance these buffs."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "Layla has upgraded her equipment against complex battle environments. She can now more frequently attack enemies from afar, but the lighter equipment has also lowered her damage slightly."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/layla",
+ "updated": "2026-12-19T00:25:28Z"
+}

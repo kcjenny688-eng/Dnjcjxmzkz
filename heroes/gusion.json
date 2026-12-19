@@ -1,0 +1,220 @@
+{
+ "slug": "gusion",
+ "name": "Gusion",
+ "title": "Holy Blade",
+ "roles": [
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 48.44,
+ "pickRate": 1.27,
+ "banRate": 3.03,
+ "overview": "Gusion is a one-second assassin. The window between \"target alive\" and \"target dead\" is shorter on Gusion than on any other hero in the game, and that speed is the entire point. Outside the combo window, he is a magic-damage assassin with one slow and one single-target blink.",
+ "glance": {
+  "durability": 30,
+  "offense": 90,
+  "control": 10,
+  "difficulty": 80
+ },
+ "image": {
+  "portrait": "images/heroes/gusion.webp",
+  "banner": "images/banners/gusion.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_c6cd232de60da5372a7101a203e56554.png"
+ },
+ "build": {
+  "name": "Jungle Burst Default",
+  "cost": 11850,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "genius-wand",
+    "name": "Genius Wand",
+    "icon": "images/items/genius-wand.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "lightning-truncheon",
+    "name": "Lightning Truncheon",
+    "icon": "images/items/lightning-truncheon.webp"
+   },
+   {
+    "slug": "winter-crown",
+    "name": "Winter Crown",
+    "icon": "images/items/winter-crown.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Tough Boots",
+    "over": "Arcane Boots",
+    "note": "Use when chain crowd control, not raw damage, is stopping Gusion from finishing the reset combo. Tough Boots cut CC and slow duration by 25%."
+   },
+   {
+    "item": "Glowing Wand",
+    "over": "Winter Crown",
+    "note": "Use when healing or shields keep priority targets alive after the dagger recall. Lifebane cuts their Shield and HP Regen effects to 60% for 3s."
+   },
+   {
+    "item": "Immortality",
+    "over": "Winter Crown",
+    "note": "Use for final Lord fights when a revive gives more value than one freeze active."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 3.1,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Lolita's crowd control can lock down Gusion's mobility, shutting down engages before they start."
+   },
+   {
+    "slug": "khufra",
+    "name": "Khufra",
+    "delta": 2.0,
+    "role": "Tank",
+    "tier": "S",
+    "note": "Khufra's crowd control can lock down Gusion's mobility, shutting down engages before they start."
+   },
+   {
+    "slug": "roger",
+    "name": "Roger",
+    "delta": 1.9,
+    "role": "Fighter/Marksman",
+    "tier": "C",
+    "note": "Roger's durability and kit give them a strong matchup advantage against Gusion throughout the game."
+   },
+   {
+    "slug": "eudora",
+    "name": "Eudora",
+    "delta": 1.9,
+    "role": "Mage",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "gloo",
+    "name": "Gloo",
+    "delta": 1.8,
+    "role": "Tank",
+    "tier": "A",
+    "note": "Gloo's durability and kit give them a strong matchup advantage against Gusion throughout the game."
+   },
+   {
+    "slug": "aamon",
+    "name": "Aamon",
+    "delta": 2.1,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "Reduced skill downtime and increased error tolerance when retreating."
+  },
+  {
+   "patch": "1.8.78c",
+   "type": "ADJ",
+   "date": "May 27, 2024",
+   "summary": "Increased his Jungling Speed and ability to fight Jungle Tanks."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Reduced the Mana Cost of some skills to match the purple Buff adjustment."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "Most of Gusion's combos rely on him recalling his daggers, and we don't want Gusion players to go through a series of complicated maneuvers only to have the final step interrupted by factors beyond their control, making it all go to waste!"
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "The previous passive changes greatly increased Gusion's growth speed that allowed him to output a tremendous amount of damage even without recalling his daggers in the mid-game. We are tuning him down accordingly."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "We redesigned Gusion's skill and recall animations and added a special combo animation when he casts skills in succession, so he can now travel through the battlefield in a cooler and more dashing manner."
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.28",
+   "type": "ADJ",
+   "date": "Nov 19, 2019",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.3.90",
+   "type": "ADJ",
+   "date": "Jun 27, 2019",
+   "summary": "Optimized the display effects of his skills."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/gusion",
+ "updated": "2026-12-19T00:24:40Z"
+}

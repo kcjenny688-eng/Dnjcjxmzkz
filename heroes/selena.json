@@ -1,0 +1,209 @@
+{
+ "slug": "selena",
+ "name": "Selena",
+ "title": "Abyssal Witch",
+ "roles": [
+  "Assassin",
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 48.75,
+ "pickRate": 1.13,
+ "banRate": 2.79,
+ "overview": "Selena is a pick-comp mage wearing an assassin's body. She wins games by turning bushes into information and one long arrow into a numbers advantage, not by front-to-back damage. If your draft needs clean wave-clear scaling or a safe late-game backliner, pick someone else.",
+ "glance": {
+  "durability": 30,
+  "offense": 70,
+  "control": 100,
+  "difficulty": 80
+ },
+ "image": {
+  "portrait": "images/heroes/selena.webp",
+  "banner": "images/banners/selena.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_c3f967121519ae40509c5b2fdf52b19d.png"
+ },
+ "build": {
+  "name": "Mid Pickoff Burst",
+  "cost": 12240,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "lightning-truncheon",
+    "name": "Lightning Truncheon",
+    "icon": "images/items/lightning-truncheon.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Winter Crown",
+    "over": "Holy Crystal",
+    "note": "Use when an assassin or fighter can reach Selena after the first dash and she must survive the trade; Frozen makes her untargetable and immune to damage for 2s."
+   },
+   {
+    "item": "Immortality",
+    "over": "Wishing Lantern",
+    "note": "Use when late fights are decided by the first body that drops and Selena must stay a threat after a counter-engage; the revive returns her 2.5s after death."
+   },
+   {
+    "item": "Arcane Boots",
+    "over": "Magic Boots",
+    "note": "Use when early Magic Penetration and Magic Power decide the first rotations more than 10% Cooldown Reduction and 150 HP."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "gloo",
+    "name": "Gloo",
+    "delta": 2.3,
+    "role": "Tank",
+    "tier": "A",
+    "note": "Gloo's durability and kit give them a strong matchup advantage against Selena throughout the game."
+   },
+   {
+    "slug": "chip",
+    "name": "Chip",
+    "delta": 2.2,
+    "role": "Support/Tank",
+    "tier": "C",
+    "note": "Chip's crowd control can lock down Selena's mobility, shutting down engages before they start."
+   },
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 1.9,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Phoveus's durability and kit give them a strong matchup advantage against Selena throughout the game."
+   },
+   {
+    "slug": "fredrinn",
+    "name": "Fredrinn",
+    "delta": 1.8,
+    "role": "Tank/Fighter",
+    "tier": "A",
+    "note": "Fredrinn's durability and kit give them a strong matchup advantage against Selena throughout the game."
+   },
+   {
+    "slug": "popol-and-kupa",
+    "name": "Popol and Kupa",
+    "delta": 1.8,
+    "role": "Marksman",
+    "tier": "A",
+    "note": "Selena performs well against these heroes. Consider picking Selena when you see them on the enemy team."
+   },
+   {
+    "slug": "benedetta",
+    "name": "Benedetta",
+    "delta": 2.1,
+    "role": "Assassin/Fighter",
+    "tier": "B",
+    "note": "Across Selena's matchups, Selena is strongest in the early game. Control the tempo against Benedetta before the game opens up."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.61",
+   "type": "NERF",
+   "date": "Mar 11, 2026",
+   "summary": "Adjusted the hero to align with Mage Mana Cost adjustments."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "NERF",
+   "date": "Jun 18, 2025",
+   "summary": "We're glad to see Selena back in the spotlight. The increased fight speed of Abyssal Arrow has allowed her to pose a greater threat to enemies. However, the frequent use of this skill in the late game would lead to a negative experience for the opposing team. Therefore, we've decided to increase the Ultimate's cooldown in the mid and late game. To compensate, we aim to strengthen Selena's effectiveness as a magical Assassin by adding a Magic Power bonus to her Ultimate."
+  },
+  {
+   "patch": "1.9.42e",
+   "type": "BUFF",
+   "date": "Feb 13, 2025",
+   "summary": "We aim to strengthen Selena as both a Jungler and a Mid-Laner by increasing her passive mark damage against Creeps and Minions, while also improving the control experience of her Skills 1 and 2 in Elven and Abyssal forms. Since the stun duration of Selena's Skill 2 in the Elven Form leaves enemies with little counterplay, we've reduced the maximum stun duration. To compensate, we've improved the flying speed of the skill and increased the Movement Speed bonus upon reaching the required stun duration, ensuring Selena can still quickly close in on stunned targets to deal damage."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Reduced the Mana Cost of some skills to match the purple Buff adjustment."
+  },
+  {
+   "patch": "1.7.20b",
+   "type": "ADJ",
+   "date": "Oct 24, 2022",
+   "summary": "It's possible for Selena to harass her foes by constantly switching between forms. It's also often nigh-on impossible to escape death when hit by her Skill 2 in the early game. With this in mind, we've worked to reduce the frequency at which Selena's able to harass foes during this period."
+  },
+  {
+   "patch": "1.6.26b",
+   "type": "ADJ",
+   "date": "Nov 1, 2021",
+   "summary": "Selena's Abyssal Devils are getting a bit antsy."
+  },
+  {
+   "patch": "1.4.28",
+   "type": "ADJ",
+   "date": "Nov 19, 2019",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/selena",
+ "updated": "2026-12-19T00:26:17Z"
+}

@@ -1,0 +1,214 @@
+{
+ "slug": "ixia",
+ "name": "Ixia",
+ "title": "Arclight Outlaw",
+ "roles": [
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.89,
+ "pickRate": 0.83,
+ "banRate": 0.95,
+ "overview": "Ixia is not a gold laner you blind for comfort. She is a front-to-back draft check that punishes teams who stand in one lane, walk into chokes, or leave their backline exposed to a long cone of damage. Pick her when your team can hold space in front of her, and leave her alone when the game will be decided by dive pressure and forced repositioning.",
+ "glance": {
+  "durability": 30,
+  "offense": 70,
+  "control": 50,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/ixia.webp",
+  "banner": "images/banners/ixia.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_f070d82521ecd2e14d4ef3f25880830a.png"
+ },
+ "build": {
+  "name": "Gold Lane Default",
+  "cost": 10620,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "corrosion-scythe",
+    "name": "Corrosion Scythe",
+    "icon": "images/items/corrosion-scythe.webp"
+   },
+   {
+    "slug": "demon-hunter-sword",
+    "name": "Demon Hunter Sword",
+    "icon": "images/items/demon-hunter-sword.webp"
+   },
+   {
+    "slug": "sea-halberd",
+    "name": "Sea Halberd",
+    "icon": "images/items/sea-halberd.webp"
+   },
+   {
+    "slug": "malefic-gun",
+    "name": "Malefic Gun",
+    "icon": "images/items/malefic-gun.webp"
+   },
+   {
+    "slug": "sky-piercer",
+    "name": "Sky Piercer",
+    "icon": "images/items/sky-piercer.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "marksman",
+   "name": "Emblem Marksman Emblem",
+   "icon": "images/emblems/marksman.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "icon": "images/talents/weapon-master.webp"
+   },
+   {
+    "slug": "war-cry",
+    "name": "War Cry",
+    "icon": "images/talents/war-cry.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Sky Piercer",
+    "note": "Use against magic burst such as Kadita, who counters Ixia by 2.92 pp. Lifeline gives a shield and 50% Movement Speed when you fall below 30% HP, and the item adds lifesteal for Siphon Starlium."
+   },
+   {
+    "item": "Immortality",
+    "over": "Sea Halberd",
+    "note": "Use when the enemy team has no healer or shield and can reach you in the first fight. Immortal revives you after 2.5s with a shield, once every 210s."
+   },
+   {
+    "item": "Wind Of Nature",
+    "over": "Sky Piercer",
+    "note": "Use against physical dive such as Wanwan (4.18 pp), Natalia (3.16 pp), or Benedetta (2.85 pp). Wind Chant makes you immune to physical damage for 2s."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "wanwan",
+    "name": "Wanwan",
+    "delta": 3.6,
+    "role": "Marksman",
+    "tier": "C",
+    "note": "Wanwan's burst damage can eliminate Ixia before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "natalia",
+    "name": "Natalia",
+    "delta": 3.2,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Across Ixia's matchups, Ixia is weakest once matches pass 16 minutes. Take the game long with Natalia."
+   },
+   {
+    "slug": "hanzo",
+    "name": "Hanzo",
+    "delta": 2.8,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Hanzo's burst damage can eliminate Ixia before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "kadita",
+    "name": "Kadita",
+    "delta": 2.7,
+    "role": "Mage/Assassin",
+    "tier": "B",
+    "note": "Kadita's burst damage can eliminate Ixia before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "yin",
+    "name": "Yin",
+    "delta": 2.5,
+    "role": "Fighter/Assassin",
+    "tier": "B",
+    "note": "Yin's burst damage can eliminate Ixia before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "claude",
+    "name": "Claude",
+    "delta": 2.4,
+    "role": "Marksman",
+    "tier": "C",
+    "note": "Claude's burst damage can eliminate Ixia before they can deal sustained damage in team fights."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.67",
+   "type": "ADJ",
+   "date": "Apr 22, 2026",
+   "summary": "To balance Ixia's dominant early-game laning as a Marksman, we have reduced her early-game durability. As she lacks movement skills, we have increased her base Movement Speed. We have also reduced her excessively high HP growth while compensating her with improved Mana efficiency and skill base damage."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "NERF",
+   "date": "Mar 11, 2026",
+   "summary": "Ixia's laning ability was too strong, so we've reduced the Base Damage of Skill 1 and reduced the HP Regen from her Passive when hitting non-hero units. Further reduced the damage of Skill 1."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "ADJ",
+   "date": "Jun 18, 2025",
+   "summary": "The Slow effect is moved to Ixia's Passive to improve her Basic Attack experience."
+  },
+  {
+   "patch": "1.8.56",
+   "type": "ADJ",
+   "date": "Jan 31, 2024",
+   "summary": "We hope to keep Ixia's overall damage intact while improving her mobility."
+  },
+  {
+   "patch": "1.8.20b",
+   "type": "ADJ",
+   "date": "Oct 18, 2023",
+   "summary": "Decreased Ixia's mid-late game damage potential."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Ixia's Ultimate is now more powerful and safer to cast. Also, her Basic Attack is easier to use."
+  },
+  {
+   "patch": "1.8.08",
+   "type": "ADJ",
+   "date": "Aug 8, 2023",
+   "summary": "Ixia was strong in mid-to-late-game teamfights, but it took too long for her to get a proper build running. That's why we're buffing her early game potential a bit."
+  },
+  {
+   "patch": "1.7.94",
+   "type": "ADJ",
+   "date": "Jun 26, 2023",
+   "summary": "Marksman that makes her own weapon with unique trajectories. Launch on 7/8 (Server Time)."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/ixia",
+ "updated": "2026-12-19T00:24:55Z"
+}

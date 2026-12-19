@@ -1,0 +1,219 @@
+{
+ "slug": "dyrroth",
+ "name": "Dyrroth",
+ "title": "Prince of the Abyss",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.15,
+ "pickRate": 1.62,
+ "banRate": 1.72,
+ "overview": "Dyrroth is not a brawler. He is a tempo fighter who lives or dies on the short Abyss Enhanced window that opens when his Rage hits 50%, and since his 2.1.67 rework (patch notes) that Rage regenerates passively every second. The draft question is no longer \"can he trade into Rage\" but \"can the enemy team deny his new S1-priority lane before he snowballs.\"",
+ "glance": {
+  "durability": 50,
+  "offense": 50,
+  "control": 20,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/dyrroth.webp",
+  "banner": "images/banners/dyrroth.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_8ec13b59871b2862d773beac2d69fa3e.png"
+ },
+ "build": {
+  "name": "EXP Pickoff Default",
+  "cost": 11020,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "blade-of-the-heptaseas",
+    "name": "Blade of the Heptaseas",
+    "icon": "images/items/blade-of-the-heptaseas.webp"
+   },
+   {
+    "slug": "hunter-strike",
+    "name": "Hunter Strike",
+    "icon": "images/items/hunter-strike.webp"
+   },
+   {
+    "slug": "rose-gold-meteor",
+    "name": "Rose Gold Meteor",
+    "icon": "images/items/rose-gold-meteor.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "master-assassin",
+    "name": "Master Assassin",
+    "icon": "images/talents/master-assassin.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "petrify",
+   "name": "Petrify",
+   "icon": "images/spells/petrify.webp"
+  },
+  "swaps": [
+   {
+    "item": "Tough Boots",
+    "over": "Rapid Boots",
+    "note": "Use when enemy crowd control or slows stop you from landing the second Spectre Step. Fortitude cuts CC and slow duration by 25%."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Malefic Roar",
+    "note": "Use when the priority target relies on shield or HP regen instead of armor. Lifebane cuts both to 60% for 3s."
+   },
+   {
+    "item": "Immortality",
+    "over": "Malefic Roar",
+    "note": "Use in late Lord fights, when one death costs more than the extra penetration. It revives you after 2.5s with a shield."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Queens Wings",
+    "note": "Use when enemy burst kills you before the second cast. Frozen makes you untargetable for 2s, with a 100s cooldown."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "benedetta",
+    "name": "Benedetta",
+    "delta": 1.9,
+    "role": "Assassin/Fighter",
+    "tier": "B",
+    "note": "Benedetta's durability and kit give them a strong matchup advantage against Dyrroth throughout the game."
+   },
+   {
+    "slug": "johnson",
+    "name": "Johnson",
+    "delta": 1.8,
+    "role": "Tank/Support",
+    "tier": "B",
+    "note": "Johnson's durability and kit give them a strong matchup advantage against Dyrroth throughout the game."
+   },
+   {
+    "slug": "argus",
+    "name": "Argus",
+    "delta": 1.8,
+    "role": "Fighter",
+    "tier": "S",
+    "note": "Argus's durability and kit give them a strong matchup advantage against Dyrroth throughout the game."
+   },
+   {
+    "slug": "sun",
+    "name": "Sun",
+    "delta": 1.7,
+    "role": "Fighter",
+    "tier": "S",
+    "note": "Sun's durability and kit give them a strong matchup advantage against Dyrroth throughout the game."
+   },
+   {
+    "slug": "thamuz",
+    "name": "Thamuz",
+    "delta": 1.7,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Thamuz's durability and kit give them a strong matchup advantage against Dyrroth throughout the game."
+   },
+   {
+    "slug": "nana",
+    "name": "Nana",
+    "delta": 1.7,
+    "role": "Mage",
+    "tier": "C",
+    "note": "Dyrroth performs well against these heroes. Consider picking Dyrroth when you see them on the enemy team."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "ADJ",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments. However, Dyrroth's laning was too strong in this patch, so we've reduced his early-game strength and increased his late-game strength."
+  },
+  {
+   "patch": "2.1.67",
+   "type": "BUFF",
+   "date": "Apr 22, 2026",
+   "summary": "Experience optimization: To save Dyrroth the trouble of intentionally accumulating Rage in mid-and-late-game. To improve Dyrroth's power curve during the laning phase, we've adjusted his main skill to Skill 1."
+  },
+  {
+   "patch": "1.9.42",
+   "type": "BUFF",
+   "date": "Dec 18, 2024",
+   "summary": "The HP recovery from Wrath of the Abyss mostly helps Dyrroth build his advantage in the laning phase but becomes less impactful in the late game. We want Dyrroth to be able to engage in prolonged fights in the mid-to-late game! Additionally, we've improved his control experience by allowing his Skill 2 to target Minions (while still prioritizing Heroes). Now, Dyrroth synergizes better with equipment for Fighters like War Axe and Queen's Wings, enabling him to deal more damage."
+  },
+  {
+   "patch": "1.9.06",
+   "type": "ADJ",
+   "date": "Jul 31, 2024",
+   "summary": "The high armor penetration from Dyrroth's skills grants him great killing ability, especially against the Tanks. We reduced his burst and armor penetration while increasing his sustain and survivability, making him more of a Fighter than an Assassin."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "We're adjusting Dyrroth's Skill 2 so he may have more access to the skill if he doesn't release the second cast. We expect this to improve his mobility in higher play."
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "The Son of Darkness was already starting to have trouble fitting in with the current version. So we have augmented his early-stage regen capability a little."
+  },
+  {
+   "patch": "1.5.16",
+   "type": "ADJ",
+   "date": "Sep 20, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/dyrroth",
+ "updated": "2026-12-19T00:24:08Z"
+}

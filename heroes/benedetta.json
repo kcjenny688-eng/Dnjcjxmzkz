@@ -1,0 +1,248 @@
+{
+ "slug": "benedetta",
+ "name": "Benedetta",
+ "title": "Shadow Ranger",
+ "roles": [
+  "Assassin",
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 51.79,
+ "pickRate": 0.44,
+ "banRate": 0.45,
+ "overview": "Benedetta is not a swordsman. She is a flanking assassin whose entire kill condition lives inside a 2.5-second window. If your comp cannot deliver her to the enemy backline uninterrupted, do not lock her.",
+ "glance": {
+  "durability": 60,
+  "offense": 50,
+  "control": 20,
+  "difficulty": 80
+ },
+ "image": {
+  "portrait": "images/heroes/benedetta.webp",
+  "banner": "images/banners/benedetta.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_b4a5e537894bdc00787e80e4d3ada5dd.png"
+ },
+ "build": {
+  "name": "EXP Lane Standard",
+  "cost": 11800,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "blade-of-the-heptaseas",
+    "name": "Blade of the Heptaseas",
+    "icon": "images/items/blade-of-the-heptaseas.webp"
+   },
+   {
+    "slug": "hunter-strike",
+    "name": "Hunter Strike",
+    "icon": "images/items/hunter-strike.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   },
+   {
+    "slug": "sea-halberd",
+    "name": "Sea Halberd",
+    "icon": "images/items/sea-halberd.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "icon": "images/talents/weapon-master.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "petrify",
+   "name": "Petrify",
+   "icon": "images/spells/petrify.webp"
+  },
+  "swaps": [
+   {
+    "item": "Winter Crown",
+    "over": "Sea Halberd",
+    "note": "Use against burst heroes that counter Benedetta, such as Saber and Selena. Frozen makes you untargetable and immune to damage for 2s (100s cooldown)."
+   },
+   {
+    "item": "Endless Battle",
+    "over": "Sea Halberd",
+    "note": "Use when the enemy team has no shields or healing to cut. Endless Battle gives 250 HP, 10% cooldown reduction and heals on the Basic Attack after a skill."
+   },
+   {
+    "item": "Immortality",
+    "over": "Blade Of Despair",
+    "note": "Use in a late game where one lost fight ends the match. Immortality revives you after 2.5s with a shield (210s cooldown)."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 3.4,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Benedetta is countered by heroes with skills that shutdown mobility skills, such as Minsitthar and Phoveus, since all of Benedetta's skills are considered mobility."
+   },
+   {
+    "slug": "mathilda",
+    "name": "Mathilda",
+    "delta": 2.9,
+    "role": "Support/Assassin",
+    "tier": "D",
+    "note": "Mathilda's protective abilities and vision control make it difficult for Benedetta to find isolated targets."
+   },
+   {
+    "slug": "saber",
+    "name": "Saber",
+    "delta": 2.6,
+    "role": "Assassin",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "delta": 2.6,
+    "role": "Marksman",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "obsidia",
+    "name": "Obsidia",
+    "delta": 2.4,
+    "role": "Marksman",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "irithel",
+    "name": "Irithel",
+    "delta": 2.2,
+    "role": "Marksman",
+    "tier": "A",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "BUFF",
+   "date": "Nov 4, 2025",
+   "summary": "When Benedetta's skills hit consecutively, her Sword Intent accumulates quickly to full. However, holding the Basic Attack button to enter the Swordout state may affect the control experience of skill-combo transitions into Swordout Slash. Therefore, we've shortened the detection time for entering the Swordout state when holding the Basic Attack button, allowing Benedetta to enter the state more quickly and improving control fluidity and responsiveness. Additionally, after dealing damage 3 times with Basic Attacks or skills, Benedetta's Sword Intent gauge falls slightly short of being full, affecting the controls of her Swordout Slash combos. Therefore, we've increased the amount of Sword Intent gained from dealing damage. It now only takes 3 hits from Basic Attacks or skills to fully charge her Sword Intent. We've also fixed an issue where Benedetta would continue charging Swordout Slash after being interrupted by control effects, which could cause her to cast it unintentionally once the control effect ended."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Benedetta's slashes are more powerful now."
+  },
+  {
+   "patch": "1.7.32c",
+   "type": "ADJ",
+   "date": "Nov 30, 2022",
+   "summary": "Benedetta is overpowered in high-ranked and professional play, so we're slightly nerfing her mobility."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "We're slightly boosting Benedetta's gains from damage-oriented equipment"
+  },
+  {
+   "patch": "1.6.72",
+   "type": "ADJ",
+   "date": "Apr 11, 2022",
+   "summary": "Benedetta's blade may have seemed blunt in the new meta, so we're sharpening it up a bit."
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "We further restricted her flexibility."
+  },
+  {
+   "patch": "1.5.38b",
+   "type": "ADJ",
+   "date": "Jan 4, 2021",
+   "summary": "We thought that Benedetta was still overpowered. This time, we tried to balance her power by weakening her early to mid game damage."
+  },
+  {
+   "patch": "1.5.38",
+   "type": "ADJ",
+   "date": "Dec 15, 2020",
+   "summary": "We observed that Benedetta's performance varied a lot from player to player and that her power was unexpectedly strong in the early and mid game. Thus, we've made optimization to her."
+  },
+  {
+   "patch": "1.5.24",
+   "type": "NEW",
+   "date": "Oct 25, 2020",
+   "summary": "Benedetta will be available on November 7th (Server Time). Diamond 599. Battle Point 32,000. Hero Feature: A ranger that fights for hope."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Elapsed Daytime",
+   "desc": "When holding down the [Basic Attack] button, Benedetta enters a Swordout state and keeps gathering the Sword Intent. If releasing the [Basic Attack] button after the Sword Intent is fully charged, Benedetta will use Swordout Slash in [the direction she’s facing] and dash forward, dealing Physical Damage (identified as Skill Damage and decays on minions and creeps) to enemies on the path. Only when Benedetta is in Swordout State and her Sword Intent is fully charged, she can release the Swordout Slash. Benedetta can also gain Sword Intent when dealing damage via Basic Attack and Skills."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Phantom Slash",
+   "desc": "Benedetta withdraws swiftly and leaves a shadow in front. After a short delay, her shadow slashes forward in a fan-shaped area, dealing Physical Damage and slowing the enemies. Meanwhile, Benedetta dashes forward to slash, dealing Physical Damage. (If the target is hit by her shadow, damage caused by Benedetta herself will increase.)"
+  },
+  {
+   "label": "Skill 2",
+   "name": "An Eye for An Eye",
+   "desc": "Benedetta raises her weapon to defend, gains Control Immunity and blocks damage from any source in a period of time. After defense, she stabs in a designated direction dealing Physical Damage. If Benedetta defends a CC effect successfully during defense, she will gain full Sword Intent and stun the target."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Alecto Final Blow",
+   "desc": "Benedetta clenches Alecto and slashes forward after a short delay (invincible while dashing), slowing all targets on the path. After dashing, Benedetta detonates Sword Intent on the path, strangling the enemy with the Sword Intent, dealing Physical Damage and slowing the enemy. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/benedetta",
+ "updated": "2026-12-19T00:23:52Z"
+}

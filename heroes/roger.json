@@ -1,0 +1,226 @@
+{
+ "slug": "roger",
+ "name": "Roger",
+ "title": "Dire Wolf Hunter",
+ "roles": [
+  "Fighter",
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 48.42,
+ "pickRate": 0.22,
+ "banRate": 0.09,
+ "overview": "Roger is a tempo jungler who wins by handing the same target from human form to wolf form without ever giving that target a reset. He is dangerous when your draft lets him hunt side angles and chase broken fights, and much worse when you ask him to be the first body through the front door.",
+ "glance": {
+  "durability": 60,
+  "offense": 40,
+  "control": 10,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/roger.webp",
+  "banner": "images/banners/roger.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_b40e578f13465b3ae99d0a9baac7ecc9.png"
+ },
+ "build": {
+  "name": "Jungle Snowball Tempo",
+  "cost": 10540,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "windtalker",
+    "name": "Windtalker",
+    "icon": "images/items/windtalker.webp"
+   },
+   {
+    "slug": "sky-piercer",
+    "name": "Sky Piercer",
+    "icon": "images/items/sky-piercer.webp"
+   },
+   {
+    "slug": "rose-gold-meteor",
+    "name": "Rose Gold Meteor",
+    "icon": "images/items/rose-gold-meteor.webp"
+   },
+   {
+    "slug": "haass-claws",
+    "name": "Haas's Claws",
+    "icon": "images/items/haass-claws.webp"
+   },
+   {
+    "slug": "berserkers-fury",
+    "name": "Berserker's Fury",
+    "icon": "images/items/berserkers-fury.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "swift",
+    "name": "Swift",
+    "icon": "images/talents/swift.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "killing-spree",
+    "name": "Killing Spree",
+    "icon": "images/talents/killing-spree.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Swift Boots",
+    "over": "Tough Boots",
+    "note": "Use when the enemy draft has no chain control and Roger needs the extra Attack Speed for faster clears and the first fight."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Berserkers Fury",
+    "note": "Use when sustain, shields, or high-extra-HP front liners keep Roger's first target alive. Lifebane cuts shields and HP regen to 60%."
+   },
+   {
+    "item": "Immortality",
+    "over": "Haass Claws",
+    "note": "Use before final Lord fights when one failed pounce would otherwise end the game. Immortal revives Roger after 2.5s."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Berserkers Fury",
+    "note": "Use against a single burst skill that decides the fight. Frozen makes Roger untargetable and immune to damage for 2s."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "zhuxin",
+    "name": "Zhuxin",
+    "delta": 2.7,
+    "role": "Mage",
+    "tier": "B",
+    "note": "Across Roger's matchups, Roger is weakest in the early game. Apply pressure with Zhuxin before Roger can scale."
+   },
+   {
+    "slug": "leomord",
+    "name": "Leomord",
+    "delta": 2.3,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "Leomord's burst damage can eliminate Roger before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "esmeralda",
+    "name": "Esmeralda",
+    "delta": 1.9,
+    "role": "Tank/Mage",
+    "tier": "C",
+    "note": "Across Roger's matchups, Roger is weakest in the early game. Apply pressure with Esmeralda before Roger can scale."
+   },
+   {
+    "slug": "popol-and-kupa",
+    "name": "Popol and Kupa",
+    "delta": 1.8,
+    "role": "Marksman",
+    "tier": "A",
+    "note": "Popol and Kupa's burst damage can eliminate Roger before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "uranus",
+    "name": "Uranus",
+    "delta": 1.6,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Uranus's durability and kit give them a strong matchup advantage against Roger throughout the game."
+   },
+   {
+    "slug": "harley",
+    "name": "Harley",
+    "delta": 2.0,
+    "role": "Assassin/Mage",
+    "tier": "C",
+    "note": "Roger can close the gap on Harley and win fights at close range where mages are vulnerable."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "Roger has been underperforming in the current patch. We will improve the control experience of his Basic Attacks and skills in human form, while adjusting his Ultimate cooldown."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "ADJ",
+   "date": "Sep 18, 2024",
+   "summary": "Currently, Roger is extremely strong in terms of durability, damage output, and mobility. We want to weaken his survivability and mobility in early and mid game."
+  },
+  {
+   "patch": "1.8.92b",
+   "type": "ADJ",
+   "date": "Jun 26, 2024",
+   "summary": "Currently, Roger has damage that rivals the other Marksmen in the Gold Lane, while also having strong mobility. This limits the opportunities for traditional Marksmen to be picked. We want to reduce his damage while maintaining his mobility."
+  },
+  {
+   "patch": "1.8.78c",
+   "type": "ADJ",
+   "date": "May 27, 2024",
+   "summary": "Roger dominated when laning against other Marksmen with his extremely high Lifesteal in the early game, while others were nerfed. We reduced his Lifesteal, but also ensured his survivability in Wolf form in the early game."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Reduced the Mana Cost of some skills to match the purple Buff adjustment."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "We want to emphasize Roger's tactical significance and performance, as most of the time he just dominates the game in the wolf form when the team is leading in Gold. So, we've balanced the difference in damage output between his human and the wolf forms. Roger's human form is now stronger at lowering enemies' HP while his wolf form is stronger at finishing them off."
+  },
+  {
+   "patch": "1.7.32b",
+   "type": "ADJ",
+   "date": "Nov 11, 2022",
+   "summary": "Roger has been left behind in the meta recently, so we decided to show him some love with a few buffs. (These adjustments are already in effect and were missing from the previous patch notes)"
+  },
+  {
+   "patch": "1.6.34",
+   "type": "ADJ",
+   "date": "Nov 25, 2021",
+   "summary": "Roger's fallen behind on the Pro field."
+  },
+  {
+   "patch": "1.5.24",
+   "type": "ADJ",
+   "date": "Oct 25, 2020",
+   "summary": "We've weakened his ability to take damage and restrict enemies."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/roger",
+ "updated": "2026-12-19T00:26:14Z"
+}

@@ -1,0 +1,231 @@
+{
+ "slug": "thamuz",
+ "name": "Thamuz",
+ "title": "Lord Lava",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 48.78,
+ "pickRate": 0.88,
+ "banRate": 1.79,
+ "overview": "Thamuz is an EXP bruiser who wins when the fight stays close enough for him to keep hitting. He is not a blind comfort pick and not a substitute for a real tank. Lock him when the enemy draft has to stand its ground, then build around one goal: keep contact long enough for the brawl to turn.",
+ "glance": {
+  "durability": 70,
+  "offense": 40,
+  "control": 20,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/thamuz.webp",
+  "banner": "images/banners/thamuz.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_b5ad55e408b68acf6a86e7ff76f5f569.png"
+ },
+ "build": {
+  "name": "EXP Contact Default",
+  "cost": 11100,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "corrosion-scythe",
+    "name": "Corrosion Scythe",
+    "icon": "images/items/corrosion-scythe.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "oracle",
+    "name": "Oracle",
+    "icon": "images/items/oracle.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "temporal-reign",
+    "name": "Temporal Reign",
+    "icon": "images/talents/temporal-reign.webp"
+   }
+  ],
+  "spell": {
+   "slug": "vengeance",
+   "name": "Vengeance",
+   "icon": "images/spells/vengeance.webp"
+  },
+  "swaps": [
+   {
+    "item": "Warrior Boots",
+    "over": "Tough Boots",
+    "note": "Use into physical lanes when the enemy has little crowd control and wins through repeated basic attacks."
+   },
+   {
+    "item": "Dominance Ice",
+    "over": "Oracle",
+    "note": "Use when the enemy relies on shields or healing: Lifebane cuts those effects of nearby enemies to 60% of normal."
+   },
+   {
+    "item": "Chastise Pauldron",
+    "over": "Oracle",
+    "note": "Use against attack-speed heroes that must hit you during the brawl: it lowers their Attack Speed and Attack Speed cap to 80% for 2s."
+   },
+   {
+    "item": "Athenas Shield",
+    "over": "Oracle",
+    "note": "Use against burst magic that can remove you before Vengeance and ultimate healing stabilize the fight."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "cici",
+    "name": "Cici",
+    "delta": 5.1,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Cici's durability and kit give them a strong matchup advantage against Thamuz throughout the game."
+   },
+   {
+    "slug": "valir",
+    "name": "Valir",
+    "delta": 2.8,
+    "role": "Mage",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "wanwan",
+    "name": "Wanwan",
+    "delta": 2.7,
+    "role": "Marksman",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "benedetta",
+    "name": "Benedetta",
+    "delta": 2.5,
+    "role": "Assassin/Fighter",
+    "tier": "B",
+    "note": "Benedetta's durability and kit give them a strong matchup advantage against Thamuz throughout the game."
+   },
+   {
+    "slug": "karrie",
+    "name": "Karrie",
+    "delta": 2.4,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Thamuz is countered by agile Marksmen, such as Karrie and Irithel, since he lacks CC and relies on Basic Attacks, making him an easy target to kite."
+   },
+   {
+    "slug": "yi-sun-shin",
+    "name": "Yi Sun-shin",
+    "delta": 2.2,
+    "role": "Assassin/Marksman",
+    "tier": "B",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "BUFF",
+   "date": "Nov 4, 2025",
+   "summary": "Thamuz currently takes too long to scale, making him unable to fulfill the Fighter/Tank role until he has three or more equipment items. To address this, we've increased his early game survivability."
+  },
+  {
+   "patch": "2.1.18b",
+   "type": "BUFF",
+   "date": "Oct 24, 2025",
+   "summary": "Thamuz currently takes too long to scale, making him unable to fulfill the Fighter/Tank role unti he has three or more equipment items. To address this, we've increased his early game survivability."
+  },
+  {
+   "patch": "2.1.18",
+   "type": "BUFF",
+   "date": "Sep 17, 2025",
+   "summary": "Thamuz returns with greater power. His Passive has been adjusted to improve Lava Energy activation, while his Ultimate has been optimized for faster transformation and greater late-game potential."
+  },
+  {
+   "patch": "1.9.06",
+   "type": "ADJ",
+   "date": "Jul 31, 2024",
+   "summary": "Thamuz's damage is limited in the late game. We increased the level-based damage growth of Grand Lord Lava. In addition, Thamuz is too weak without his Ultimate, and his builds don't have enough CD Reduction equipment. Therefore, we have decided to reduce the cooldown of his Ultimate."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "We're making Thamuz more mobile and slightly reducing his cooldowns."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "Slightly increased Thamuz's mobility and sustainability."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "Thamuz has been melting through his lane in early game, so we're knocking back some of the baseline power from his Skill 1 to cool things off."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "To keep Thamuz from fizzling out in the new meta, we're stoking his fire with enhanced Basic Attacks and a buffed Ultimate."
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "Ultimate Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/thamuz",
+ "updated": "2026-12-19T00:26:23Z"
+}

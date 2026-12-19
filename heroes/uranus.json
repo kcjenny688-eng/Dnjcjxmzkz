@@ -1,0 +1,238 @@
+{
+ "slug": "uranus",
+ "name": "Uranus",
+ "title": "Aesthereal Defender",
+ "roles": [
+  "Tank"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 50.27,
+ "pickRate": 0.27,
+ "banRate": 0.33,
+ "overview": "Uranus is not an engage tank. He is a lane thief who turns wave tempo into map pressure, then dares the enemy team to waste real cooldowns chasing a target they still cannot finish. Pick him when your draft wants an EXP sponge that can cut, scout, and stall, not when it needs reliable lockdown.",
+ "glance": {
+  "durability": 100,
+  "offense": 20,
+  "control": 20,
+  "difficulty": 20
+ },
+ "image": {
+  "portrait": "images/heroes/uranus.webp",
+  "banner": "images/banners/uranus.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_2e15a0a506aaecd9b3de40a8cc9f7ec7.png"
+ },
+ "build": {
+  "name": "EXP Sustain Cut",
+  "cost": 10390,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "oracle",
+    "name": "Oracle",
+    "icon": "images/items/oracle.webp"
+   },
+   {
+    "slug": "thunder-belt",
+    "name": "Thunder Belt",
+    "icon": "images/items/thunder-belt.webp"
+   },
+   {
+    "slug": "chastise-pauldron",
+    "name": "Chastise Pauldron",
+    "icon": "images/items/chastise-pauldron.webp"
+   },
+   {
+    "slug": "radiant-armor",
+    "name": "Radiant Armor",
+    "icon": "images/items/radiant-armor.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "common",
+   "name": "Emblem Basic Common Emblem",
+   "icon": "images/emblems/common.webp"
+  },
+  "talents": [
+   {
+    "slug": "agility",
+    "name": "Agility",
+    "icon": "images/talents/agility.webp"
+   },
+   {
+    "slug": "tenacity",
+    "name": "Tenacity",
+    "icon": "images/talents/tenacity.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "revitalize",
+   "name": "Revitalize",
+   "icon": "images/spells/revitalize.webp"
+  },
+  "swaps": [
+   {
+    "item": "Warrior Boots",
+    "over": "Tough Boots",
+    "note": "Use when the lane opponent and first gank threat are both physical damage dealers and they have little stun or slow chaining."
+   },
+   {
+    "item": "Antique Cuirass",
+    "over": "Chastise Pauldron",
+    "note": "Use when physical heroes like Aldous open on you with skills instead of Basic Attacks. Deter lowers their damage each time a skill hits you."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Radiant Armor",
+    "note": "Use when one burst combo can remove most of your HP before Radiance stacks build. Frozen gives 2s of immunity, but you cannot move or cast while frozen."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "dyrroth",
+    "name": "Dyrroth",
+    "delta": 3.4,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "Dyrroth's durability and kit give them a strong matchup advantage against Uranus throughout the game."
+   },
+   {
+    "slug": "yve",
+    "name": "Yve",
+    "delta": 3.0,
+    "role": "Mage",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "karrie",
+    "name": "Karrie",
+    "delta": 2.9,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Across Uranus's matchups, Uranus is weakest once matches pass 16 minutes. Take the game long with Karrie."
+   },
+   {
+    "slug": "angela",
+    "name": "Angela",
+    "delta": 2.8,
+    "role": "Support",
+    "tier": "B",
+    "note": "Across Uranus's matchups, Uranus is weakest once matches pass 16 minutes. Take the game long with Angela."
+   },
+   {
+    "slug": "aldous",
+    "name": "Aldous",
+    "delta": 2.6,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Across Uranus's matchups, Uranus is weakest once matches pass 16 minutes. Take the game long with Aldous."
+   },
+   {
+    "slug": "xavier",
+    "name": "Xavier",
+    "delta": 2.1,
+    "role": "Mage",
+    "tier": "A",
+    "note": "Uranus performs well against these heroes. Consider picking Uranus when you see them on the enemy team."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+  },
+  {
+   "patch": "2.2.23",
+   "type": "ADJ",
+   "date": "Nov 11, 2026",
+   "summary": "Changed Basic Attack's Splash Damage to Magic Damage."
+  },
+  {
+   "patch": "1.9.91",
+   "type": "NERF",
+   "date": "Jul 2, 2025",
+   "summary": "Slightly reduced the extra damage of Skill 1."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "Improved gaming experience and enhanced Uranus' solo-pushing capability."
+  },
+  {
+   "patch": "1.9.42e",
+   "type": "BUFF",
+   "date": "Feb 13, 2025",
+   "summary": "Slightly increased early-game survivability and enhanced the Movement Speed boost during his Ultimate, giving Uranus more room for strategic plays."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Increased base Defense to match the adjustments to defensive equipment."
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "Uranus has lagged behind over the past few patches, so we're boosting his damage a bit."
+  },
+  {
+   "patch": "1.5.46",
+   "type": "ADJ",
+   "date": "Jan 12, 2021",
+   "summary": "Uranus was hard to deal with due to excessive slow and speed up effects. We hope to give enemies more room in fighting against him.Besides, we also wanted to stress his ability to become stronger over time in battle, so we have enhanced his Passive."
+  },
+  {
+   "patch": "1.5.32",
+   "type": "ADJ",
+   "date": "Nov 24, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.5.24b",
+   "type": "ADJ",
+   "date": "Nov 5, 2020",
+   "summary": "Ultimate Shield and HP Regen Boost"
+  },
+  {
+   "patch": "1.5.16",
+   "type": "ADJ",
+   "date": "Sep 20, 2020",
+   "summary": "Ultimate Cooldown"
+  },
+  {
+   "patch": "1.5.08",
+   "type": "ADJ",
+   "date": "Aug 25, 2020",
+   "summary": "Uranus is a rather tough opponent in the current patch. We want to preserve his HP Regen Speed to deal with continuous damage but nerf his ability to defend burst damage to some extent. Considering that it is not so difficult to defeat him in the late game, we have mainly nerfed the numbers in the early game."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/uranus",
+ "updated": "2026-12-19T00:26:24Z"
+}

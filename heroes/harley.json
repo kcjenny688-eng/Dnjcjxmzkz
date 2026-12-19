@@ -1,0 +1,226 @@
+{
+ "slug": "harley",
+ "name": "Harley",
+ "title": "Mage Genius",
+ "roles": [
+  "Assassin",
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 47.75,
+ "pickRate": 0.77,
+ "banRate": 2.57,
+ "overview": "Harley was a fringe pick for years: flashy burst combo, but any competent tank could stand in front of the carry and eat Deadly Magic for them. The November 2025 patch changed the math. The ring of fire now passes through other heroes, which retires the single most-taught counterplay against him and quietly puts the Mage Genius back on the pick-off map.",
+ "glance": {
+  "durability": 30,
+  "offense": 90,
+  "control": 10,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/harley.webp",
+  "banner": "images/banners/harley.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_3aa6964c07a70f9b125da447f320e1ac.png"
+ },
+ "build": {
+  "name": "Jungle Pickoff Default",
+  "cost": 11030,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "concentrated-energy",
+    "name": "Concentrated Energy",
+    "icon": "images/items/concentrated-energy.webp"
+   },
+   {
+    "slug": "genius-wand",
+    "name": "Genius Wand",
+    "icon": "images/items/genius-wand.webp"
+   },
+   {
+    "slug": "lightning-truncheon",
+    "name": "Lightning Truncheon",
+    "icon": "images/items/lightning-truncheon.webp"
+   },
+   {
+    "slug": "brute-force-breastplate",
+    "name": "Brute Force Breastplate",
+    "icon": "images/items/brute-force-breastplate.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Tough Boots",
+    "over": "Arcane Boots",
+    "note": "Use when chain crowd control is stopping Harley from returning to the hat after the ring combo."
+   },
+   {
+    "item": "Glowing Wand",
+    "over": "Divine Glaive",
+    "note": "Use when healing or shields keep the marked carry alive and the enemy has not bought heavy Magic Defense."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Brute Force Breastplate",
+    "note": "Use against assassins or burst dive that can kill Harley after the ring combo. Frozen makes him untargetable for 2s."
+   },
+   {
+    "item": "Immortality",
+    "over": "Brute Force Breastplate",
+    "note": "Use for final Lord fights where a revive is worth more than the stacking bonus of Brute Force Breastplate."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 4.0,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Harley is countered by tanky heroes like Lolita and Uranus, because Harley can't deal enough meaningful damage to them and they can block and tank his Ultimate for their teammates."
+   },
+   {
+    "slug": "sun",
+    "name": "Sun",
+    "delta": 3.3,
+    "role": "Fighter",
+    "tier": "S",
+    "note": "Sun's durability and kit give them a strong matchup advantage against Harley throughout the game."
+   },
+   {
+    "slug": "gloo",
+    "name": "Gloo",
+    "delta": 2.5,
+    "role": "Tank",
+    "tier": "A",
+    "note": "Gloo's durability and kit give them a strong matchup advantage against Harley throughout the game."
+   },
+   {
+    "slug": "hilda",
+    "name": "Hilda",
+    "delta": 2.3,
+    "role": "Fighter/Tank",
+    "tier": "A",
+    "note": "Hilda's sustain and durability allow them to outlast Harley's burst combos and win extended trades."
+   },
+   {
+    "slug": "popol-and-kupa",
+    "name": "Popol and Kupa",
+    "delta": 2.2,
+    "role": "Marksman",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "roger",
+    "name": "Roger",
+    "delta": 2.0,
+    "role": "Fighter/Marksman",
+    "tier": "C",
+    "note": "Roger's durability and kit give them a strong matchup advantage against Harley throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "NERF",
+   "date": "Jun 17, 2026",
+   "summary": "Slightly reduced Skill 2's mobility."
+  },
+  {
+   "patch": "2.1.67a",
+   "type": "NERF",
+   "date": "May 14, 2026",
+   "summary": "Reduced the hero's mid-game burst damage to lower his snowball potential."
+  },
+  {
+   "patch": "2.1.30",
+   "type": "BUFF",
+   "date": "Nov 4, 2025",
+   "summary": "Enhanced his mobility and the controls of his Ultimate."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Reduced the Mana Cost of some skills to match the purple Buff adjustment."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "Skill 2 Cooldown"
+  },
+  {
+   "patch": "1.6.34",
+   "type": "ADJ",
+   "date": "Nov 25, 2021",
+   "summary": "We're boosting Harley's sustained damage in the late game."
+  },
+  {
+   "patch": "1.6.10",
+   "type": "ADJ",
+   "date": "Aug 23, 2021",
+   "summary": "Skill 1 Base Damage"
+  },
+  {
+   "patch": "1.5.96",
+   "type": "ADJ",
+   "date": "Jul 19, 2021",
+   "summary": "Passive Max Stacks of Magic Defense Reduction"
+  },
+  {
+   "patch": "1.5.38",
+   "type": "ADJ",
+   "date": "Dec 15, 2020",
+   "summary": "He is rarely picked at present. Thus we've reduced Skill 1's cooldown and added a new effect to his Passive, in order to increase his damage when Ultimate is not available. Besides, we've slightly increased his Ultimate's cooldown, so as to restrain his attacks on enemies when damage is enhanced."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/harley",
+ "updated": "2026-12-19T00:24:45Z"
+}

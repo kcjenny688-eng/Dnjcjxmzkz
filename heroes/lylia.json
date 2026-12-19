@@ -1,0 +1,265 @@
+{
+ "slug": "lylia",
+ "name": "Lylia",
+ "title": "Little Witch",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 48.81,
+ "pickRate": 0.53,
+ "banRate": 0.45,
+ "overview": "Lylia is a mid-lane tempo mage disguised as a reset button. She wins when she owns the river from level 1, forces enemies to walk through pre-seeded bombs, and rewinds before the punish lands. If your draft needs a patient backline scaler who waits for 15 minutes, lock a different mage.",
+ "glance": {
+  "durability": 50,
+  "offense": 100,
+  "control": 20,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/lylia.webp",
+  "banner": "images/banners/lylia.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_706573f138055c3df3df94948b4f26bd.png"
+ },
+ "build": {
+  "name": "Mid Tempo Burn",
+  "cost": 12060,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "enchanted-talisman",
+    "name": "Enchanted Talisman",
+    "icon": "images/items/enchanted-talisman.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "purify",
+   "name": "Purify",
+   "icon": "images/spells/purify.webp"
+  },
+  "swaps": [
+   {
+    "item": "Arcane Boots",
+    "over": "Magic Boots",
+    "note": "Use when your team already controls rotations and early Magic Penetration matters more than maximum cooldown tempo."
+   },
+   {
+    "item": "Genius Wand",
+    "over": "Glowing Wand",
+    "note": "Use into mostly squishy drafts with little shield or sustain, where faster Magic Defense shred beats burn damage and anti-heal."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Holy Crystal",
+    "note": "Use when one assassin or hard engage can still reach Lylia after Black Shoes is forced."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "yve",
+    "name": "Yve",
+    "delta": 2.5,
+    "role": "Mage",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "mathilda",
+    "name": "Mathilda",
+    "delta": 2.4,
+    "role": "Support/Assassin",
+    "tier": "D",
+    "note": null
+   },
+   {
+    "slug": "joy",
+    "name": "Joy",
+    "delta": 2.4,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "kaja",
+    "name": "Kaja",
+    "delta": 1.7,
+    "role": "Support",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "floryn",
+    "name": "Floryn",
+    "delta": 1.5,
+    "role": "Support",
+    "tier": "S",
+    "note": "Lylia performs well against these heroes. Consider picking Lylia when you see them on the enemy team."
+   },
+   {
+    "slug": "alpha",
+    "name": "Alpha",
+    "delta": 2.4,
+    "role": "Fighter",
+    "tier": "C",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.61",
+   "type": "BUFF",
+   "date": "Mar 11, 2026",
+   "summary": "Adjusted the hero to align with Mage Attributes and Mana Cost adjustments."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "BUFF",
+   "date": "Dec 18, 2025",
+   "summary": "Due to Lylia's Skill 2 short casting range and Gloom's small area of effect after devouring Shadow Energy, she has struggled in the current meta. Therefore, we've increased the cast range of her Skills 1 and 2, and increased the area of effect after Gloom devours Shadow Energy."
+  },
+  {
+   "patch": "1.9.99a",
+   "type": "BUFF",
+   "date": "Aug 26, 2025",
+   "summary": "As a Mage with sustained damage output but lacking burst capability, we have increased her Spell Vamp ratio."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "Lylia's conditions for dealing high damage are too strict. We aim to optimize this while reducing the gap in skill frequency between early and late game."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "The buffs we added to Lylia in the last patch didn't meet our expectations. We were able to simplify her Ultimate, but we also took away her 10X Shadow Energy combo burst. So, we are adding back her Shadow Energy combo back in a different way to give the pro Lylia players more possibilities."
+  },
+  {
+   "patch": "1.8.08",
+   "type": "ADJ",
+   "date": "Aug 8, 2023",
+   "summary": "Since Lylia's Ultimate can restore both her HP and Shadow Energy charges, it's hard to decide when to cast it. The question would be whether it makes sense to use her Ultimate to restore Energy when she is at full HP, or vice versa. That's why we decided to remove the Shadow Energy charge restoration effect and buff Gloom and Shadow Energy to make the gameplay simpler."
+  },
+  {
+   "patch": "1.7.32c",
+   "type": "ADJ",
+   "date": "Nov 30, 2022",
+   "summary": "Slightly reduced Lylia's early game damage."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "We're cutting down the control power of Lylia's Skill 1 so she'll have to aim more carefully when spamming her Shadow Eneray."
+  },
+  {
+   "patch": "1.4.70",
+   "type": "ADJ",
+   "date": "Apr 21, 2020",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.3.96",
+   "type": "ADJ",
+   "date": "Jul 23, 2019",
+   "summary": "599, 32000, Launch week 30% Diamonds OFF. Available from July 23rd (Server Time). A positional Mage who can return to her position a few seconds ago and deal high damage through a series of explosions."
+  },
+  {
+   "patch": "1.3.90",
+   "type": "NEW",
+   "date": "Jun 27, 2019",
+   "summary": "Lylia is coming to the Advanced Sever as a free hero (Limited). Unavailable for purchasing. A Mage who can return to her position a few seconds ago and deal high damage through a series of explosions."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Angry Gloom",
+   "desc": "Lylia gets power from Shadow Crystal, increasing her Movement Speed. Each time she upgrades \"Shadow Crystal\", she will increase her Movement Speed by extra 5%. Lylia can use Shadow Crystal to provoke Glooms and upgrade this skill. Up to 5. The higher the level, the higher the damage dealt by provoked Glooms."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Magic Shockwave",
+   "desc": "Lylia releases an attack wave ahead, dealing Magic Damage to enemies on the path. \"Magic Shockwave\" will provoke a Gloom on the path, dealing damage to enemies around him."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Shadow Energy",
+   "desc": "Lylia summons a Gloom to the designated area, dealing Magic Damage to all enemies in the area and slowing them down. Gloom can be provoked by \"Magic Shockwave\" and \"Shadow Crystal\" and deal Magic Damage to enemies around. Each time Lylia upgrades \"Shadow Crystal\", the damage dealt by provoked Gloom will be increased."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Black Shoes",
+   "desc": "Lylia immediately returns to the position where the Black Shoe was several seconds ago and stacks max times to use \"Angry Gloom\", increasing her Movement Speed. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/lylia",
+ "updated": "2026-12-19T00:25:43Z"
+}

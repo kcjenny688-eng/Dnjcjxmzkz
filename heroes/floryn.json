@@ -1,0 +1,231 @@
+{
+ "slug": "floryn",
+ "name": "Floryn",
+ "title": "Budding Hope",
+ "roles": [
+  "Support"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 54.81,
+ "pickRate": 1.02,
+ "banRate": 14.66,
+ "overview": "Floryn is not a hero, she is a buff that follows your carry. Lock her into a draft that already has a sustain-based damage-dealing core, then never let her get caught alone. The skill ceiling is low; the draft and positioning ceiling is everything.",
+ "glance": {
+  "durability": 60,
+  "offense": 10,
+  "control": 70,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/floryn.webp",
+  "banner": "images/banners/floryn.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_5a57b91e4914cf071a3849e352e530a5.png"
+ },
+ "build": {
+  "name": "Roam Favor Tempo",
+  "cost": 9740,
+  "items": [
+   {
+    "slug": "lantern-of-hope",
+    "name": "Lantern of Hope",
+    "icon": "images/items/lantern-of-hope.webp"
+   },
+   {
+    "slug": "demon-boots",
+    "name": "Demon Boots",
+    "icon": "images/items/demon-boots.webp"
+   },
+   {
+    "slug": "flask-of-the-oasis",
+    "name": "Flask of the Oasis",
+    "icon": "images/items/flask-of-the-oasis.webp"
+   },
+   {
+    "slug": "fleeting-time",
+    "name": "Fleeting Time",
+    "icon": "images/items/fleeting-time.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "support",
+   "name": "Emblem Support Emblem",
+   "icon": "images/emblems/support.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "pull-yourself-together",
+    "name": "Pull Yourself Together",
+    "icon": "images/talents/pull-yourself-together.webp"
+   },
+   {
+    "slug": "focusing-mark",
+    "name": "Focusing Mark",
+    "icon": "images/talents/focusing-mark.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Winter Crown",
+    "over": "Immortality",
+    "note": "Use when one dive combo is predictable. Winter Crown makes Floryn untargetable for 2s on a 100s cooldown, but she cannot move or cast while frozen."
+   },
+   {
+    "item": "Athenas Shield",
+    "over": "Immortality",
+    "note": "Use against Eudora or other magic burst that can remove Floryn before Bloom matters. Eudora counters Floryn by 2.65 pp in our all-rank data."
+   },
+   {
+    "item": "Glowing Wand",
+    "over": "Holy Crystal",
+    "note": "Use when the enemy relies on healing or shields and Floryn can stay out of dive range. Lifebane cuts their Shield and HP Regen to 60% for 3s."
+   },
+   {
+    "item": "Blood Wings",
+    "over": "Holy Crystal",
+    "note": "Use when the enemy reaches Floryn before she can heal. Blood Wings gives an 800 (+100% Total Magic Power) shield and extra Movement Speed while it lasts."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 4.6,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Across Floryn's matchups, Floryn is weakest once matches pass 16 minutes. Take the game long with Lolita."
+   },
+   {
+    "slug": "ixia",
+    "name": "Ixia",
+    "delta": 2.9,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "franco",
+    "name": "Franco",
+    "delta": 2.5,
+    "role": "Tank",
+    "tier": "D",
+    "note": "Across Floryn's matchups, Floryn is weakest once matches pass 16 minutes. Take the game long with Franco."
+   },
+   {
+    "slug": "yin",
+    "name": "Yin",
+    "delta": 2.5,
+    "role": "Fighter/Assassin",
+    "tier": "B",
+    "note": "Across Floryn's matchups, Floryn is weakest once matches pass 16 minutes. Take the game long with Yin."
+   },
+   {
+    "slug": "eudora",
+    "name": "Eudora",
+    "delta": 2.4,
+    "role": "Mage",
+    "tier": "A",
+    "note": "Across Floryn's matchups, Floryn is weakest once matches pass 16 minutes. Take the game long with Eudora."
+   },
+   {
+    "slug": "silvanna",
+    "name": "Silvanna",
+    "delta": 2.3,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Across Floryn's matchups, Floryn is weakest once matches pass 16 minutes. Take the game long with Silvanna."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Optimized the Mana Cost of her skills."
+  },
+  {
+   "patch": "2.1.47",
+   "type": "BUFF",
+   "date": "Jan 28, 2026",
+   "summary": "Increased the bonus that Equipment [Flower of Hope] grants to teammates."
+  },
+  {
+   "patch": "2.1.18",
+   "type": "NERF",
+   "date": "Sep 17, 2025",
+   "summary": "We've simplified the experience to share Floryn's Flower of Hope with allied heroes. We've also added a feature where her Ultimate now displays real-time HP info of low-health allies."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "NERF",
+   "date": "Jun 18, 2025",
+   "summary": "We want Floryn's Ultimate to be more counterable for enemies, while still preserving its uniqueness as a healing skill."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Slightly reduced the Ultimate's range. Floryn is too powerful in Ranked with the new Emblem Talents and Lifesteal update. So we're nerfing Floryn's healing ability, but giving her the ability to increase teammates' damage with the equipment she provides. We're also giving her simpler skill mechanics and casting experience."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "We are making the equipment Floryn gives her teammates more useful in battle."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "Hoping to see more battlefields blessed with her presence, we're helping Floryn come into full bloom with an all-around boost on her damage and HP regen."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "We're slightly boosting Floryn's healing power to make her shine a bit brighter among her healer fellows."
+  },
+  {
+   "patch": "1.6.34",
+   "type": "ADJ",
+   "date": "Nov 25, 2021",
+   "summary": "We're boosting Floryn's healing powers but slightly restricting her damage and skill casting."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "Available on September 22. A kind-hearted girl who is determined to spread greenery throughout the world."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/floryn",
+ "updated": "2026-12-19T00:24:20Z"
+}

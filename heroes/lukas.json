@@ -1,0 +1,250 @@
+{
+ "slug": "lukas",
+ "name": "Lukas",
+ "title": "Beast of Light",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 51.71,
+ "pickRate": 0.64,
+ "banRate": 11.27,
+ "overview": "Lukas is an EXP bruiser built around one short window: land Flash Step, stack two basics, then cash out Flash Combo before the target can reset the trade. He looks like a blind-pick brawler, but he is better treated as a reactive side-lane pick who wants one reachable backliner, one honest melee lane, and teamfights that last longer than the first burst.",
+ "glance": {
+  "durability": 70,
+  "offense": 50,
+  "control": 60,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/lukas.webp",
+  "banner": "images/banners/lukas.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_63040edd0cf15b815fcbbb8b2d08d7f7.png"
+ },
+ "build": {
+  "name": "EXP Default Sustain",
+  "cost": 11150,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   },
+   {
+    "slug": "oracle",
+    "name": "Oracle",
+    "icon": "images/items/oracle.webp"
+   },
+   {
+    "slug": "chastise-pauldron",
+    "name": "Chastise Pauldron",
+    "icon": "images/items/chastise-pauldron.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "brave-smite",
+    "name": "Brave Smite",
+    "icon": "images/talents/brave-smite.webp"
+   }
+  ],
+  "spell": {
+   "slug": "vengeance",
+   "name": "Vengeance",
+   "icon": "images/spells/vengeance.webp"
+  },
+  "swaps": [
+   {
+    "item": "Warrior Boots",
+    "over": "Tough Boots",
+    "note": "Use against physical EXP lanes when crowd control is not the main reason you die."
+   },
+   {
+    "item": "Antique Cuirass",
+    "over": "Chastise Pauldron",
+    "note": "Use against a physical skill fighter or assassin that hits you with several skills: Deter cuts their Physical Damage by 8% for each hit, up to 3 stacks."
+   },
+   {
+    "item": "Athenas Shield",
+    "over": "Oracle",
+    "note": "Use against one-shot magic engage that decides the fight before you can finish Flash Combo."
+   },
+   {
+    "item": "Hunter Strike",
+    "over": "Oracle",
+    "note": "Use when the enemy cannot burst you and you need 80 Physical Attack and 15 Physical Penetration to reach the backline."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 3.0,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Phoveus's durability and kit give them a strong matchup advantage against Lukas throughout the game."
+   },
+   {
+    "slug": "minsitthar",
+    "name": "Minsitthar",
+    "delta": 2.8,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Minsitthar's durability and kit give them a strong matchup advantage against Lukas throughout the game."
+   },
+   {
+    "slug": "valentina",
+    "name": "Valentina",
+    "delta": 2.6,
+    "role": "Mage",
+    "tier": "D",
+    "note": null
+   },
+   {
+    "slug": "cici",
+    "name": "Cici",
+    "delta": 2.3,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Cici's durability and kit give them a strong matchup advantage against Lukas throughout the game."
+   },
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 2.3,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": "Alice's durability and kit give them a strong matchup advantage against Lukas throughout the game."
+   },
+   {
+    "slug": "balmond",
+    "name": "Balmond",
+    "delta": 2.2,
+    "role": "Fighter",
+    "tier": "D",
+    "note": "Balmond's durability and kit give them a strong matchup advantage against Lukas throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "As part of the Exp Lane hero adjustments, we've instead increased Lukas's early-game damage because his laning was relatively weak."
+  },
+  {
+   "patch": "2.2.23",
+   "type": "ADJ",
+   "date": "Nov 11, 2026",
+   "summary": "Despite being a fighter, Lukas relied too heavily on full-damage builds and played more like an assassin. We've increased his base damage and reduced his Physical Attack scaling to make defensive builds more viable and encourage a fighter playstyle."
+  },
+  {
+   "patch": "2.2.16",
+   "type": "BUFF",
+   "date": "Sep 16, 2026",
+   "summary": "Lukas was slightly weak in the Exp Lane but too strong as a jungler. To make him stronger in the Exp Lane while preserving his jungler playstyle, we've made some adjustments to him."
+  },
+  {
+   "patch": "2.1.47",
+   "type": "BUFF",
+   "date": "Jan 28, 2026",
+   "summary": "Lukas's strength has improved significantly since the last buff, but his laning ability is still slightly weak, especially his HP Regen."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "BUFF",
+   "date": "Dec 18, 2025",
+   "summary": "To improve Sacred Beast's viability in the current meta, we've increased his sustained damage capability."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "NERF",
+   "date": "Jun 18, 2025",
+   "summary": "Given this beast's outstanding performance in Ranked matches, we're implementing nerfs to reduce Lukas's early-game damage, mobility, and Ultimate cast frequency."
+  },
+  {
+   "patch": "1.9.64",
+   "type": "ADJ",
+   "date": "Mar 18, 2025",
+   "summary": "We've enhanced the impact effect of the Sacred Beast's Shockwave Blast while sightly reducing its damage output."
+  },
+  {
+   "patch": "1.9.42",
+   "type": "NEW",
+   "date": "Dec 18, 2024",
+   "summary": "Hero Feature: A Fighter who can unleash his power to transform into a Sacred Beast and dominate the battlefield. This hero will be available on 12/21 (Server Time)."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Hero's Resolve",
+   "desc": "Lukas gains Resolve over time or by dealing damage to enemy heroes. When Resolve is full, he can cast his Ultimate to transform into Sacred Beast form."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Flash Combo",
+   "desc": "Lukas can enhance Flash Combo with his Basic Attacks. When casting the Skill, Lukas unleashes Pulverize and consumes all Vigor to deliver additional attacks, stunning and damaging enemies in range. He recovers HP when hitting an enemy hero."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Flash Step",
+   "desc": "Lukas quickly dashes in the target direction and enhances his next Basic Attack into Flash Strike"
+  },
+  {
+   "label": "Skill 2",
+   "name": "Flash Step",
+   "desc": "When casting Flash Strike, Lukas blinks behind the enemy, gains Attack Speed and Movement Speed for a duration, and summons lightning storms with Basic Attacks to deal Extra Damage."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Unleash the Beast",
+   "desc": "Lukas unleashes his full power and transforms into his Sacred Beast form, greatly enhancing his.attributes, empowering all skills, and gaining access to Shockwave Blast."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Unleash the Beast",
+   "desc": "While in Sacred Beast form, tap Ultimate again cast Shockwave Blast, firing a bomb in the target direction to deal high Damage in a large area. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/lukas",
+ "updated": "2026-12-19T00:25:36Z"
+}

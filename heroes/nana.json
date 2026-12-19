@@ -1,0 +1,238 @@
+{
+ "slug": "nana",
+ "name": "Nana",
+ "title": "Feline Wizard",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 47.03,
+ "pickRate": 1.47,
+ "banRate": 3.18,
+ "overview": "Nana is a CC battery disguised as a mage: the metric that matters is how often Molina transforms a key target, not how much damage she deals. She plays mid lane or roamer, and the two roles are not interchangeable. The difference between a Nana that wins and one that feeds is whether Molina is waiting where the enemy arrives.",
+ "glance": {
+  "durability": 50,
+  "offense": 60,
+  "control": 100,
+  "difficulty": 20
+ },
+ "image": {
+  "portrait": "images/heroes/nana.webp",
+  "banner": "images/banners/nana.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_ee1e0d80d87bb614a0c552ef028f85ce.png"
+ },
+ "build": {
+  "name": "Mid Burst Pickoff",
+  "cost": 12090,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "lightning-truncheon",
+    "name": "Lightning Truncheon",
+    "icon": "images/items/lightning-truncheon.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "blood-wings",
+    "name": "Blood Wings",
+    "icon": "images/items/blood-wings.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "icon": "images/talents/weapon-master.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flameshot",
+   "name": "Flameshot",
+   "icon": "images/spells/flameshot.webp"
+  },
+  "swaps": [
+   {
+    "item": "Magic Boots",
+    "over": "Arcane Boots",
+    "note": "Use when lane is safe and more frequent Molina Smooch setups matter more than early flat Magic Penetration."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Blood Wings",
+    "note": "Use when one assassin can reach Nana before Molina Smooch or Flameshot creates enough space."
+   },
+   {
+    "item": "Wishing Lantern",
+    "over": "Glowing Wand",
+    "note": "Use when the enemy team has little healing, shielding, or HP stacking, so Butterfly Goddess damage is worth more than Lifebane."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "gloo",
+    "name": "Gloo",
+    "delta": 2.7,
+    "role": "Tank",
+    "tier": "A",
+    "note": "Gloo's durability and kit give them a strong matchup advantage against Nana throughout the game."
+   },
+   {
+    "slug": "atlas",
+    "name": "Atlas",
+    "delta": 2.4,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Atlas's durability and kit give them a strong matchup advantage against Nana throughout the game."
+   },
+   {
+    "slug": "kaja",
+    "name": "Kaja",
+    "delta": 1.8,
+    "role": "Support",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "hylos",
+    "name": "Hylos",
+    "delta": 1.8,
+    "role": "Tank",
+    "tier": "C",
+    "note": "Hylos's durability and kit give them a strong matchup advantage against Nana throughout the game."
+   },
+   {
+    "slug": "sun",
+    "name": "Sun",
+    "delta": 1.8,
+    "role": "Fighter",
+    "tier": "S",
+    "note": "Sun's durability and kit give them a strong matchup advantage against Nana throughout the game."
+   },
+   {
+    "slug": "akai",
+    "name": "Akai",
+    "delta": 1.7,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Akai's durability and kit give them a strong matchup advantage against Nana throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.61",
+   "type": "BUFF",
+   "date": "Mar 11, 2026",
+   "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have increased Skill 2's damage and cast frequency in the late game."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "ADJ",
+   "date": "Dec 18, 2025",
+   "summary": "Adjusted Nana's skill damage distribution by increasing Skill 1 (damage skill) and decreasing Skill 2 (control skill)."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "We have optimized the trajectory logic of Nana's Skill 2, setting the travel time to 0.5 seconds (previously 0.2 seconds at melee range and nearly 1 second at maximum range). This change allows Skill 2 to be used as an initiating skill, rather than relying on the slow effect of her Ultimate. We increased the importance of Skill 2 in Nana's combo, while slightly reducing her damage to prevent her from dealing massive damage with her Ultimate alone."
+  },
+  {
+   "patch": "1.8.56b",
+   "type": "ADJ",
+   "date": "Feb 26, 2024",
+   "summary": "Nana's passive currently has a nearly 100% escape rate when activated, making it impossible for many Assassins and Fighters to catch up to her. We've decided to reduce Nana's Movement Speed bonus when her Passive is active, allowing her to be caught by Assassins and Fighters in some situations."
+  },
+  {
+   "patch": "1.8.08",
+   "type": "ADJ",
+   "date": "Aug 8, 2023",
+   "summary": "Nana's early-game damage is too low, so we're adjusting her growth curve to make it easier to clear lanes and give her more things to do in the early and mid game. Though, we're also slightly reducing her damage in the late game."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "Nana's successfully transitioned into a deadly little mage and beyond, straight into 'overpowered' territory, so we're cutting down on some of her power, especially her Passive, to make her more vulnerable on the battlefield."
+  },
+  {
+   "patch": "1.6.94",
+   "type": "ADJ",
+   "date": "Jun 28, 2022",
+   "summary": "Our efforts to fine-tune this cute little mage continues! Nana's boomerang gets a slight boost while her Molina and Ultimate get a few minor adjustments."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "We're infusing more power into Nana's boomerang to help her hold her ground in the mid lane."
+  },
+  {
+   "patch": "1.6.58",
+   "type": "ADJ",
+   "date": "Feb 21, 2022",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.6.26b",
+   "type": "ADJ",
+   "date": "Nov 1, 2021",
+   "summary": "We want Nana to be more like a Mage than a Support."
+  },
+  {
+   "patch": "1.5.78",
+   "type": "ADJ",
+   "date": "May 10, 2021",
+   "summary": "Nana's growing ever more adept at controlling the magic power within her, and so is making great strides in her mana efficiency."
+  },
+  {
+   "patch": "1.4.70",
+   "type": "ADJ",
+   "date": "Apr 21, 2020",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/nana",
+ "updated": "2026-12-19T00:26:01Z"
+}

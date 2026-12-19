@@ -1,0 +1,233 @@
+{
+ "slug": "belerick",
+ "name": "Belerick",
+ "title": "Guard of Nature",
+ "roles": [
+  "Tank"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 52.25,
+ "pickRate": 1.57,
+ "banRate": 52.28,
+ "overview": "Belerick is a punishment tank, not a universal frontliner. Pick him when the enemy damage plan must hit your body many times before it reaches your carries. If the lobby is built around long-range poke, true damage, or instant backline dives, he becomes a slow tree walking into the wrong storm.",
+ "glance": {
+  "durability": 90,
+  "offense": 40,
+  "control": 100,
+  "difficulty": 10
+ },
+ "image": {
+  "portrait": "images/heroes/belerick.webp",
+  "banner": "images/banners/belerick.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_5f2a9eca0bafd4ed8dc39a93c771b3af.png"
+ },
+ "build": {
+  "name": "Roam Punishment",
+  "cost": 11620,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "antique-cuirass",
+    "name": "Antique Cuirass",
+    "icon": "images/items/antique-cuirass.webp"
+   },
+   {
+    "slug": "chastise-pauldron",
+    "name": "Chastise Pauldron",
+    "icon": "images/items/chastise-pauldron.webp"
+   },
+   {
+    "slug": "guardian-helmet",
+    "name": "Guardian Helmet",
+    "icon": "images/items/guardian-helmet.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "tank",
+   "name": "Emblem Tank Emblem",
+   "icon": "images/emblems/tank.webp"
+  },
+  "talents": [
+   {
+    "slug": "vitality",
+    "name": "Vitality",
+    "icon": "images/talents/vitality.webp"
+   },
+   {
+    "slug": "tenacity",
+    "name": "Tenacity",
+    "icon": "images/talents/tenacity.webp"
+   },
+   {
+    "slug": "brave-smite",
+    "name": "Brave Smite",
+    "icon": "images/talents/brave-smite.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Radiant Armor",
+    "over": "Chastise Pauldron",
+    "note": "Use when most of the enemy damage is magic and no attack-speed carry is hitting you. Radiant Armor adds magic defense each time you take magic damage."
+   },
+   {
+    "item": "Athenas Shield",
+    "over": "Antique Cuirass",
+    "note": "Use when the first threat is a magic burst hero. Athena's Shield cuts magic damage by 25%, including the hit that starts it, while Antique Cuirass only reduces physical skill damage."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "brody",
+    "name": "Brody",
+    "delta": 3.0,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "xavier",
+    "name": "Xavier",
+    "delta": 3.0,
+    "role": "Mage",
+    "tier": "A",
+    "note": "Belerick is countered by heroes with long-range attacks like Valir and Xavier."
+   },
+   {
+    "slug": "marcel",
+    "name": "Marcel",
+    "delta": 3.0,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "beatrix",
+    "name": "Beatrix",
+    "delta": 2.8,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "lesley",
+    "name": "Lesley",
+    "delta": 2.7,
+    "role": "Marksman/Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "leomord",
+    "name": "Leomord",
+    "delta": 2.3,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "Leomord's durability and kit give them a strong matchup advantage against Belerick throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.67a",
+   "type": "BUFF",
+   "date": "May 14, 2026",
+   "summary": "Compared to similar skills, Belerick's Skill 1 has a long delay. We've slightly reduced its delay to improve the hit rate."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Increased base Defense to match the adjustments to defensive equipment."
+  },
+  {
+   "patch": "1.7.32c",
+   "type": "ADJ",
+   "date": "Nov 30, 2022",
+   "summary": "As a Tank that counters heroes with high Attack Speed, Belerick is not offensive enough in teamfights. We're giving him new abilities to strengthen him in teamfights."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "Increased Belerick's sustainability by slightly decreasing his mana costs."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "Belerick's Deadly Thorns are getting some much needed pruning to trim back his baseline power and early game advantage."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "We're giving Belerick a major buff on his Ultimate while slightly restricting his gains from some of the new defensive equipment."
+  },
+  {
+   "patch": "1.6.10",
+   "type": "ADJ",
+   "date": "Aug 23, 2021",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.5.38",
+   "type": "ADJ",
+   "date": "Dec 15, 2020",
+   "summary": "Currently, most Tank Heroes can only roam to support their teams, but they should have been more flexibly played, even in Exp Lane and Jungle, to diversity available lineups. This time, we followed the adjustments we did to Tank Heroes in the middle of the year and tried to make Beterick gain more benefits from equipment. We will continue to observe subsequent influences of these adjustments and change some of the other Tank Heroes accordingly."
+  },
+  {
+   "patch": "1.5.24",
+   "type": "ADJ",
+   "date": "Oct 25, 2020",
+   "summary": "In the new patch, more importance is attached to laning, so it is more difficult for Belerick to play a role in team fights. In order to handle this problem, we've strengthened his durability and mobility. \"It's time to share some love on this old friend.\""
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.50",
+   "type": "ADJ",
+   "date": "Feb 11, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Passive Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/belerick",
+ "updated": "2026-12-19T00:23:51Z"
+}

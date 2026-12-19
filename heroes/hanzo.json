@@ -1,0 +1,208 @@
+{
+ "slug": "hanzo",
+ "name": "Hanzo",
+ "title": "Akuma Ninja",
+ "roles": [
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.57,
+ "pickRate": 0.35,
+ "banRate": 3.72,
+ "overview": "Hanzo's rework flipped his risk model. The body you once had to hide is now invincible the moment his ultimate is active, and the fragile thing is the ghost you pilot and the Energy that keeps it alive. Pick him as a jungler who hunts the enemy carry through walls and walks away untouched, as long as you never feed Hanekage a free death.",
+ "glance": {
+  "durability": 70,
+  "offense": 80,
+  "control": 20,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/hanzo.webp",
+  "banner": "images/banners/hanzo.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_d2d28d2fcb060726fa27553920ca1a33.png"
+ },
+ "build": {
+  "name": "Jungle On-Hit Default",
+  "cost": 11060,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "corrosion-scythe",
+    "name": "Corrosion Scythe",
+    "icon": "images/items/corrosion-scythe.webp"
+   },
+   {
+    "slug": "demon-hunter-sword",
+    "name": "Demon Hunter Sword",
+    "icon": "images/items/demon-hunter-sword.webp"
+   },
+   {
+    "slug": "golden-staff",
+    "name": "Golden Staff",
+    "icon": "images/items/golden-staff.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   },
+   {
+    "slug": "sea-halberd",
+    "name": "Sea Halberd",
+    "icon": "images/items/sea-halberd.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "support",
+   "name": "Emblem Support Emblem",
+   "icon": "images/emblems/support.webp"
+  },
+  "talents": [
+   {
+    "slug": "swift",
+    "name": "Swift",
+    "icon": "images/talents/swift.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "quantum-charge",
+    "name": "Quantum Charge",
+    "icon": "images/talents/quantum-charge.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Tough Boots",
+    "over": "Rapid Boots",
+    "note": "Use when stuns or slows keep catching Hanzo's body before the soul fight starts. Tough Boots cut CC and slow duration by 25%."
+   },
+   {
+    "item": "Wind Of Nature",
+    "over": "Malefic Roar",
+    "note": "Use against physical divers who can reach the real body during Lord or base-defense fights. Wind Chant gives a short immunity to Physical Damage."
+   },
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Sea Halberd",
+    "note": "Use when the enemy has no shield or healing to cut and Hanzo's body dies soon after Hanekage returns. Lifeline gives a shield and 50% Movement Speed below 30% HP."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "natalia",
+    "name": "Natalia",
+    "delta": 5.0,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "ling",
+    "name": "Ling",
+    "delta": 3.3,
+    "role": "Assassin",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "sun",
+    "name": "Sun",
+    "delta": 2.6,
+    "role": "Fighter",
+    "tier": "S",
+    "note": "Sun's durability and kit give them a strong matchup advantage against Hanzo throughout the game."
+   },
+   {
+    "slug": "helcurt",
+    "name": "Helcurt",
+    "delta": 2.6,
+    "role": "Assassin",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "aldous",
+    "name": "Aldous",
+    "delta": 2.4,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Aldous's durability and kit give them a strong matchup advantage against Hanzo throughout the game."
+   },
+   {
+    "slug": "kagura",
+    "name": "Kagura",
+    "delta": 1.9,
+    "role": "Mage",
+    "tier": "B",
+    "note": "Hanzo performs well against these heroes. Consider picking Hanzo when you see them on the enemy team."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.95a",
+   "type": "ADJ",
+   "date": "Aug 25, 2026",
+   "summary": "Tanky Hanzo builds had excessive durability and HP Regen, deviating from our intended design. As a result, this adjustment makes his skill's HP Regen scale with Physical Attack, reducing the benefits of half-tank builds and encouraging players to build attack-focused equipment for stronger sustain."
+  },
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "As a single-target burst jungling Assassin, we've enhanced his early-to-mid game damage and improved his ability to contest the Turtle and Lord, while slightly weakening other aspects to keep him balanced."
+  },
+  {
+   "patch": "2.1.47",
+   "type": "BUFF",
+   "date": "Jan 28, 2026",
+   "summary": "To enable Hanzo to attack the Turtle and Lord with his Ultimate, we've improved his Ultimate's sustainability in the mid-to-late game. New Energy Regen Mechanic in Hanekage Form: He gains a small amount of Energy when attacking a hero, the Turtle, or the Lord. We have also increased the Max Energy of Hanzo's Ultimate by 10 times, and proportionally increased his current Energy consumption and Energy Regen."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "NERF",
+   "date": "Jun 18, 2025",
+   "summary": "We aim to balance creep-clearing speeds across all Junglers. Currently, Hanzo's creep-clearing speed is a bit too fast."
+  },
+  {
+   "patch": "1.9.64",
+   "type": "NERF",
+   "date": "Mar 18, 2025",
+   "summary": "Reduced Hanzo's ability to chase enemies in the air as Hanekage. If his Skill 2 in Hanekage form misses enemy heroes, Hanzo's ability to pursue targets will be greatly weakened. As compensation, Hanzo's combat ability against the Turtle/Lord in his human form has been improved."
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Ninja who devours souls to perform forbidden ninja arts. Now he has been revamped with new features and skills!"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/hanzo",
+ "updated": "2026-12-19T00:24:42Z"
+}

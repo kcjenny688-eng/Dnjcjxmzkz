@@ -1,0 +1,292 @@
+{
+ "slug": "melissa",
+ "name": "Melissa",
+ "title": "Cursed Needle",
+ "roles": [
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 51.85,
+ "pickRate": 0.43,
+ "banRate": 0.83,
+ "overview": "Melissa after patch 2.2.16 (patch notes) is a trimmer version of the 2.1.67 rework. The blink-into-Muddles combo and the Go Away shield still define her, but her attack speed window is shorter and Muddles carries less of each auto. She remains a zone-tether DPS, only now the zone rewards earlier setup and cleaner spacing.",
+ "glance": {
+  "durability": 20,
+  "offense": 90,
+  "control": 40,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/melissa.webp",
+  "banner": "images/banners/melissa.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_1fa7436301fea3f13fbcd4772051d22d.png"
+ },
+ "build": {
+  "name": "Gold Lane Crit Range",
+  "cost": 11180,
+  "items": [
+   {
+    "slug": "swift-boots",
+    "name": "Swift Boots",
+    "icon": "images/items/swift-boots.webp"
+   },
+   {
+    "slug": "corrosion-scythe",
+    "name": "Corrosion Scythe",
+    "icon": "images/items/corrosion-scythe.webp"
+   },
+   {
+    "slug": "haass-claws",
+    "name": "Haas's Claws",
+    "icon": "images/items/haass-claws.webp"
+   },
+   {
+    "slug": "berserkers-fury",
+    "name": "Berserker's Fury",
+    "icon": "images/items/berserkers-fury.webp"
+   },
+   {
+    "slug": "malefic-gun",
+    "name": "Malefic Gun",
+    "icon": "images/items/malefic-gun.webp"
+   },
+   {
+    "slug": "windtalker",
+    "name": "Windtalker",
+    "icon": "images/items/windtalker.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "marksman",
+   "name": "Emblem Marksman Emblem",
+   "icon": "images/emblems/marksman.webp"
+  },
+  "talents": [
+   {
+    "slug": "fatal",
+    "name": "Fatal",
+    "icon": "images/talents/fatal.webp"
+   },
+   {
+    "slug": "bargain-hunter",
+    "name": "Bargain Hunter",
+    "icon": "images/talents/bargain-hunter.webp"
+   },
+   {
+    "slug": "weakness-finder",
+    "name": "Weakness Finder",
+    "icon": "images/talents/weakness-finder.webp"
+   }
+  ],
+  "spell": {
+   "slug": "inspire",
+   "name": "Inspire",
+   "icon": "images/spells/inspire.webp"
+  },
+  "swaps": [
+   {
+    "item": "Wind Of Nature",
+    "over": "Windtalker",
+    "note": "Use against physical assassins or marksmen who can force you before Cuddles creates space. Wind Chant blocks Physical Damage for 2s."
+   },
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Windtalker",
+    "note": "Use against magic burst or mixed dive. It gives Hybrid Defense and a shield when your HP falls below 30%."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Windtalker",
+    "note": "Use when healing, shields, or high-extra-HP fighters matter more than crit and attack speed."
+   },
+   {
+    "item": "Immortality",
+    "over": "Windtalker",
+    "note": "Use when enemy burst or dive kills you first. You resurrect 2.5s after death (210s cooldown)."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "belerick",
+    "name": "Belerick",
+    "delta": 2.0,
+    "role": "Tank",
+    "tier": "A",
+    "note": "Belerick's durability and kit give them a strong matchup advantage against Melissa throughout the game."
+   },
+   {
+    "slug": "gatotkaca",
+    "name": "Gatotkaca",
+    "delta": 2.0,
+    "role": "Tank/Fighter",
+    "tier": "D",
+    "note": "Gatotkaca's burst damage can eliminate Melissa before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "terizla",
+    "name": "Terizla",
+    "delta": 1.9,
+    "role": "Fighter/Tank",
+    "tier": "B",
+    "note": "Terizla's burst damage can eliminate Melissa before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "yi-sun-shin",
+    "name": "Yi Sun-shin",
+    "delta": 1.8,
+    "role": "Assassin/Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "harley",
+    "name": "Harley",
+    "delta": 1.7,
+    "role": "Assassin/Mage",
+    "tier": "C",
+    "note": "Harley's burst damage can eliminate Melissa before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "vale",
+    "name": "Vale",
+    "delta": 1.6,
+    "role": "Mage",
+    "tier": "B",
+    "note": "Vale's burst damage can eliminate Melissa before they can deal sustained damage in team fights."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "Melissa's laning performance still had room for improvement. We've extended her previously Mythical Honor-only bonus to all ranks and slightly boosted her laning ability."
+  },
+  {
+   "patch": "2.2.23",
+   "type": "BUFF",
+   "date": "Nov 11, 2026",
+   "summary": "Last patch's adjustments weakened Melissa more than intended, so we're partially rolling them back. This should keep her early-game strength in check while preserving her late-game damage."
+  },
+  {
+   "patch": "2.2.16",
+   "type": "NERF",
+   "date": "Sep 16, 2026",
+   "summary": "Melissa's Skill 1 provided too much Attack Speed for too long, while Muddles summoned by Skill 2 dealt excessive Basic Attack damage. We've reduced Skill 1's Attack Speed bonus and duration, as well as Muddles' damage transfer ratio and the percentage of Attack Effects inherited."
+  },
+  {
+   "patch": "2.1.90",
+   "type": "BUFF",
+   "date": "Jul 2, 2026",
+   "summary": "Slightly reduced the hero's Mana Cost."
+  },
+  {
+   "patch": "2.1.67",
+   "type": "BUFF",
+   "date": "Apr 22, 2026",
+   "summary": "We've optimized her control experience to make chaining Skill 1 and 2 smoother. We also removed the cooldown reduction effect from Skill 1 and adjusted her Ultimate to help her better deal with counter heroes."
+  },
+  {
+   "patch": "1.9.64",
+   "type": "NERF",
+   "date": "Mar 18, 2025",
+   "summary": "Reduced the burst damage of Melissa with Crit build in the mid-to-late game, but slightly decreased skill downtime."
+  },
+  {
+   "patch": "1.8.66b",
+   "type": "ADJ",
+   "date": "Mar 28, 2024",
+   "summary": "With our previous adjustments, Melissa was able to deal damage to enemy heroes from afar with bonus attacks against Muddles, simply by attacking without a target. And there's nothing the enemy can do about it."
+  },
+  {
+   "patch": "1.8.56b",
+   "type": "ADJ",
+   "date": "Feb 26, 2024",
+   "summary": "Skill 1 Mana Cost"
+  },
+  {
+   "patch": "1.8.47b",
+   "type": "ADJ",
+   "date": "Jan 10, 2024",
+   "summary": "We want Melissa to be less reliant on reducing cooldowns by damaging enemies, with more balanced early and late game damage."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "As the meta evolves, we decided to revert some of the nerf on Melissa to make her more compatible."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "Skill 1 Cooldown"
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "We're improving Melissa's control over Muddles in teamfights while nerfing her early game harassment."
+  },
+  {
+   "patch": "1.6.66b",
+   "type": "ADJ",
+   "date": "Mar 29, 2022",
+   "summary": "The nerf on the Damage Transfer almost cast our little tailoress entirely out of the meta. We hope these adjustments could make up tor what she's been through in the past few days."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "We're optimizing the casting experience of Melissa's Ultimate while smoothing out her damage spikes against different types of enemies."
+  },
+  {
+   "patch": "1.6.58",
+   "type": "NEW",
+   "date": "Feb 21, 2022",
+   "summary": "A rebellious girl that runs a tailor shop and solves problems for people. This new Marksman hero also has unique skill descriptions."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Doll Buster",
+   "desc": "Melissa deals 150% damage to Minions and Summoned Units."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Falling!",
+   "desc": "Melissa slides forward and gains extra Attack Speed for 3s."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Falling!",
+   "desc": "She also commands Muddles to move a distance in the same direction and Cuddles to move the field to her destination when the two are on the field."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Eyes on You!",
+   "desc": "Melissa throws out Muddles, inflicting damage and slow while linking nearby enemy heroes up to 6s. When there are linked enemies, Melissa will command Giggles to attack Muddles on her each Basic Attack, dealing the same amount of damage to the linked enemies. Linked enemies can break the link by moving out of the range."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Go Away!",
+   "desc": "Melissa commands Cuddles to release the field of Protection, dealing damage while blocking enemies from entering the field for 4s."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Go Away!",
+   "desc": "The field will also interrupt the enemy's movement skills. The field will disappear early if Melissa leaves the field. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/melissa",
+ "updated": "2026-12-19T00:25:56Z"
+}

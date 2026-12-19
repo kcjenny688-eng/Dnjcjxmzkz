@@ -1,0 +1,232 @@
+{
+ "slug": "aurora",
+ "name": "Aurora",
+ "title": "Maiden of the Glacier",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 48.91,
+ "pickRate": 0.73,
+ "banRate": 0.45,
+ "overview": "Aurora is a mid mage who turns Magic Power into longer lockdown, not just bigger damage. Pick her when the enemy has to walk into objectives and your team can protect a backline caster. Pick her into double assassin, Diggie, or long-range poke and the freeze becomes a liability instead of a win condition.",
+ "glance": {
+  "durability": 40,
+  "offense": 70,
+  "control": 100,
+  "difficulty": 20
+ },
+ "image": {
+  "portrait": "images/heroes/aurora.webp",
+  "banner": "images/banners/aurora.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_f9b2be0150361018bb98f941b9667c42.png"
+ },
+ "build": {
+  "name": "Mid Freeze Burst",
+  "cost": 12090,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "lightning-truncheon",
+    "name": "Lightning Truncheon",
+    "icon": "images/items/lightning-truncheon.webp"
+   },
+   {
+    "slug": "blood-wings",
+    "name": "Blood Wings",
+    "icon": "images/items/blood-wings.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Arcane Boots",
+    "over": "Rapid Boots",
+    "note": "Use when you need flat damage more than sustain: Arcane Boots give 10 Magic Penetration and 15 Magic Power, and Rapid Boots give 12 HP regen and 35 slow reduction."
+   },
+   {
+    "item": "Wishing Lantern",
+    "over": "Lightning Truncheon",
+    "note": "Use against a high-HP target in long fights: for each 900 Magic Damage you deal to a hero, a butterfly deals 8% of its current HP. The stats equal Lightning Truncheon."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Lightning Truncheon",
+    "note": "Use when one dive assassin can reach you before the second freeze lands. Frozen makes you untargetable and immune to damage for 2s (100s cooldown)."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "benedetta",
+    "name": "Benedetta",
+    "delta": 2.2,
+    "role": "Assassin/Fighter",
+    "tier": "B",
+    "note": "Benedetta's durability and kit give them a strong matchup advantage against Aurora throughout the game."
+   },
+   {
+    "slug": "yin",
+    "name": "Yin",
+    "delta": 1.9,
+    "role": "Fighter/Assassin",
+    "tier": "B",
+    "note": "Yin's durability and kit give them a strong matchup advantage against Aurora throughout the game."
+   },
+   {
+    "slug": "belerick",
+    "name": "Belerick",
+    "delta": 1.7,
+    "role": "Tank",
+    "tier": "A",
+    "note": "Belerick's durability and kit give them a strong matchup advantage against Aurora throughout the game."
+   },
+   {
+    "slug": "hirara",
+    "name": "Hirara",
+    "delta": 1.7,
+    "role": "Assassin",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "atlas",
+    "name": "Atlas",
+    "delta": 1.5,
+    "role": "Tank",
+    "tier": "B",
+    "note": "Atlas's durability and kit give them a strong matchup advantage against Aurora throughout the game."
+   },
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 6.7,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Slightly reduced the skill cooldowns in the early-to-mid game."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "BUFF",
+   "date": "Mar 11, 2026",
+   "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have reduced the cooldown of Skill 2."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "BUFF",
+   "date": "Dec 18, 2025",
+   "summary": "Aurora was slightly underperforming among Mages. Therefore, we've enhanced her overall ability scaling."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "NERF",
+   "date": "Nov 5, 2024",
+   "summary": "Aurora combines survival, crowd control, burst damage, and AOE damage, making her currently too powerful. We've decided to slightly reduce her control frequency."
+  },
+  {
+   "patch": "1.8.92b",
+   "type": "ADJ",
+   "date": "Jun 26, 2024",
+   "summary": "Aurora lacked control and damage in the mid and late game. Therefore, we have slightly reduced her skill cooldown."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "Aurora's overall damage is relatively weak compared to other Mages. We have decided to enhance her main damage skill."
+  },
+  {
+   "patch": "1.8.56b",
+   "type": "ADJ",
+   "date": "Feb 26, 2024",
+   "summary": "Aurora's Skill 2 is very easy to hit and has a great range, making it difficult for enemies to counter. We want to keep the offense of her Skill 2, but it shouldn't be too hard for enemies already in close proximity to counter her Skill 2."
+  },
+  {
+   "patch": "1.6.34",
+   "type": "ADJ",
+   "date": "Nov 25, 2021",
+   "summary": "The queen of frost should be able to cast her skills more freely, even when at full Passive stacks."
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "We have largely increased the extra damage Aurora could gain from equipment, with the aim of letting some Mages take the lead in battle during the late game. We expect to see Aurora become the main Magic Damage dealer of her team in the late game. We've also improved the feel of Aurora's abilities, making it easier for her to unleash 2-3-1 skill combos at high speed. Improved the feel of Skill 1 and skill combos."
+  },
+  {
+   "patch": "1.5.16",
+   "type": "ADJ",
+   "date": "Sep 20, 2020",
+   "summary": "Skill 1 Base damage"
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Skill 2 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/aurora",
+ "updated": "2026-12-19T00:23:42Z"
+}

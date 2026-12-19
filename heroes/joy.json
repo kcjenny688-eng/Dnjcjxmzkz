@@ -1,0 +1,237 @@
+{
+ "slug": "joy",
+ "name": "Joy",
+ "title": "Pirate Fairy",
+ "roles": [
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 50.04,
+ "pickRate": 0.28,
+ "banRate": 0.74,
+ "overview": "Joy is the highest-skill assassin in the roster after Fanny, and she punishes you for picking her into the wrong draft harder than almost any other hero. The game does not let you brute-force her: every fight is a rhythm test, and missing a beat costs the kill.",
+ "glance": {
+  "durability": 30,
+  "offense": 70,
+  "control": 10,
+  "difficulty": 90
+ },
+ "image": {
+  "portrait": "images/heroes/joy.webp",
+  "banner": "images/banners/joy.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_d3a3a55c22000ae78732fed8cba2efef.png"
+ },
+ "build": {
+  "name": "Jungle Pickoff Tempo",
+  "cost": 11960,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "genius-wand",
+    "name": "Genius Wand",
+    "icon": "images/items/genius-wand.webp"
+   },
+   {
+    "slug": "concentrated-energy",
+    "name": "Concentrated Energy",
+    "icon": "images/items/concentrated-energy.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "temporal-reign",
+    "name": "Temporal Reign",
+    "icon": "images/talents/temporal-reign.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Tough Boots",
+    "over": "Arcane Boots",
+    "note": "Use when control duration matters more than early magic penetration during the first dash chain."
+   },
+   {
+    "item": "Glowing Wand",
+    "over": "Wishing Lantern",
+    "note": "Use when shield, healing, or high-HP frontliners are keeping targets alive through the ultimate pulses."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Wishing Lantern",
+    "note": "Use when one late-game burst combo can kill Joy after she commits Beat Energy into the backline."
+   },
+   {
+    "item": "Immortality",
+    "over": "Wishing Lantern",
+    "note": "Use when the enemy can kill Joy in one burst and the team needs her alive: Immortal revives her after 2.5s with a shield."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "moskov",
+    "name": "Moskov",
+    "delta": 4.0,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "fredrinn",
+    "name": "Fredrinn",
+    "delta": 3.0,
+    "role": "Tank/Fighter",
+    "tier": "A",
+    "note": "Fredrinn's durability and kit give them a strong matchup advantage against Joy throughout the game."
+   },
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "delta": 2.8,
+    "role": "Marksman",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "melissa",
+    "name": "Melissa",
+    "delta": 2.6,
+    "role": "Marksman",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "cyclops",
+    "name": "Cyclops",
+    "delta": 2.6,
+    "role": "Mage",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "ruby",
+    "name": "Ruby",
+    "delta": 2.2,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "Ruby's CC abilities disrupt Joy's aggressive playstyle, preventing clean dives and resets."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "1.9.91",
+   "type": "NERF",
+   "date": "Jul 2, 2025",
+   "summary": "Reduced damage output in the mid to late game when the Ultimate is unavailable."
+  },
+  {
+   "patch": "1.9.64c",
+   "type": "NERF",
+   "date": "May 14, 2025",
+   "summary": "Reduced damage output in mid-to-late game when Ultimate is unavailable."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "BUFF",
+   "date": "Nov 5, 2024",
+   "summary": "We hope to reduce Joy's damage time to increase her burst capabilities and make her more like an Assassin."
+  },
+  {
+   "patch": "1.8.78c",
+   "type": "ADJ",
+   "date": "May 27, 2024",
+   "summary": "Increased her Jungling Speed in the early game, and reduced her Ultimate cooldown."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Joy can cast her Ultimate after getting enough Beat Energy, and the control immunity makes it difficult for enemy heroes to counter it. We want to remove the control immunity, making Joy players to be more cautious when entering a fight. Her Ultimate damage will also be increased for balance"
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "Experimental adjustments: We wanted to make it easier for Joy's opponents to deal with her, while at the same time making her less difficult to play. Joy's enemy can now interrupt her Skill 2 with CCs. Joy should now look for the right time to enter the fight. But she still has options if her Skill 2 is interrupted."
+  },
+  {
+   "patch": "1.7.82b",
+   "type": "ADJ",
+   "date": "Jun 4, 2023",
+   "summary": "Joy is still putting too much pressure on her opponents in the early to mid game with little effort."
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "Reduced Joy's early and mid game performance."
+  },
+  {
+   "patch": "1.7.68",
+   "type": "ADJ",
+   "date": "Mar 22, 2023",
+   "summary": "Joy has impressive durability, but her burst potential is a bit lacking in the mid-to-late game. As such, we're making it harder for her to gain durability while increasing her damage to fit her role as an Assassin."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "Slightly reduced Joy's early game survivability"
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "An electrifying Leonin girl. Will be available on November 18."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/joy",
+ "updated": "2026-12-19T00:25:12Z"
+}

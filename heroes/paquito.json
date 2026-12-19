@@ -1,0 +1,349 @@
+{
+ "slug": "paquito",
+ "name": "Paquito",
+ "title": "The Heavenly Fist",
+ "roles": [
+  "Fighter",
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.89,
+ "pickRate": 1.06,
+ "banRate": 7.42,
+ "overview": "Paquito is not a comfort blind pick anymore. He is a tempo fighter who turns one clean stack cycle into lane control, river priority, and backline pressure, but only when the draft gives him targets he can actually stay on top of. If the enemy comp can deny dashes on reaction, the hero stops looking unfair very quickly.",
+ "glance": {
+  "durability": 60,
+  "offense": 50,
+  "control": 40,
+  "difficulty": 90
+ },
+ "image": {
+  "portrait": "images/heroes/paquito.webp",
+  "banner": "images/banners/paquito.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_5ab87805b9107b126a3bab64a8a199ad.png"
+ },
+ "build": {
+  "name": "EXP Sustain Combo",
+  "cost": 11260,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "hunter-strike",
+    "name": "Hunter Strike",
+    "icon": "images/items/hunter-strike.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "fighter",
+   "name": "Emblem Fighter Emblem",
+   "icon": "images/emblems/fighter.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Warrior Boots",
+    "over": "Tough Boots",
+    "note": "Use against physical EXP lanes with light crowd control where Valor stacks decide the first two waves."
+   },
+   {
+    "item": "Brute Force Breastplate",
+    "over": "Malefic Roar",
+    "note": "Use when you are starting fights often and need stacking movement speed, control-duration reduction, and durability before armor penetration."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Malefic Roar",
+    "note": "Use against shield or regen-heavy front lines before they stack enough Physical Defense to make Malefic Roar mandatory."
+   },
+   {
+    "item": "Oracle",
+    "over": "Immortality",
+    "note": "Use when repeated skirmishes matter more than one final revive and your stacked Heavy Left Punch shields decide the trade."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "esmeralda",
+    "name": "Esmeralda",
+    "delta": 2.8,
+    "role": "Tank/Mage",
+    "tier": "C",
+    "note": "Esmeralda's durability and kit give them a strong matchup advantage against Paquito throughout the game."
+   },
+   {
+    "slug": "khufra",
+    "name": "Khufra",
+    "delta": 2.6,
+    "role": "Tank",
+    "tier": "S",
+    "note": "Khufra's crowd control can lock down Paquito's mobility, shutting down engages before they start."
+   },
+   {
+    "slug": "fredrinn",
+    "name": "Fredrinn",
+    "delta": 1.8,
+    "role": "Tank/Fighter",
+    "tier": "A",
+    "note": "Across Paquito's matchups, Paquito is weakest once matches pass 16 minutes. Take the game long with Fredrinn."
+   },
+   {
+    "slug": "melissa",
+    "name": "Melissa",
+    "delta": 1.8,
+    "role": "Marksman",
+    "tier": "A",
+    "note": "Across Paquito's matchups, Paquito is weakest once matches pass 16 minutes. Take the game long with Melissa."
+   },
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 1.7,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Phoveus's durability and kit give them a strong matchup advantage against Paquito throughout the game."
+   },
+   {
+    "slug": "natalia",
+    "name": "Natalia",
+    "delta": 3.6,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Across Paquito's matchups, Paquito is strongest in the early game. Control the tempo against Natalia before the game opens up."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "NERF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments. However, Paquito was already strong in this patch, so we've reduced his early-game physical bonus to balance this change."
+  },
+  {
+   "patch": "2.2.16",
+   "type": "NERF",
+   "date": "Sep 16, 2026",
+   "summary": "To prevent Paquito from snowballing too quickly and zoning enemies out of lane, we've slightly reduced his early-to-mid-game burst damage."
+  },
+  {
+   "patch": "2.1.88",
+   "type": "NERF",
+   "date": "Jun 17, 2026",
+   "summary": "We're happy to see Paquito back in action, but he's currently a bit too strong. We've slightly reduced his early-to-mid game combat and lane-clearing power, but he remains a strong pick."
+  },
+  {
+   "patch": "2.1.67a",
+   "type": "BUFF",
+   "date": "May 14, 2026",
+   "summary": "As an agile boxer, Paquito is meant to excel at kiting in lane and engaging teamfights in the late game. Therefore, we've increased his skill ceiling and lane-pushing capabilities."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "BUFF",
+   "date": "Dec 18, 2025",
+   "summary": "To let this skill-based Fighter unleash combos more frequently, we've made adjustments."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "Paquito has low error tolerance in the mid and late game when his skills miss, so we've reduced the overall cooldowns of his skill set."
+  },
+  {
+   "patch": "1.8.66",
+   "type": "ADJ",
+   "date": "Mar 13, 2024",
+   "summary": "Slightly increased his early-game damage to make him more competitive against other Fighters."
+  },
+  {
+   "patch": "1.8.56",
+   "type": "ADJ",
+   "date": "Jan 31, 2024",
+   "summary": "By changing the width of Paquito's Skill 2 and Ultimate to be identical to his Skill 1, we hope that players will now land his skills more consistently with a better hit rate."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Slightly reduced his mobility."
+  },
+  {
+   "patch": "1.7.68",
+   "type": "ADJ",
+   "date": "Mar 22, 2023",
+   "summary": "We've slightly buffed Paquito's durability in the mid and late game to fit his role as a fighter."
+  },
+  {
+   "patch": "1.7.58",
+   "type": "ADJ",
+   "date": "Feb 14, 2023",
+   "summary": "Paquito has been underperforming in the hands of most players, so we're buffing him slightly."
+  },
+  {
+   "patch": "1.7.32c",
+   "type": "ADJ",
+   "date": "Nov 30, 2022",
+   "summary": "Slightly reduced Paquito's mobility."
+  },
+  {
+   "patch": "1.7.20b",
+   "type": "ADJ",
+   "date": "Oct 24, 2022",
+   "summary": "Paquito's Burst damage is a little too much in the current version, so we've decided to tone down his damage-dealing capabilities."
+  },
+  {
+   "patch": "1.6.94",
+   "type": "ADJ",
+   "date": "Jun 28, 2022",
+   "summary": "A decent Physical Attack boost sees Paquito's Jab packing even more of a punch."
+  },
+  {
+   "patch": "1.6.34",
+   "type": "ADJ",
+   "date": "Nov 25, 2021",
+   "summary": "Early to mid game damage reduced."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "We're further nerfing the boxing champion's performance in higher play."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "The boxing champion's still terrorizing his enemies."
+  },
+  {
+   "patch": "1.5.96",
+   "type": "ADJ",
+   "date": "Jul 19, 2021",
+   "summary": "Stacked Basic Attacks provided Paquito with an extremely powerful close combat ability, so we changed how his attacks are stacked, making sure his enemy can better counter him when Paquito's skills are all in cooldown. To balance out the adjustment, we made it easier to trigger enhanced attacks, ensuring that Paquito can be best prepared for combat before he enters the battlefield."
+  },
+  {
+   "patch": "1.5.78",
+   "type": "ADJ",
+   "date": "May 10, 2021",
+   "summary": "The Champ's been pulling no punches and performing well with his combo Ultimates, a lot for enemies to handle. We hope that limiting his Ultimate's offensive capacities and control effects, while slightly strengthening other skills, will give this legend more options on the battlefield."
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "After surveys and data analysis, we've decided to nerf Paquito's ability to exert solo pressure in the early game as necessary. Along with this we've also slightly increased his all-round capabilities in late-game teamfights, making him slightly easier to use."
+  },
+  {
+   "patch": "1.5.46",
+   "type": "NEW",
+   "date": "Jan 12, 2021",
+   "summary": "A firm and righteous champion."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Champ Stance",
+   "desc": "Paquito builds stacks when damaging enemies with his Basic Attacks or casting skills. Once 4 stacks have been reached, he enters Champ Stance, enhancing Paquito's next skill and skipping its cooldown while reducing Basic Attack damage. Using any enhanced skill will increase Paquito's Movement Speed."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Heavy Left Punch",
+   "desc": "Paquito throws forth a heavy blow, dealing Physical Damage to the target. If the skill hits a hero unit, he gains a Shield."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Heavy Left Punch",
+   "desc": "Enhanced"
+  },
+  {
+   "label": "Skill 1",
+   "name": "Heavy Left Punch",
+   "desc": "Gives Paquito's blow even more striking force, dealing higher damage and providing more Shields (which can be stacked on the Shields gained before the enhancement)."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Jab",
+   "desc": "Paquito dashes forth and throws a jab, dealing Physical Damage to all enemies within area of effect."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Jab",
+   "desc": "Enhanced"
+  },
+  {
+   "label": "Skill 2",
+   "name": "Jab",
+   "desc": "Gives Paquito's jab even more striking force, dealing higher Physical Damage to enemies within area of effect. Jab deals no damage to targets in your path and stops only when hitting a hero or creep. (It passes through minions.)"
+  },
+  {
+   "label": "Ultimate",
+   "name": "Knockout Strike",
+   "desc": "Paquito launches an elbow strike to all enemies in front, dealing Physical Damage and pushing them to the destination. He then swings a haymaker at rapid speed, dealing Physical Damage and slowing targets, as he darts back."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Knockout Strike",
+   "desc": "Enhanced"
+  },
+  {
+   "label": "Ultimate",
+   "name": "Knockout Strike",
+   "desc": "Having pushed enemies to the destination, Paquito launches an uppercut, dealing Physical Damage and knocking his enemies airborne instead of slowing them. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/paquito",
+ "updated": "2026-12-19T00:26:09Z"
+}

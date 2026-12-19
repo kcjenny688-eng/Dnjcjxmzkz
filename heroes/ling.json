@@ -1,0 +1,354 @@
+{
+ "slug": "ling",
+ "name": "Ling",
+ "title": "Cyan Finch",
+ "roles": [
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 52.17,
+ "pickRate": 0.71,
+ "banRate": 0.71,
+ "overview": "Ling is not a blind-pick assassin right now. He is a conditional jungle carry whose games are won before the first teamfight, when the draft either gives him safe blue buff cycles and open backline angles or denies both and turns him into a wall-hopping spectator.",
+ "glance": {
+  "durability": 50,
+  "offense": 60,
+  "control": 30,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/ling.webp",
+  "banner": "images/banners/ling.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_017bade52b9fc94bbc12615de6d75c08.png"
+ },
+ "build": {
+  "name": "Jungle Crit Reset Default",
+  "cost": 12530,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "berserkers-fury",
+    "name": "Berserker's Fury",
+    "icon": "images/items/berserkers-fury.webp"
+   },
+   {
+    "slug": "haass-claws",
+    "name": "Haas's Claws",
+    "icon": "images/items/haass-claws.webp"
+   },
+   {
+    "slug": "endless-battle",
+    "name": "Endless Battle",
+    "icon": "images/items/endless-battle.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "fatal",
+    "name": "Fatal",
+    "icon": "images/talents/fatal.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "war-cry",
+    "name": "War Cry",
+    "icon": "images/talents/war-cry.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Magic Boots",
+    "over": "Tough Boots",
+    "note": "Use when the enemy draft lacks reliable knockdown control and shorter Finch Poise cycles matter more than tenacity."
+   },
+   {
+    "item": "Immortality",
+    "over": "Malefic Roar",
+    "note": "Use for final Lord fights when one revive protects Ling's wall exit better than another armor-piercing damage slot."
+   },
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Malefic Roar",
+    "note": "Use against magic burst that can catch Ling after Tempest of Blades ends but before he reaches the next wall."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Malefic Roar",
+    "note": "Use against burst that can kill Ling right after he lands. Frozen gives 2s of untargetable damage immunity, but Ling cannot move or cast skills while frozen."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "natalia",
+    "name": "Natalia",
+    "delta": 5.5,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "saber",
+    "name": "Saber",
+    "delta": 4.3,
+    "role": "Assassin",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "karina",
+    "name": "Karina",
+    "delta": 3.3,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "floryn",
+    "name": "Floryn",
+    "delta": 3.1,
+    "role": "Support",
+    "tier": "S",
+    "note": "Floryn's protective abilities and vision control make it difficult for Ling to find isolated targets."
+   },
+   {
+    "slug": "lukas",
+    "name": "Lukas",
+    "delta": 3.0,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Lukas's sustain and durability allow them to outlast Ling's burst combos and win extended trades."
+   },
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "delta": 2.9,
+    "role": "Marksman",
+    "tier": "S",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "BUFF",
+   "date": "Jun 17, 2026",
+   "summary": "Slightly improved the hero's early-to-mid game jungling clear speed and damage."
+  },
+  {
+   "patch": "2.1.40a",
+   "type": "BUFF",
+   "date": "Dec 31, 2025",
+   "summary": "Increased Ling's combat capability in the mid to late game."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "Due to the new Resilience effect affecting Airborne, enemies can escape more easily after being knocked airborne. We're adding a Slow Effect to compensate for this change."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "NERF",
+   "date": "Nov 5, 2024",
+   "summary": "After the previous nerf, Ling's damage output in the late game is still too high."
+  },
+  {
+   "patch": "1.9.06",
+   "type": "ADJ",
+   "date": "Jul 31, 2024",
+   "summary": "With Tanks taking less of the Jungle, Ling has become the main role in the Jungle. We have reduced his damage in the late game to keep him balanced."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Ling is weak in the early and mid game and can't get instant kills in the late game, so we adjusted the damage ratio of his skills and his Basic Attack, which hopefully will help him deal more damage in the early game but reduce his sustained damage in the late game. Now, Ling needs offensive and Crit equipment more, and given his Attack Speed is less rewarding, so we have reset his recommended builds. Also reduced the Energy Cost of some skills to match the purple Buff adjustment"
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "Slightly increased Ling's Crit Damage."
+  },
+  {
+   "patch": "1.8.08",
+   "type": "ADJ",
+   "date": "Aug 8, 2023",
+   "summary": "With the Talent and equipment changes, it's easier for Ling to get extra Crit Chance. Our goal is for Ling to use or work toward stacking Crit Chance rather than focusing on Attack Speed."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "The Cyan Finch's been running rampant with his superb Lightness Skill. Instead of nerfing his mobility tools, we're lowering his base durability to make him more vulnerable in battle."
+  },
+  {
+   "patch": "1.6.94b",
+   "type": "ADJ",
+   "date": "Jul 12, 2022",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.6.94",
+   "type": "ADJ",
+   "date": "Jun 28, 2022",
+   "summary": "With his enhanced critical power. Ling's been posing too high a threat to low-HP enemies. We're lowing his damage to give the victims a chance to get away."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "We're shifting some of Ling's mobility power to damage to make him more viable in lower play."
+  },
+  {
+   "patch": "1.6.26b",
+   "type": "ADJ",
+   "date": "Nov 1, 2021",
+   "summary": "Ling's been roaming too freely between lanes."
+  },
+  {
+   "patch": "1.5.78",
+   "type": "ADJ",
+   "date": "May 10, 2021",
+   "summary": "Skill 2 Base Damage"
+  },
+  {
+   "patch": "1.5.70",
+   "type": "ADJ",
+   "date": "Apr 12, 2021",
+   "summary": "Ling's incredible lightness skill has reached new heights, too. Now, he can readjust himself even more quickly atop walls."
+  },
+  {
+   "patch": "1.5.46",
+   "type": "ADJ",
+   "date": "Jan 12, 2021",
+   "summary": "In the last patch, we increased Ling's Energy Regen to offset the effect of the burst nerf. However, this adjustment brought about a much bigger effect in the Official Server than the Advanced Server. Considering the overall balance, we decided to revert this boost from 2 to 1. We are deeply sorry for all inconvenience caused. We will be more sensible and careful in assessing every adjustment to avoid similar problems."
+  },
+  {
+   "patch": "1.5.38b",
+   "type": "ADJ",
+   "date": "Jan 4, 2021",
+   "summary": "Initially, we had nerfed Ling's burst to reduce the difficulty in dealing with him, but it turned out undesired together with the adjustments to his buffs. This caused a rather unacceptable impact on the gameplay of Ling. Therefore, we decided to keep the burst nerf and largely increase his Energy Regen speed, to enhance Ling's sustainability."
+  },
+  {
+   "patch": "1.5.38",
+   "type": "ADJ",
+   "date": "Dec 15, 2020",
+   "summary": "Ling had an unparalleled ability to kill in the mid and late game, so we've increased his Energy Cost to make him more prudent in using skills."
+  },
+  {
+   "patch": "1.5.24",
+   "type": "ADJ",
+   "date": "Oct 25, 2020",
+   "summary": "As the laning difference gradually became clear, Ling's mobility and high burst made him overpowered when jungling, especially in the high-rank matches, so we have to nerf him again. \"Sorry, bro.\""
+  },
+  {
+   "patch": "1.5.08",
+   "type": "ADJ",
+   "date": "Aug 25, 2020",
+   "summary": "We believe it is reasonable for Ling to have high damage, but we also hope that the opponents can deal with Ling's assassination to some extent."
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.76",
+   "type": "ADJ",
+   "date": "May 12, 2020",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.4.70",
+   "type": "ADJ",
+   "date": "Apr 21, 2020",
+   "summary": "We believe it makes more sense to have Ling relatively weaker in the early game, given his dominance in the late game. From there, we decided to lower the crit chance on his passive once more, so that he farms reasonably slower."
+  },
+  {
+   "patch": "1.4.50",
+   "type": "ADJ",
+   "date": "Feb 11, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.36",
+   "type": "ADJ",
+   "date": "Dec 17, 2019",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.4.20",
+   "type": "NEW",
+   "date": "Oct 15, 2019",
+   "summary": "Diamond 599, BP 32000, Launch week 30% Diamonds OFF. Available from November 2nd. (Server Time). Hero Specialty: A nimble assassin."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Cloud Walker",
+   "desc": "Ling's superb lightness skill helps him leap from wall to wall. When resting on the wall, Ling restores extra Lightness Points per second. Every time Ling deals damage to enemies, he restores extra Lightness Points. Ling's lightness skill grants him Crit Chance, but decreases his Crit Damage"
+  },
+  {
+   "label": "Skill 1",
+   "name": "Active",
+   "desc": "Ling casts his Qinggong (lightness skill), leaping to the designated wall, entering camouflaged state and restoring Lightness Points more quickly. Ling will end the camouflaged state when he receives damage. He will fall down to the ground when controlled. The CD resets and the Camouflage State refreshes when using this skill to jump from one wall to another."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Defiant Sword",
+   "desc": "Ling charges in a designated direction to stab nearby enemies at his destination. If Ling casts this skill when he is on the wall, he will dash to a designated spot on the ground, dealing Damage to enemies within a small area and slowing them down. If this attack deals crit damage, enemies within the area will suffer additional movement speed reduction. \"Defiant Sword\" can trigger ATK Effects as Basic Attack and can restore HP for Ling each time hits an enemy."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Tempest of Blades",
+   "desc": "Ling leaps up and casts his superb sword skill for 1.5s, during which he becomes invincible and can move freely, dealing Damage to enemies within the area of effect, knocking the primary target into the air, and generating a Sword Field. At the edge of the Sword Field, there will be 4 field eyes \"Tempest of Blades\". By touching the field eye, Ling can reset the CD of \"Defiant Sword\" and restore 5 Lightness Points. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/ling",
+ "updated": "2026-12-19T00:25:33Z"
+}

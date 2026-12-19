@@ -1,0 +1,221 @@
+{
+ "slug": "kadita",
+ "name": "Kadita",
+ "title": "Ocean Goddess",
+ "roles": [
+  "Mage",
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 50.79,
+ "pickRate": 0.8,
+ "banRate": 2.48,
+ "overview": "Kadita is a burst assassin hiding inside a mage's role slot. Her entire kit exists to land one scripted combo on one squishy target, and her draft value collapses the moment the enemy team has a reliable answer. This guide covers when she is the right lock, how to execute the combo, and why most Kadita losses come from playing her like a normal mid laner.",
+ "glance": {
+  "durability": 40,
+  "offense": 80,
+  "control": 80,
+  "difficulty": 60
+ },
+ "image": {
+  "portrait": "images/heroes/kadita.webp",
+  "banner": "images/banners/kadita.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_99c0a77d0e01b06ad3f4351f8ef2869c.png"
+ },
+ "build": {
+  "name": "Mid Pickoff Default",
+  "cost": 12040,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "lightning-truncheon",
+    "name": "Lightning Truncheon",
+    "icon": "images/items/lightning-truncheon.webp"
+   },
+   {
+    "slug": "genius-wand",
+    "name": "Genius Wand",
+    "icon": "images/items/genius-wand.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "blood-wings",
+    "name": "Blood Wings",
+    "icon": "images/items/blood-wings.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "pull-yourself-together",
+    "name": "Pull Yourself Together",
+    "icon": "images/talents/pull-yourself-together.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "petrify",
+   "name": "Petrify",
+   "icon": "images/spells/petrify.webp"
+  },
+  "swaps": [
+   {
+    "item": "Winter Crown",
+    "over": "Blood Wings",
+    "note": "Use when the enemy can punish Kadita after Rough Waves returns her to the fight."
+   },
+   {
+    "item": "Glowing Wand",
+    "over": "Genius Wand",
+    "note": "Use against healer, shield, or sustain drafts where Lifebane matters more than flat Magic Defense reduction."
+   },
+   {
+    "item": "Tough Boots",
+    "over": "Arcane Boots",
+    "note": "Use against chain control or early magic poke that can stop Kadita from reaching the flank."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "marcel",
+    "name": "Marcel",
+    "delta": 2.9,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "alice",
+    "name": "Alice",
+    "delta": 2.0,
+    "role": "Tank/Mage",
+    "tier": "B",
+    "note": "Alice's durability and kit give them a strong matchup advantage against Kadita throughout the game."
+   },
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 1.8,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Phoveus's sustain and durability allow them to outlast Kadita's burst combos and win extended trades."
+   },
+   {
+    "slug": "zhuxin",
+    "name": "Zhuxin",
+    "delta": 1.7,
+    "role": "Mage",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "faramis",
+    "name": "Faramis",
+    "delta": 1.6,
+    "role": "Support/Mage",
+    "tier": "C",
+    "note": "Faramis's protective abilities and vision control make it difficult for Kadita to find isolated targets."
+   },
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 4.8,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Kadita's burst damage output overwhelms Lolita's protective abilities in team fights."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.16",
+   "type": "ADJ",
+   "date": "Sep 16, 2026",
+   "summary": "Increased Kadita's Movement Speed when roaming to the side lane in the early-to-mid game."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "ADJ",
+   "date": "Mar 11, 2026",
+   "summary": "Adjusted the hero to align with Mage Attributes adjustments."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "Optimized the control experience of each skill to make it more comfortable for her to chain combos."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "BUFF",
+   "date": "Nov 5, 2024",
+   "summary": "To compensate for the reduced airborne duration, we've optimized the casting experience of various skills, ensuring smooth combo execution even with the reduced airborne duration."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Reduced her burst damage in early game."
+  },
+  {
+   "patch": "1.6.34",
+   "type": "ADJ",
+   "date": "Nov 25, 2021",
+   "summary": "The mermaid princess is able to surf around at an even higher speed."
+  },
+  {
+   "patch": "1.5.16",
+   "type": "ADJ",
+   "date": "Sep 20, 2020",
+   "summary": "Skill 1 Base damage"
+  },
+  {
+   "patch": "1.4.28",
+   "type": "ADJ",
+   "date": "Nov 19, 2019",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Ultimate Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/kadita",
+ "updated": "2026-12-19T00:25:06Z"
+}

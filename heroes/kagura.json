@@ -1,0 +1,226 @@
+{
+ "slug": "kagura",
+ "name": "Kagura",
+ "title": "Onmyouji Master",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 51.08,
+ "pickRate": 0.73,
+ "banRate": 1.33,
+ "overview": "Kagura is a displacement mage who happens to deal damage. Every other mid is priced on the burst they throw; Kagura is priced on the ground she controls with the Seimei Umbrella. The pick is only correct when your team specifically needs a pocket assassin who does not require peel to land her combo.",
+ "glance": {
+  "durability": 30,
+  "offense": 90,
+  "control": 40,
+  "difficulty": 90
+ },
+ "image": {
+  "portrait": "images/heroes/kagura.webp",
+  "banner": "images/banners/kagura.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_da424b020b8ac8235d64a1b8a09aa749.png"
+ },
+ "build": {
+  "name": "Mid Lantern Burst",
+  "cost": 12190,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "genius-wand",
+    "name": "Genius Wand",
+    "icon": "images/items/genius-wand.webp"
+   },
+   {
+    "slug": "lightning-truncheon",
+    "name": "Lightning Truncheon",
+    "icon": "images/items/lightning-truncheon.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "icon": "images/talents/weapon-master.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flameshot",
+   "name": "Flameshot",
+   "icon": "images/spells/flameshot.webp"
+  },
+  "swaps": [
+   {
+    "item": "Blood Wings",
+    "over": "Holy Crystal",
+    "note": "Use when late fights are decided by surviving the first dive after the umbrella combo lands. Blood Wings gives a shield that comes back 20s after it is damaged."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Holy Crystal",
+    "note": "Use when a dive hero such as Phoveus, Freya, or Harith (the strongest measured counters of Kagura) can reach you before you retrieve the umbrella. Frozen makes you untargetable for 2s."
+   },
+   {
+    "item": "Glowing Wand",
+    "over": "Genius Wand",
+    "note": "Use when the enemy relies on healing or shields. Lifebane cuts their Shield and HP Regen to 60% for 3s, and Scorch burns 1% of Max HP each second."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "chip",
+    "name": "Chip",
+    "delta": 2.7,
+    "role": "Support/Tank",
+    "tier": "C",
+    "note": "Chip's durability and kit give them a strong matchup advantage against Kagura throughout the game."
+   },
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 2.1,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Across Kagura's matchups, Kagura is weakest once matches pass 16 minutes. Take the game long with Phoveus."
+   },
+   {
+    "slug": "freya",
+    "name": "Freya",
+    "delta": 2.0,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Freya's durability and kit give them a strong matchup advantage against Kagura throughout the game."
+   },
+   {
+    "slug": "esmeralda",
+    "name": "Esmeralda",
+    "delta": 1.9,
+    "role": "Tank/Mage",
+    "tier": "C",
+    "note": "Esmeralda's durability and kit give them a strong matchup advantage against Kagura throughout the game."
+   },
+   {
+    "slug": "harith",
+    "name": "Harith",
+    "delta": 1.8,
+    "role": "Mage",
+    "tier": "C",
+    "note": "Kagura performs well against these heroes. Consider picking Kagura when you see them on the enemy team."
+   },
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 4.1,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Across Kagura's matchups, Kagura is strongest in the early game. Control the tempo against Lolita before the game opens up."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.23",
+   "type": "ADJ",
+   "date": "Nov 11, 2026",
+   "summary": "Optimized the visual indicator for the maximum separation distance between the Seimei Umbrella and Kagura."
+  },
+  {
+   "patch": "2.2.16",
+   "type": "BUFF",
+   "date": "Sep 16, 2026",
+   "summary": "Improved the feel of controlling the Seimei Umbrella when Kagura repositions in battle."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "BUFF",
+   "date": "Mar 11, 2026",
+   "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution: enhanced early-game laning and wave clearing; reduced Ultimate cooldown and damage."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "As Kagura is a high-difficulty burst-type Mage with high mobility, we want to give her more opportunities to find her rhythm and pull off highlight-worthy plays in the early and mid game."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "Compared to the risk Kagura takes when performing combos, her burst damage is relatively low. Therefore, we greatly increased the benefit of the Ultimate and lane-clearing ability in the early game to make her more competitive."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Adjusted Kagura's base Magic Defense so it's now the same as most heroes"
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "Early game performance slightly increased."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "The main goal of this revamp is to lower Kagura's control difficulty while maintaining some of her high skill cap. We also gave Kagura and her Seimei Umbrella a brand new look. For Skill 1, we mainly increased Seimei Umbrella's flying speed and damage radius and optimized the skill's indicator to boost the skill's hit rate. For the Ultimate, although Kagura's previous Ultimate when without Seimei Umbrella is quite unique, it was difficult to control and the gains weren't stable enough. Therefore, we tweaked the skill a bit to make the pull of the second attack suitable for more situations and provide more room for tactics and imaginative gameplay. We also fixed the issue where the skill couldn't benefit from equipment's special effects. To balance out the gains from the above adjustments, we slightly lowered her slow and damage in the mid and late games. Despite the lowered control difficulty, Kagura still has a high skill cap, which allows pro players to spam crowd control and damage in team fights. We hope more players may enjoy her charm."
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.20",
+   "type": "ADJ",
+   "date": "Oct 15, 2019",
+   "summary": "Skill 2 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/kagura",
+ "updated": "2026-12-19T00:25:07Z"
+}

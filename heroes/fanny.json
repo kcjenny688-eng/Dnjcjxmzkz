@@ -1,0 +1,285 @@
+{
+ "slug": "fanny",
+ "name": "Fanny",
+ "title": "Blade Dancer",
+ "roles": [
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 42.58,
+ "pickRate": 0.67,
+ "banRate": 2.1,
+ "overview": "Fanny does not walk. The moment she stops flying, she stops being Fanny. Every other assassin approaches from bushes or fog, but Fanny approaches from the air, and the mechanical demands of keeping her airborne are why most players who lock her end up feeding.",
+ "glance": {
+  "durability": 60,
+  "offense": 70,
+  "control": 10,
+  "difficulty": 100
+ },
+ "image": {
+  "portrait": "images/heroes/fanny.webp",
+  "banner": "images/banners/fanny.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_3391df36d6dcc54dd1c417098e15ec59.png"
+ },
+ "build": {
+  "name": "Jungle Pickoff Default",
+  "cost": 11820,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "blade-of-the-heptaseas",
+    "name": "Blade of the Heptaseas",
+    "icon": "images/items/blade-of-the-heptaseas.webp"
+   },
+   {
+    "slug": "malefic-roar",
+    "name": "Malefic Roar",
+    "icon": "images/items/malefic-roar.webp"
+   },
+   {
+    "slug": "rose-gold-meteor",
+    "name": "Rose Gold Meteor",
+    "icon": "images/items/rose-gold-meteor.webp"
+   },
+   {
+    "slug": "sea-halberd",
+    "name": "Sea Halberd",
+    "icon": "images/items/sea-halberd.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "rupture",
+    "name": "Rupture",
+    "icon": "images/talents/rupture.webp"
+   },
+   {
+    "slug": "festival-of-blood",
+    "name": "Festival Of Blood",
+    "icon": "images/talents/festival-of-blood.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Immortality",
+    "over": "Blade Of Despair",
+    "note": "Use when the enemy team can kill Fanny first in a team fight and a second life is worth more than the last burst item."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Sea Halberd",
+    "note": "Use when the enemy team has no healing or shields, so Sea Halberd has no target. The active makes Fanny untargetable for 2s."
+   },
+   {
+    "item": "Athenas Shield",
+    "over": "Rose Gold Meteor",
+    "note": "Use against heavy magic damage. Athena's Shield gives 48 Magic Defense and cuts magic damage by 25%."
+   },
+   {
+    "item": "Warrior Boots",
+    "over": "Tough Boots",
+    "note": "Use when physical damage, not crowd control, is the main reason Fanny dies in a fight."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "moskov",
+    "name": "Moskov",
+    "delta": 3.0,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Across Fanny's matchups, Fanny is weakest in the early game. Apply pressure with Moskov before Fanny can scale."
+   },
+   {
+    "slug": "franco",
+    "name": "Franco",
+    "delta": 2.8,
+    "role": "Tank",
+    "tier": "D",
+    "note": "Across Fanny's matchups, Fanny is weakest in the early game. Apply pressure with Franco before Fanny can scale."
+   },
+   {
+    "slug": "badang",
+    "name": "Badang",
+    "delta": 2.7,
+    "role": "Fighter",
+    "tier": "B",
+    "note": "Across Fanny's matchups, Fanny is weakest in the early game. Apply pressure with Badang before Fanny can scale."
+   },
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "delta": 2.7,
+    "role": "Marksman",
+    "tier": "S",
+    "note": "Across Fanny's matchups, Fanny is weakest in the early game. Apply pressure with Bruno before Fanny can scale."
+   },
+   {
+    "slug": "kalea",
+    "name": "Kalea",
+    "delta": 2.6,
+    "role": "Support/Fighter",
+    "tier": "A",
+    "note": "Across Fanny's matchups, Fanny is weakest in the early game. Apply pressure with Kalea before Fanny can scale."
+   },
+   {
+    "slug": "chou",
+    "name": "Chou",
+    "delta": 2.5,
+    "role": "Fighter",
+    "tier": "D",
+    "note": "Across Fanny's matchups, Fanny is weakest in the early game. Apply pressure with Chou before Fanny can scale."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "1.9.90",
+   "type": "ADJ",
+   "date": "Jun 18, 2025",
+   "summary": "Fanny should be a hero with high skill requirements and a high skill ceiling, but currently her mobility doesn't match her energy costs. We're adjusting the energy consumption of her different skills to better balance her risk and reward."
+  },
+  {
+   "patch": "1.9.64b",
+   "type": "NERF",
+   "date": "Apr 22, 2025",
+   "summary": "Fanny is proving difficult to counter across all ranks. We've decided to make some adjustments to weaken her, improving counterplay options against her."
+  },
+  {
+   "patch": "1.9.42",
+   "type": "NERF",
+   "date": "Dec 18, 2024",
+   "summary": "Over time, Fanny's strength increase after the changes exceeded expectations, making her a bit too mobile. Therefore, we slightly adjusted her Energy Regen to achieve a more balanced experience."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "ADJ",
+   "date": "Nov 5, 2024",
+   "summary": "We consider Fanny to be a high-difficulty hero with great potential. Therefore, we've fixed the issue where her Ultimate was triggering Skill 1 indiscriminately, and reduced the damage of directly casting her Ultimate. However, considering Fanny's current win rate isn't very high, we've also increased her sustained combat ability."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Reduced the Energy Cost of some skills to match the purple Buff adjustment."
+  },
+  {
+   "patch": "1.8.47b",
+   "type": "ADJ",
+   "date": "Jan 10, 2024",
+   "summary": "We've adjusted Fanny's damage to make her use Skill 1 to deal damage more often and allow her to use her ultimate as a finisher more easily."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "The recent changes to the Jungling mechanics and equipment were a buff to Fanny, so we're nerfing her Passive to not make her too strong in the new meta."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Slightly reduced Fanny's Base Damage to optimize her performance in mid and high-rank plays."
+  },
+  {
+   "patch": "1.7.58",
+   "type": "ADJ",
+   "date": "Feb 14, 2023",
+   "summary": "Fanny is being countered more in high-ranked play now that her movement skill can be interrupted with knock airborne effects, so we're increasing her durability."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Slightly reduced Fanny's durability to give her opponents a better chance against her."
+  },
+  {
+   "patch": "1.6.72",
+   "type": "ADJ",
+   "date": "Apr 11, 2022",
+   "summary": "Fanny's been flying too freely across the battlefield, so we're putting a 'brake' on her swings."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "Fanny's now able to zoom around more freely and better adjust her state at the spawn point."
+  },
+  {
+   "patch": "1.6.18b",
+   "type": "ADJ",
+   "date": "Sep 27, 2021",
+   "summary": "Energy cost slightly reduced."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "Skill 1 Energy Cost"
+  },
+  {
+   "patch": "1.6.10",
+   "type": "ADJ",
+   "date": "Aug 23, 2021",
+   "summary": "Skill 1 Base Damage"
+  },
+  {
+   "patch": "1.5.70",
+   "type": "ADJ",
+   "date": "Apr 12, 2021",
+   "summary": "Fanny's swordplay is sharper than ever. She's now better at farming and combat in the early game."
+  },
+  {
+   "patch": "1.5.46",
+   "type": "ADJ",
+   "date": "Jan 12, 2021",
+   "summary": "The adjustments of jungle buffs in the last patch have greatly influenced some heroes. Based on our observations, we found it necessary to adjust Fanny in some aspects to reduce the effect. In this patch, we have reduced her Energy Cost, expecting that her ability to fly freely will not be restricted."
+  },
+  {
+   "patch": "1.4.50",
+   "type": "ADJ",
+   "date": "Feb 11, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.36",
+   "type": "ADJ",
+   "date": "Dec 17, 2019",
+   "summary": "Skill 2 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/fanny",
+ "updated": "2026-12-19T00:24:16Z"
+}

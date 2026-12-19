@@ -1,0 +1,232 @@
+{
+ "slug": "guinevere",
+ "name": "Guinevere",
+ "title": "Ms. Violet",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 51.94,
+ "pickRate": 1.11,
+ "banRate": 2.2,
+ "overview": "Guinevere is a melee fighter who pays for her damage in mana she does not have and survivability she did not get. Lock her when your draft has a second source of crowd control to confirm her airborne window, and bench her when the enemy can interrupt one button.",
+ "glance": {
+  "durability": 40,
+  "offense": 50,
+  "control": 70,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/guinevere.webp",
+  "banner": "images/banners/guinevere.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_901bdd5d4432a2c0290dfc71df615a5a.png"
+ },
+ "build": {
+  "name": "EXP Bruiser Burst",
+  "cost": 10940,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "concentrated-energy",
+    "name": "Concentrated Energy",
+    "icon": "images/items/concentrated-energy.webp"
+   },
+   {
+    "slug": "winter-crown",
+    "name": "Winter Crown",
+    "icon": "images/items/winter-crown.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   },
+   {
+    "slug": "brute-force-breastplate",
+    "name": "Brute Force Breastplate",
+    "icon": "images/items/brute-force-breastplate.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "pull-yourself-together",
+    "name": "Pull Yourself Together",
+    "icon": "images/talents/pull-yourself-together.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Immortality",
+    "over": "Divine Glaive",
+    "note": "Use when the enemy team can burst you down before Violet Requiem ends. Immortality revives you after 2.5s with a shield, and its cooldown is 210s."
+   },
+   {
+    "item": "Glowing Wand",
+    "over": "Brute Force Breastplate",
+    "note": "Use against healing or shield-heavy enemies. Lifebane cuts their shield and HP Regen to 60% for 3s, and Scorch burns 1% of their Max HP each second."
+   },
+   {
+    "item": "Genius Wand",
+    "over": "Brute Force Breastplate",
+    "note": "Use when the enemy team has little burst on you and you need more damage. It gives 75 Magic Power and lowers the Magic Defense of enemies you hit, up to 3 stacks."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "diggie",
+    "name": "Diggie",
+    "delta": 3.3,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "argus",
+    "name": "Argus",
+    "delta": 2.2,
+    "role": "Fighter",
+    "tier": "S",
+    "note": "Across Guinevere's matchups, Guinevere is weakest once matches pass 16 minutes. Take the game long with Argus."
+   },
+   {
+    "slug": "khufra",
+    "name": "Khufra",
+    "delta": 2.2,
+    "role": "Tank",
+    "tier": "S",
+    "note": "Across Guinevere's matchups, Guinevere is weakest once matches pass 16 minutes. Take the game long with Khufra."
+   },
+   {
+    "slug": "wanwan",
+    "name": "Wanwan",
+    "delta": 2.0,
+    "role": "Marksman",
+    "tier": "C",
+    "note": "Across Guinevere's matchups, Guinevere is weakest once matches pass 16 minutes. Take the game long with Wanwan."
+   },
+   {
+    "slug": "fanny",
+    "name": "Fanny",
+    "delta": 1.9,
+    "role": "Assassin",
+    "tier": "D",
+    "note": "Across Guinevere's matchups, Guinevere is weakest once matches pass 16 minutes. Take the game long with Fanny."
+   },
+   {
+    "slug": "sora",
+    "name": "Sora",
+    "delta": 1.7,
+    "role": "Fighter/Assassin",
+    "tier": "B",
+    "note": "Sora's durability and kit give them a strong matchup advantage against Guinevere throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+  },
+  {
+   "patch": "1.9.99a",
+   "type": "BUFF",
+   "date": "Aug 26, 2025",
+   "summary": "We hope to enhance her sustained combat ability, but this would significantly increase the frequency of Enhanced Basic Attacks, so we've reduced her slow effect and Enhanced Basic Attack Damage to balance her chase ability and damage output."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "The new Resilience effect has affected Guinevere's combo of Skill 2 into Ultimate. We'll compensate by increasing the Airborne Duration of her Skill 2."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "BUFF",
+   "date": "Nov 5, 2024",
+   "summary": "To compensate for the reduced airborne duration, we've reduced the foreswing and backswing of skills. This allows for chaining other skills after Skill 2 hits and then using the Ultimate, even with reduced airborne duration."
+  },
+  {
+   "patch": "1.9.06",
+   "type": "ADJ",
+   "date": "Jul 31, 2024",
+   "summary": "After reducing the release distance of Guinevere's Skill 2, it no longer needs a long cooldown restriction, so we adjusted it back to the previous cooldown time."
+  },
+  {
+   "patch": "1.8.66",
+   "type": "ADJ",
+   "date": "Mar 13, 2024",
+   "summary": "Adding Stun to Guinevere's Skill 2 has benefited Guinevere players' control experience, but as a Fighter, she is now too powerful against enemy back-row heroes. Meanwhile, the Concentrated Energy adjustment can be considered a buff, and we want to prevent it from being overpowered again."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "We'd like to make Guinevere's Skill 2 more \"reliable\" so that players can clearly see whether or not they've hit the target. We've noticed that in certain cases, the skill doesn't knock enemies airborne. We have also increased the control duration of her Ultimate to match its visual effects."
+  },
+  {
+   "patch": "1.7.82",
+   "type": "ADJ",
+   "date": "May 16, 2023",
+   "summary": "We're hoping to better establish Guinevere's role as a Fighter. To this end, we're improving her damage so she can have more leeway to buy defensive equipment."
+  },
+  {
+   "patch": "1.6.66b",
+   "type": "ADJ",
+   "date": "Mar 29, 2022",
+   "summary": "Guinevere and Golden Staff have been a formidable, if not matchless, combo since the last patch. We're addressing this while slightly buffing her Passive as compensation."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "We're making Guinevere less reliant on Spatial Migration hits and opening up more possibilities for her on the battlefield."
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Passive Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/guinevere",
+ "updated": "2026-12-19T00:24:38Z"
+}

@@ -1,0 +1,244 @@
+{
+ "slug": "lancelot",
+ "name": "Lancelot",
+ "title": "Blade of Roses",
+ "roles": [
+  "Assassin"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 44.31,
+ "pickRate": 0.59,
+ "banRate": 0.66,
+ "overview": "Lancelot does not fight. He phases through fights, dealing damage during the windows he physically cannot be touched. Time the invincibility frames correctly and he is one of the cleanest assassins in the game; time them wrong and he is a liability with a pretty dash animation.",
+ "glance": {
+  "durability": 40,
+  "offense": 50,
+  "control": 10,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/lancelot.webp",
+  "banner": "images/banners/lancelot.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_dc4b821e49b904715172136017798da3.png"
+ },
+ "build": {
+  "name": "Jungle Pickoff Default",
+  "cost": 12480,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "war-axe",
+    "name": "War Axe",
+    "icon": "images/items/war-axe.webp"
+   },
+   {
+    "slug": "endless-battle",
+    "name": "Endless Battle",
+    "icon": "images/items/endless-battle.webp"
+   },
+   {
+    "slug": "brute-force-breastplate",
+    "name": "Brute Force Breastplate",
+    "icon": "images/items/brute-force-breastplate.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   },
+   {
+    "slug": "queens-wings",
+    "name": "Queen's Wings",
+    "icon": "images/items/queens-wings.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "assassin",
+   "name": "Emblem Assassin Emblem",
+   "icon": "images/emblems/assassin.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "killing-spree",
+    "name": "Killing Spree",
+    "icon": "images/talents/killing-spree.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Magic Boots",
+    "over": "Tough Boots",
+    "note": "Use when the enemy has little crowd control and shorter Puncture and Thorned Rose cooldowns matter more than 25% less control duration."
+   },
+   {
+    "item": "Malefic Roar",
+    "over": "Blade Of Despair",
+    "note": "Use when the front line stacks Physical Defense before Lancelot can reach the marksman or mage, so extra penetration beats 160 Physical Attack."
+   },
+   {
+    "item": "Rose Gold Meteor",
+    "over": "Queens Wings",
+    "note": "Use when the first dive must survive burst: Lifeline gives a shield and 50% Movement Speed for 3s when HP falls below 30%."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "floryn",
+    "name": "Floryn",
+    "delta": 2.6,
+    "role": "Support",
+    "tier": "S",
+    "note": "Floryn's protective abilities and vision control make it difficult for Lancelot to find isolated targets."
+   },
+   {
+    "slug": "angela",
+    "name": "Angela",
+    "delta": 2.5,
+    "role": "Support",
+    "tier": "B",
+    "note": "Angela's protective abilities and vision control make it difficult for Lancelot to find isolated targets."
+   },
+   {
+    "slug": "marcel",
+    "name": "Marcel",
+    "delta": 2.3,
+    "role": "Support",
+    "tier": "S",
+    "note": "Marcel's CC abilities disrupt Lancelot's aggressive playstyle, preventing clean dives and resets."
+   },
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "delta": 2.1,
+    "role": "Marksman",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "mathilda",
+    "name": "Mathilda",
+    "delta": 2.1,
+    "role": "Support/Assassin",
+    "tier": "D",
+    "note": "Mathilda's protective abilities and vision control make it difficult for Lancelot to find isolated targets."
+   },
+   {
+    "slug": "yin",
+    "name": "Yin",
+    "delta": 2.5,
+    "role": "Fighter/Assassin",
+    "tier": "B",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "BUFF",
+   "date": "Dec 16, 2026",
+   "summary": "Reduced the hero's mobility skill cooldowns and increased mid-game damage output."
+  },
+  {
+   "patch": "2.1.40a",
+   "type": "NERF",
+   "date": "Dec 31, 2025",
+   "summary": "After several nerfs, Lancelot remains too strong. We've reduced his Ultimate casting frequency to tone him down."
+  },
+  {
+   "patch": "2.1.30a",
+   "type": "NERF",
+   "date": "Nov 27, 2025",
+   "summary": "Lancelot's Skill 2 had both high burst damage and the ability to evade enemy skills. The short cooldown made it difficult for enemies to counter. Therefore, we've increased its cooldown to reduce his margin for error."
+  },
+  {
+   "patch": "1.9.99a",
+   "type": "NERF",
+   "date": "Aug 26, 2025",
+   "summary": "Decreased mid-to-late game burst potential."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "Increased skill ceiling and early-to-mid-game damage."
+  },
+  {
+   "patch": "1.9.42",
+   "type": "BUFF",
+   "date": "Dec 18, 2024",
+   "summary": "Enhanced Lancelot's damage output in the early-to-mid game, aiming to make him a strong contender among Assassins."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Reduced the Mana Cost of some skills to match the purple Buff adjustment."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "We're slightly reducing Lancelot's damage in the early to mid game."
+  },
+  {
+   "patch": "1.6.34",
+   "type": "ADJ",
+   "date": "Nov 25, 2021",
+   "summary": "Lancelot's Skill 2 might be too perfect."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "Through this revamp, we want to lower Lancelot's learning cost and control difficulty to let more players experience his handsomeness. Besides the changes to his Skill 1, we also adjusted his skills' Mana Cost and did a major upgrade on the visual quality."
+  },
+  {
+   "patch": "1.5.46",
+   "type": "ADJ",
+   "date": "Jan 12, 2021",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.5.38",
+   "type": "ADJ",
+   "date": "Dec 15, 2020",
+   "summary": "Passive Damage increased by each charge"
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Passive Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/lancelot",
+ "updated": "2026-12-19T00:25:25Z"
+}

@@ -1,0 +1,262 @@
+{
+ "slug": "beatrix",
+ "name": "Beatrix",
+ "title": "Dawnbreak Soldier",
+ "roles": [
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 50.17,
+ "pickRate": 0.68,
+ "banRate": 0.47,
+ "overview": "Beatrix is four marksmen stuffed into one hero, and most of her losses come from players bringing the wrong one to a fight. Her passive ties Spell Vamp directly to her Lifesteal, which turned her ultimate into a sustain tool. That changes the build, it does not change the draft rules: she still folds the moment the enemy has a hard answer to backline play.",
+ "glance": {
+  "durability": 30,
+  "offense": 80,
+  "control": 10,
+  "difficulty": 70
+ },
+ "image": {
+  "portrait": "images/heroes/beatrix.webp",
+  "banner": "images/banners/beatrix.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_4687eca874feec9017b448a0b9110d65.png"
+ },
+ "build": {
+  "name": "Gold Lane Default",
+  "cost": 11840,
+  "items": [
+   {
+    "slug": "swift-boots",
+    "name": "Swift Boots",
+    "icon": "images/items/swift-boots.webp"
+   },
+   {
+    "slug": "blade-of-despair",
+    "name": "Blade of Despair",
+    "icon": "images/items/blade-of-despair.webp"
+   },
+   {
+    "slug": "malefic-gun",
+    "name": "Malefic Gun",
+    "icon": "images/items/malefic-gun.webp"
+   },
+   {
+    "slug": "sea-halberd",
+    "name": "Sea Halberd",
+    "icon": "images/items/sea-halberd.webp"
+   },
+   {
+    "slug": "rose-gold-meteor",
+    "name": "Rose Gold Meteor",
+    "icon": "images/items/rose-gold-meteor.webp"
+   },
+   {
+    "slug": "wind-of-nature",
+    "name": "Wind of Nature",
+    "icon": "images/items/wind-of-nature.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "marksman",
+   "name": "Emblem Marksman Emblem",
+   "icon": "images/emblems/marksman.webp"
+  },
+  "talents": [
+   {
+    "slug": "swift",
+    "name": "Swift",
+    "icon": "images/talents/swift.webp"
+   },
+   {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "icon": "images/talents/weapon-master.webp"
+   },
+   {
+    "slug": "weakness-finder",
+    "name": "Weakness Finder",
+    "icon": "images/talents/weakness-finder.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Haass Claws",
+    "over": "Rose Gold Meteor",
+    "note": "Use when the enemy cannot dive you and you want more damage. Beatrix cannot Crit, so each 1% Crit Chance of Haas's Claws gives her 2 Physical Attack."
+   },
+   {
+    "item": "Immortality",
+    "over": "Sea Halberd",
+    "note": "Use in the final Lord fight when one death decides the game and your team can protect the revive."
+   },
+   {
+    "item": "Winter Crown",
+    "over": "Wind Of Nature",
+    "note": "Use against magic burst or mixed damage. Wind Chant blocks Physical Damage only, but Frozen blocks all damage for 2s. You cannot move or cast skills while frozen."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "moskov",
+    "name": "Moskov",
+    "delta": 2.3,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "granger",
+    "name": "Granger",
+    "delta": 2.3,
+    "role": "Marksman",
+    "tier": "D",
+    "note": "Granger's burst damage can eliminate Beatrix before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "cici",
+    "name": "Cici",
+    "delta": 2.1,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Cici's durability and kit give them a strong matchup advantage against Beatrix throughout the game."
+   },
+   {
+    "slug": "saber",
+    "name": "Saber",
+    "delta": 2.1,
+    "role": "Assassin",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "joy",
+    "name": "Joy",
+    "delta": 2.1,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "kaja",
+    "name": "Kaja",
+    "delta": 2.1,
+    "role": "Support",
+    "tier": "B",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.67",
+   "type": "ADJ",
+   "date": "Apr 22, 2026",
+   "summary": "To match the attribute adjustments for Marksmen, we've reduced Beatrix's base Movement Speed, which was significantly higher than that of other Marksmen. For balance, we've also optimized her Ultimate so it can inherit Lifesteal."
+  },
+  {
+   "patch": "1.9.64",
+   "type": "ADJ",
+   "date": "Mar 18, 2025",
+   "summary": "In the current patch, Beatrix's Bennett outshines her other weapons. We aim to balance the effectiveness of her different weapons."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "We hope to make Beatrix's weapon switching in combat smoother."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Slightly reduced Submachine Gun's late-game damage; increased Shotgun's early-game damage."
+  },
+  {
+   "patch": "1.7.44",
+   "type": "ADJ",
+   "date": "Dec 20, 2022",
+   "summary": "Skill 1 Weapon Swap Cooldown"
+  },
+  {
+   "patch": "1.7.20b",
+   "type": "ADJ",
+   "date": "Oct 24, 2022",
+   "summary": "The nerf to Beatrix in the previous patch was a little harsh, so we slightly tuned back these changes and further increased the usage for the Bennett."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Beatrix can switch weapons to adapt to various situations and stay competitive, so it's quite hard to deal with her for the other side. Thus, we decided to restrain her abilities a little bit tweaking her reloading style (higher Attack Speed bonus), making it more difficult to deal the most damage possible (nerfing her aim or max damage), and optimizing her on other suboptimal experience. We want to make her difficult-to-maneuver skills easier to aim and increase the power of her less popular weapons."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "We're further curbing Beatrix's lethal arsenal to give other heroes a chance to strike back before getting shot down."
+  },
+  {
+   "patch": "1.6.66b",
+   "type": "ADJ",
+   "date": "Mar 29, 2022",
+   "summary": "With multiple firearms at her disposal, Beatrix's been a top choice in almost all levels of play. To give other Marksmen more play time on the battlefield, we're applying another nerf on her early game dominance and mid-to-late sustainability."
+  },
+  {
+   "patch": "1.6.50b",
+   "type": "ADJ",
+   "date": "Jan 27, 2022",
+   "summary": "Basic Attack damage in the early game greatly reduced, late-game damage slightly increased. Beatrix is still able to gain an advantage in the early game with her double Ultimates, but can no longer dish out consistent heavy attacks as she previously did. Beatrix players, be sure to seize every opportunity from now on!"
+  },
+  {
+   "patch": "1.6.34",
+   "type": "ADJ",
+   "date": "Nov 25, 2021",
+   "summary": "Early to mid game performance slightly improved."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "We're lowering the damage difference between Beatrix's different weapons."
+  },
+  {
+   "patch": "1.5.78",
+   "type": "ADJ",
+   "date": "May 10, 2021",
+   "summary": "We've been holding her back for too long-but now it's time for Beatrix to take back her rightful place."
+  },
+  {
+   "patch": "1.5.70",
+   "type": "ADJ",
+   "date": "Apr 12, 2021",
+   "summary": "We realized that playing as Beatrix was a little extreme; in the early game she could exert a lot of pressure upon enemies, creating a snowball effect as she got stronger and stronger. And if this early-game opportunity was missed out on (as it was in most cases), it'd be difficult for her to be of use in teamfights. With this round of changes, we hope to nerf her early-game performance (readjusting some of the previous nerfs) and buff her in the late-game as appropriate."
+  },
+  {
+   "patch": "1.5.62b",
+   "type": "ADJ",
+   "date": "Mar 24, 2021",
+   "summary": "Beatrix's unique Basic Attack mechanism means that, in certain circumstances, she can benefit more from Basic Attacks than the average Marksman. In this round of updates, we've mainly focused on Beatrix's destructive power against non-hero units, working to make her strength more balanced in certain situations."
+  },
+  {
+   "patch": "1.5.62",
+   "type": "ADJ",
+   "date": "Mar 15, 2021",
+   "summary": "The new hero will be making her debut upon all servers as of March 19th. Come and check it out!"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/beatrix",
+ "updated": "2026-12-19T00:23:51Z"
+}

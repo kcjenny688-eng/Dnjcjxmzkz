@@ -1,0 +1,267 @@
+{
+ "slug": "zhuxin",
+ "name": "Zhuxin",
+ "title": "Beacon of Spirits",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 50.05,
+ "pickRate": 0.17,
+ "banRate": 0.32,
+ "overview": "Zhuxin is a zone-control mage who wins teamfights by stretching them into channeled 4-second windows that most mid laners physically cannot survive. She rewards patience, punishes impatient teammates, and collapses against any draft that can close 4 meters on her while she's holding a button down. Knowing which bucket your current game is in decides whether you should lock her.",
+ "glance": {
+  "durability": 40,
+  "offense": 80,
+  "control": 80,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/zhuxin.webp",
+  "banner": "images/banners/zhuxin.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_595f85bc90df3889c711c6b1f02dc02d.png"
+ },
+ "build": {
+  "name": "Mid Control Default",
+  "cost": 11590,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "clock-of-destiny",
+    "name": "Clock of Destiny",
+    "icon": "images/items/clock-of-destiny.webp"
+   },
+   {
+    "slug": "ice-queen-wand",
+    "name": "Ice Queen Wand",
+    "icon": "images/items/ice-queen-wand.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   },
+   {
+    "slug": "guardian-helmet",
+    "name": "Guardian Helmet",
+    "icon": "images/items/guardian-helmet.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "common",
+   "name": "Emblem Basic Common Emblem",
+   "icon": "images/emblems/common.webp"
+  },
+  "talents": [
+   {
+    "slug": "agility",
+    "name": "Agility",
+    "icon": "images/talents/agility.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "brave-smite",
+    "name": "Brave Smite",
+    "icon": "images/talents/brave-smite.webp"
+   }
+  ],
+  "spell": {
+   "slug": "purify",
+   "name": "Purify",
+   "icon": "images/spells/purify.webp"
+  },
+  "swaps": [
+   {
+    "item": "Magic Boots",
+    "over": "Rapid Boots",
+    "note": "Use when lane control is stable enough that 10% cooldown reduction matters more than the extra Movement Speed and Slow Reduction of Rapid Boots."
+   },
+   {
+    "item": "Genius Wand",
+    "over": "Glowing Wand",
+    "note": "Use when your team has multiple magic damage sources and stacked Magic Defense reduction beats anti-sustain burn."
+   },
+   {
+    "item": "Divine Glaive",
+    "over": "Guardian Helmet",
+    "note": "Use when enemy frontliners stack Magic Defense and the team has no other source of Magic Penetration."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "diggie",
+    "name": "Diggie",
+    "delta": 3.9,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "faramis",
+    "name": "Faramis",
+    "delta": 2.6,
+    "role": "Support/Mage",
+    "tier": "C",
+    "note": "Across Zhuxin's matchups, Zhuxin is weakest once matches pass 16 minutes. Take the game long with Faramis."
+   },
+   {
+    "slug": "saber",
+    "name": "Saber",
+    "delta": 2.3,
+    "role": "Assassin/Mage",
+    "tier": "A",
+    "note": "Like most Mages, Zhuxin is countered by heroes with high mobility and burst, such as Fanny and Saber, who can quickly take her down."
+   },
+   {
+    "slug": "arlott",
+    "name": "Arlott",
+    "delta": 2.2,
+    "role": "Fighter/Assassin",
+    "tier": "C",
+    "note": "Arlott's durability and kit give them a strong matchup advantage against Zhuxin throughout the game."
+   },
+   {
+    "slug": "hayabusa",
+    "name": "Hayabusa",
+    "delta": 2.0,
+    "role": "Assassin",
+    "tier": "C",
+    "note": "Across Zhuxin's matchups, Zhuxin is weakest once matches pass 16 minutes. Take the game long with Hayabusa."
+   },
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 6.7,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Across Zhuxin's matchups, Zhuxin is strongest in the early game. Control the tempo against Lolita before the game opens up."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.90",
+   "type": "NERF",
+   "date": "Jul 2, 2026",
+   "summary": "Slightly reduced Skill 2's cast range."
+  },
+  {
+   "patch": "2.1.88",
+   "type": "NERF",
+   "date": "Jun 17, 2026",
+   "summary": "We've noticed that Zhuxin was incredibly powerful in both high-rank matches and in the professional matches. Therefore, we've increased the cost of her Skill 2 to balance her overall performance."
+  },
+  {
+   "patch": "2.1.61",
+   "type": "ADJ",
+   "date": "Mar 11, 2026",
+   "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have reduced early and mid game damage and wave-clearing speed."
+  },
+  {
+   "patch": "2.1.40",
+   "type": "ADJ",
+   "date": "Dec 18, 2025",
+   "summary": "Reduced Zhuxin's excessive sustained control capabilities, but increased her damage."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "NERF",
+   "date": "Jun 18, 2025",
+   "summary": "Skill 2 Note"
+  },
+  {
+   "patch": "1.9.64",
+   "type": "ADJ",
+   "date": "Mar 18, 2025",
+   "summary": "We aim to reduce Zhuxin's continuous control abilities while compensating with increased damage."
+  },
+  {
+   "patch": "1.9.20b",
+   "type": "BUFF",
+   "date": "Sep 25, 2024",
+   "summary": "The previous nerfs we made on Zhuxin's teamfight capability were a bit too much. We aim to partially revert these changes to maintain her competitiveness."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "ADJ",
+   "date": "Sep 18, 2024",
+   "summary": "Zhuxin's wave clearing ability is weak, while her control potential in teamfights is too high. We aim to address this issue."
+  },
+  {
+   "patch": "1.8.92c",
+   "type": "ADJ",
+   "date": "Jul 22, 2024",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.8.92",
+   "type": "NEW",
+   "date": "Jun 19, 2024",
+   "summary": "Hero Features: A Mage who guides the ember butterflies using her Lantern of Spirits, deals AOE Damage to enemies and pulls them airborne. This hero will be available on 06/29 (Server Time)."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Crimson Butterflies",
+   "desc": "While channeling Lantern Flare, Zhuxin converts the Mana spent into Crimson Butterflies to follow her Spirit Lantern. After Zhuxin stops channeling Lantern Flare, the Crimson Butterflies will gradually disappear and restore her Mana."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Fluttering Grace",
+   "desc": "Zhuxin deals Magic Damage to all enemies in a fan-shaped area and applies 1 stack of Soul Snare."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Fluttering Grace",
+   "desc": "Zhuxin also steals Movement Speed from all enemy heroes hit."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Hold",
+   "desc": "Zhuxin continuously consumes Mana while the Spirit Lantern can be moved with the skill button, dealing Magic Damage to all enemies within range and applying Soul Snare to enemy heroes hit."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Lantern Flare",
+   "desc": "When an enemy hero has certain stacks of Soul Snare, the Crimson Butterflies will capture them, pulling them airborne."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Release",
+   "desc": "Throws all captured enemies to the target location, dealing Magic Damage to all enemies in the area."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Crimson Beacon",
+   "desc": "Zhuxin blinks to the target location while gaining a shield. While flying, she creates a field around her."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Crimson Beacon",
+   "desc": "The field deals Magic Damage and applies Soul Snare stacks to enemies. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/zhuxin",
+ "updated": "2026-12-19T00:26:38Z"
+}

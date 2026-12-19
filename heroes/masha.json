@@ -1,0 +1,299 @@
+{
+ "slug": "masha",
+ "name": "Masha",
+ "title": "Wild-oats Fist",
+ "roles": [
+  "Fighter",
+  "Tank"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 58.43,
+ "pickRate": 0.41,
+ "banRate": 33.0,
+ "overview": "Masha is not the side-lane split-pusher she used to be. The 2.2.16 rework turned her into a berserker who opens a Wound with a skill, tears it with one basic attack, and enters Feral, where her claw strikes hit an area and heal her as they land. She only pays off in fights the enemy cannot walk out of.",
+ "glance": {
+  "durability": 50,
+  "offense": 70,
+  "control": 30,
+  "difficulty": 30
+ },
+ "image": {
+  "portrait": "images/heroes/masha.webp",
+  "banner": "images/banners/masha.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_4d79ba6ebb0a0f2bf542917f0b19d056.png"
+ },
+ "build": {
+  "name": "Roam Bruiser Encourage",
+  "cost": 11270,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "corrosion-scythe",
+    "name": "Corrosion Scythe",
+    "icon": "images/items/corrosion-scythe.webp"
+   },
+   {
+    "slug": "thunder-belt",
+    "name": "Thunder Belt",
+    "icon": "images/items/thunder-belt.webp"
+   },
+   {
+    "slug": "guardian-helmet",
+    "name": "Guardian Helmet",
+    "icon": "images/items/guardian-helmet.webp"
+   },
+   {
+    "slug": "demon-hunter-sword",
+    "name": "Demon Hunter Sword",
+    "icon": "images/items/demon-hunter-sword.webp"
+   },
+   {
+    "slug": "golden-staff",
+    "name": "Golden Staff",
+    "icon": "images/items/golden-staff.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "tank",
+   "name": "Emblem Tank Emblem",
+   "icon": "images/emblems/tank.webp"
+  },
+  "talents": [
+   {
+    "slug": "swift",
+    "name": "Swift",
+    "icon": "images/talents/swift.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "war-cry",
+    "name": "War Cry",
+    "icon": "images/talents/war-cry.webp"
+   }
+  ],
+  "spell": {
+   "slug": "petrify",
+   "name": "Petrify",
+   "icon": "images/spells/petrify.webp"
+  },
+  "swaps": [
+   {
+    "item": "Immortality",
+    "over": "Golden Staff",
+    "note": "Use before decisive Lord or base fights. Immortality adds 850 HP, which raises Savage Maul damage, and a revive with a 210s cooldown. Golden Staff gives 55 Physical Attack and 15% Attack Speed."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Golden Staff",
+    "note": "Use against healers and shields such as Estes or Floryn, who counter Masha by 3.32 and 2.03 points. Sea Halberd cuts their Shield and HP Regen to 60% and adds 8% damage against more extra HP."
+   },
+   {
+    "item": "Chastise Pauldron",
+    "over": "Demon Hunter Sword",
+    "note": "Use against Attack Speed marksmen such as Bruno or Melissa. Chastise Pauldron cuts the attacker's Attack Speed and cap to 80% and adds 900 HP and 40 Physical Defense. Engulf scales with the target's current HP."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "dori",
+    "name": "Dori",
+    "delta": 6.7,
+    "role": "Mage",
+    "tier": "D",
+    "note": null
+   },
+   {
+    "slug": "freya",
+    "name": "Freya",
+    "delta": 3.6,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Freya's durability and kit give them a strong matchup advantage against Masha throughout the game."
+   },
+   {
+    "slug": "estes",
+    "name": "Estes",
+    "delta": 3.6,
+    "role": "Support",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "delta": 2.5,
+    "role": "Marksman",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "diggie",
+    "name": "Diggie",
+    "delta": 2.4,
+    "role": "Support",
+    "tier": "S",
+    "note": null
+   },
+   {
+    "slug": "lukas",
+    "name": "Lukas",
+    "delta": 2.2,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Lukas's durability and kit give them a strong matchup advantage against Masha throughout the game."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.2.38",
+   "type": "NERF",
+   "date": "Dec 16, 2026",
+   "summary": "Reduced Masha's mobility and crowd control while improving her laning strength and wave clear. Also increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+  },
+  {
+   "patch": "2.2.23",
+   "type": "NERF",
+   "date": "Nov 11, 2026",
+   "summary": "To improve Masha's lane clear and help her push minion waves faster, we've moved the slow effect to Skill 2. This lets her keep chasing after dashing to an enemy and follow up with Basic Attacks to deal damage by breaking Wounds. We've also narrowed Skill 2's path to reduce cases where nearby enemies block her dash when retreating. To balance this, we've reduced Skill 1's and Skill 2's damage. We've also optimized how Wounds are triggered. We've slightly reduced the effectiveness of her claw strikes."
+  },
+  {
+   "patch": "1.9.06",
+   "type": "ADJ",
+   "date": "Jul 31, 2024",
+   "summary": "Masha is currently extremely weak in the early game and overly strong in the late game. We decided to keep her strength in the late game while adjusting the experience slightly."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "We're happy to see Masha getting more usage after the previous adjustments. We've also found that she's too weak in the early and mid game. Masha is forced to play defensively against most other heroes on the EXP lane until level 4, and then relies on hero kills to grow enough to take down the enemy's squishy heroes in the late game. To remedy this, we want to try to increase her laning potential for a more streamlined early and mid game, while slightly nerfing her late game burst potential."
+  },
+  {
+   "patch": "1.8.66b",
+   "type": "ADJ",
+   "date": "Mar 28, 2024",
+   "summary": "In the last Patch, we adjusted Masha's playstyle to make her a bit more difficult to play, which has resulted in her not being as strong as expected at the moment. We've fixed several of Masha's shortcomings, including being easily kited while her normal attacks don't hit, being vulnerable to continuous control that prevents her skills from being cast, and having difficulty building up her Energy before late game team fights due to long skill cooldowns and high HP Costs. We hope that the adjusted Masha can shine in the Jungle position. Corrosion Scythe, Sea Halberd, and Blade of Despair are recommended for early and mid game, along with the Ultimate reset from the Passive, she can kill the enemy over the Turret. Antique Cuirass and Athena's Shield are recommended for late game to improve her survivability."
+  },
+  {
+   "patch": "1.8.66",
+   "type": "ADJ",
+   "date": "Mar 13, 2024",
+   "summary": "We want Masha to be the one leading the charge and bravely fighting in a crowd, while maintaining her role as a Tank, Fighter, or DPS Berserker. In this patch, we've removed Masha's passive that doesn't grant Defense. Now she will enhance herself each time she loses an HP bar and reset her Ultimate for her to spam skills. We also optimized her Energy Regen experience, granting her better control over her HP."
+  },
+  {
+   "patch": "1.8.30b",
+   "type": "ADJ",
+   "date": "Nov 14, 2023",
+   "summary": "Masha's gameplay has changed significantly since the recent changes, and we felt it was necessary to enhance her early game laning abilities for more intense fighting. Tip: Masha now needs equipment that provides Attack Speed and Attack Effect bonuses instead of defensive bonuses."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "As the only hero with 3 HP bars, Masha lacks the appropriate skills and strength when facing other heroes. We're making her more aggressive by differentiating her 3 HP bars and making each skill cast count, while allowing her to enter and exit the fight at will under certain conditions. In the meantime, players will have to be more careful with the timing of each skill cast (especially with only one HP bar left) as she has lost some of her durability advantages. We're also adding the Jungle as her secondary position and changing her default Battle Setup. (Masha needs equipment to provide extra Attack Speed and HP Regen rather than Defense.)"
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Masha is still great at pushing lanes and soaking damage even during high-ranked play and so we're tuning her tankiness down a bit."
+  },
+  {
+   "patch": "1.6.72",
+   "type": "ADJ",
+   "date": "Apr 11, 2022",
+   "summary": "Masha's remained a powerhouse with her three HP bars, so we're toning down her innate power to make it more difficult for her to brute force her way through the early game."
+  },
+  {
+   "patch": "1.6.66b",
+   "type": "ADJ",
+   "date": "Mar 29, 2022",
+   "summary": "Masha's been tearing up the battlefield with her polished kit, so we're taking a chunk out of her Bear power to at least give her opponents some time to catch their breath."
+  },
+  {
+   "patch": "1.6.66",
+   "type": "ADJ",
+   "date": "Mar 21, 2022",
+   "summary": "We want Masha to become a tank/fighter with three true HP bars and deal increased damage when her HP is low."
+  },
+  {
+   "patch": "1.5.32",
+   "type": "ADJ",
+   "date": "Nov 24, 2020",
+   "summary": "We've reduced her damage to high-HP targets but slightly enhanced her durability in the middle and late game."
+  },
+  {
+   "patch": "1.4.94",
+   "type": "ADJ",
+   "date": "Jul 14, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "Ultimate Note"
+  },
+  {
+   "patch": "1.4.76",
+   "type": "ADJ",
+   "date": "May 12, 2020",
+   "summary": "As a melee range Fighter, we've figured that it is fairly difficult for Masha to get in a close range to her target. Thus, we significantly reduced the CD of her ultimate so that she would have less trouble getting into the combat range. Moreover, we also boosted her early game fighting potential, hoping she can pose a threat after receiving her first damage equipment item. In return, we slightly reduced her late game potential and her damage reduction duration."
+  },
+  {
+   "patch": "1.4.70",
+   "type": "ADJ",
+   "date": "Apr 21, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.50",
+   "type": "ADJ",
+   "date": "Feb 11, 2020",
+   "summary": "Skill 1 Wild Power"
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.36",
+   "type": "ADJ",
+   "date": "Dec 17, 2019",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.28",
+   "type": "ADJ",
+   "date": "Nov 19, 2019",
+   "summary": "Skill 1 Note"
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/masha",
+ "updated": "2026-12-19T00:25:48Z"
+}

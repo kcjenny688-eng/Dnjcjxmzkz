@@ -1,0 +1,316 @@
+{
+ "slug": "yve",
+ "name": "Yve",
+ "title": "Astrowarden",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 51.05,
+ "pickRate": 0.05,
+ "banRate": 0.04,
+ "overview": "Yve does not win teamfights by outdamaging anyone. She wins by deciding where the fight is allowed to happen: her ultimate turns a stretch of the map into a toll gate, and every border crossing costs the enemy. She is the highest-ceiling zoning mage in mid lane, and she pays off only when you force the geometry first.",
+ "glance": {
+  "durability": 40,
+  "offense": 80,
+  "control": 40,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/yve.webp",
+  "banner": "images/banners/yve.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_d9b0a1d92b1c4b3643d6332fd66aa8e6.png"
+ },
+ "build": {
+  "name": "Mid Zone Control",
+  "cost": 12030,
+  "items": [
+   {
+    "slug": "rapid-boots",
+    "name": "Rapid Boots",
+    "icon": "images/items/rapid-boots.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "ice-queen-wand",
+    "name": "Ice Queen Wand",
+    "icon": "images/items/ice-queen-wand.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "impure-rage",
+    "name": "Impure Rage",
+    "icon": "images/talents/impure-rage.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Winter Crown",
+    "over": "Wishing Lantern",
+    "note": "Use when an assassin such as Joy, Hayabusa, Saber, or Fanny can still reach Yve before the Starfield has forced the fight apart."
+   },
+   {
+    "item": "Lightning Truncheon",
+    "over": "Wishing Lantern",
+    "note": "Use when the enemy has no high-HP front line, so current HP damage adds little and the skill echo hits all enemies in range."
+   },
+   {
+    "item": "Arcane Boots",
+    "over": "Rapid Boots",
+    "note": "Use when the enemy has little crowd control, so you lose little without the slow reduction and gain Magic Penetration."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "joy",
+    "name": "Joy",
+    "delta": 3.4,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "freya",
+    "name": "Freya",
+    "delta": 3.1,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Freya's durability and kit give them a strong matchup advantage against Yve throughout the game."
+   },
+   {
+    "slug": "saber",
+    "name": "Saber",
+    "delta": 3.0,
+    "role": "Assassin",
+    "tier": "A",
+    "note": "Yve's low survivability makes her a target for divers and burst damage heroes like Yin, Saber, and Karina."
+   },
+   {
+    "slug": "kalea",
+    "name": "Kalea",
+    "delta": 3.0,
+    "role": "Support/Fighter",
+    "tier": "A",
+    "note": "Kalea's sustain and durability allow them to outlast Yve's burst combos and win extended trades."
+   },
+   {
+    "slug": "pharsa",
+    "name": "Pharsa",
+    "delta": 2.9,
+    "role": "Mage",
+    "tier": "D",
+    "note": null
+   },
+   {
+    "slug": "fanny",
+    "name": "Fanny",
+    "delta": 2.9,
+    "role": "Assassin",
+    "tier": "D",
+    "note": null
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.61",
+   "type": "NERF",
+   "date": "Mar 11, 2026",
+   "summary": "To align with the adjustments to Mage attributes, we have reduced the Slow Effect and optimized the casting experience of the Ultimate."
+  },
+  {
+   "patch": "2.1.40a",
+   "type": "NERF",
+   "date": "Dec 31, 2025",
+   "summary": "Yve's long cast range and Movement Speed Boost gave her excessive kiting ability, so we've made some adjustments."
+  },
+  {
+   "patch": "1.9.99a",
+   "type": "BUFF",
+   "date": "Aug 26, 2025",
+   "summary": "Slightly increased minion clearing ability in the early-mid game and sustained damage ability in the late game."
+  },
+  {
+   "patch": "1.9.99",
+   "type": "BUFF",
+   "date": "Aug 5, 2025",
+   "summary": "We aim to give Yve an effective passive skill while enhancing her sustained damage output when her Ultimate is unavailable. This should enable her with some self-protection capability. This change will greatly increase Skill 1's tap damage output, so we've reduced Skill 2's damage for balance and to make each skill's function more distinct."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "Slightly increased Yve's damage in the late game and partially restored the previous nerfs to her slow ability, making her more competitive in the current version."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "We want to speed up Yve's lane clearing in the early and mid game and make Skill 1 easier to use to give her an edge in the current patch."
+  },
+  {
+   "patch": "1.8.47b",
+   "type": "ADJ",
+   "date": "Jan 10, 2024",
+   "summary": "Slightly increased her damage without her Ultimate."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "The nerf on Yve's lane-clearing ability and on the Ice Queen Wand were too much for Yve. We're giving back some of her slowing ability."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Slightly nerfed Yve's lane-clearing ability."
+  },
+  {
+   "patch": "1.8.08",
+   "type": "ADJ",
+   "date": "Aug 8, 2023",
+   "summary": "Yve can not only speed up but also slow enemies frequently, so we're cutting down her slow ability while keeping her speed-ups."
+  },
+  {
+   "patch": "1.7.58",
+   "type": "ADJ",
+   "date": "Feb 14, 2023",
+   "summary": "We're increasing the cooldown of Yve's Starfield and reducing her Skill 2's initial slow effect."
+  },
+  {
+   "patch": "1.7.32c",
+   "type": "ADJ",
+   "date": "Nov 30, 2022",
+   "summary": "Improved Yve's control and early-game laning abilities."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "After the range on Yve's Ultimate was reduced, she had to position closer to the battle and became too easy to counter. Therefore, we're preventing the skill from being interrupted by CC."
+  },
+  {
+   "patch": "1.6.50",
+   "type": "ADJ",
+   "date": "Jan 17, 2022",
+   "summary": "Early to mid game strength reduced."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "Damage slightly reduced."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "We want to improve Yve's interaction experience with enemy heroes."
+  },
+  {
+   "patch": "1.5.96",
+   "type": "ADJ",
+   "date": "Jul 19, 2021",
+   "summary": "Ultimate Shield"
+  },
+  {
+   "patch": "1.5.70",
+   "type": "ADJ",
+   "date": "Apr 12, 2021",
+   "summary": "As a core Mage, Yve excels in her damage output. Nonetheless, with no control effects or defensive measures, she appeared to be a little helpless when under threat from the enemy. To deal with this, we've improved her survivability when casting her Ultimate as well as her ability to shut the enemy down; and to keep things balanced, her damage has been nerfed accordingly."
+  },
+  {
+   "patch": "1.5.52",
+   "type": "NEW",
+   "date": "Feb 1, 2021",
+   "summary": "A mage wielding the power of the galaxy who can use skills freely in her domain."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Galactic Power",
+   "desc": "Yve gains Galactic Power when dealing damage to enemy heroes with \"Void Blast\" and \"Void Crystal\". which is capped at 10 stacks. She will consume all the stored Galactic Power when she creates the starfield with her Ultimate, gaining an additional number of casts in the starfield accordingly."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Void Blast",
+   "desc": "Yve detonates Galactic Energy in a designated area, dealing Magic Damage to the targets. The targets in the central area will take extra Magic Damage."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Void Crystal",
+   "desc": "Yve summons a void crystal in a designated area, dealing Magic Damage to the targets hit. Use Again: The crystal radiates materialized energy in the designated direction, dealing Magic Damage continuously to the targets hit and slowing them."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Real World Manipulation",
+   "desc": "Yve creates a starfield in a designated direction. During this period, she can cast the Ultimate by tapping the screen. Enemies that come in contact with the starfield will be slowed. (This only takes effect once on the same target.)"
+  },
+  {
+   "label": "Ultimate",
+   "name": "Tap",
+   "desc": "Deals Magic Damage in a designated area in the starfield."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Slide",
+   "desc": "Deals Magic Damage continuously to the targets in the designated area and slow them."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Real World Manipulation",
+   "desc": "During this period, Yve is immune to any airborne effects. The starfield will not be canceled when Yve gets controlled. However, she will not be able to cast in the process. When she is suppressed, the starfield will be canceled. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/yve",
+ "updated": "2026-12-19T00:26:35Z"
+}

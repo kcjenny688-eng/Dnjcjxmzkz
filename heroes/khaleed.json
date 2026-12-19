@@ -1,0 +1,253 @@
+{
+ "slug": "khaleed",
+ "name": "Khaleed",
+ "title": "Desert Scimitar",
+ "roles": [
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 50.66,
+ "pickRate": 0.12,
+ "banRate": 0.1,
+ "overview": "Khaleed is sold in the hero pool as an EXP fighter, but the version that actually wins games in 2026 is a roamer carrying Thunder Belt. The Desert Power passive plus a Thunder Belt proc is the single cleanest true-damage tick a non-jungler can produce, and his ultimate is the longest CC-immune forced engage in the roam pool.",
+ "glance": {
+  "durability": 80,
+  "offense": 50,
+  "control": 50,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/khaleed.webp",
+  "banner": "images/banners/khaleed.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_540a6a9d343842674ce002082366ec9d.png"
+ },
+ "build": {
+  "name": "Roam Thunder Control",
+  "cost": 10720,
+  "items": [
+   {
+    "slug": "tough-boots",
+    "name": "Tough Boots",
+    "icon": "images/items/tough-boots.webp"
+   },
+   {
+    "slug": "thunder-belt",
+    "name": "Thunder Belt",
+    "icon": "images/items/thunder-belt.webp"
+   },
+   {
+    "slug": "dominance-ice",
+    "name": "Dominance Ice",
+    "icon": "images/items/dominance-ice.webp"
+   },
+   {
+    "slug": "antique-cuirass",
+    "name": "Antique Cuirass",
+    "icon": "images/items/antique-cuirass.webp"
+   },
+   {
+    "slug": "radiant-armor",
+    "name": "Radiant Armor",
+    "icon": "images/items/radiant-armor.webp"
+   },
+   {
+    "slug": "immortality",
+    "name": "Immortality",
+    "icon": "images/items/immortality.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "tank",
+   "name": "Emblem Tank Emblem",
+   "icon": "images/emblems/tank.webp"
+  },
+  "talents": [
+   {
+    "slug": "thrill",
+    "name": "Thrill",
+    "icon": "images/talents/thrill.webp"
+   },
+   {
+    "slug": "wilderness-blessing",
+    "name": "Wilderness Blessing",
+    "icon": "images/talents/wilderness-blessing.webp"
+   },
+   {
+    "slug": "concussive-blast",
+    "name": "Concussive Blast",
+    "icon": "images/talents/concussive-blast.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Athenas Shield",
+    "over": "Radiant Armor",
+    "note": "Use against magic burst that lands in one combo: Athena's Shield cuts that damage by 25% from the first hit, while Radiant Armor needs hits to stack."
+   },
+   {
+    "item": "Chastise Pauldron",
+    "over": "Antique Cuirass",
+    "note": "Use against marksmen and attack-speed fighters: Chastise Pauldron cuts their Attack Speed and Attack Speed cap to 80% for 2s when they hit Khaleed."
+   },
+   {
+    "item": "Rapid Boots",
+    "over": "Tough Boots",
+    "note": "Use when the enemy has little crowd control and Khaleed must cross the river first: Rapid Boots gives 55 Movement Speed and 12 HP Regen."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "fredrinn",
+    "name": "Fredrinn",
+    "delta": 2.8,
+    "role": "Tank/Fighter",
+    "tier": "A",
+    "note": "Across Khaleed's matchups, Khaleed is weakest in the early game. Apply pressure with Fredrinn before Khaleed can scale."
+   },
+   {
+    "slug": "joy",
+    "name": "Joy",
+    "delta": 2.7,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Across Khaleed's matchups, Khaleed is weakest in the early game. Apply pressure with Joy before Khaleed can scale."
+   },
+   {
+    "slug": "phoveus",
+    "name": "Phoveus",
+    "delta": 2.6,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Phoveus's durability and kit give them a strong matchup advantage against Khaleed throughout the game."
+   },
+   {
+    "slug": "khufra",
+    "name": "Khufra",
+    "delta": 2.2,
+    "role": "Tank",
+    "tier": "S",
+    "note": "Across Khaleed's matchups, Khaleed is weakest in the early game. Apply pressure with Khufra before Khaleed can scale."
+   },
+   {
+    "slug": "lunox",
+    "name": "Lunox",
+    "delta": 2.1,
+    "role": "Mage",
+    "tier": "A",
+    "note": "Across Khaleed's matchups, Khaleed is weakest in the early game. Apply pressure with Lunox before Khaleed can scale."
+   },
+   {
+    "slug": "vale",
+    "name": "Vale",
+    "delta": 2.6,
+    "role": "Mage",
+    "tier": "B",
+    "note": "Khaleed can close the gap on Vale and win fights at close range where mages are vulnerable."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.88",
+   "type": "ADJ",
+   "date": "Jun 17, 2026",
+   "summary": "Reduced the hero's early to mid game burst capability, and increased his durability to improve overall balance."
+  },
+  {
+   "patch": "1.9.20d",
+   "type": "NERF",
+   "date": "Nov 5, 2024",
+   "summary": "Khaleed with a full defense build currently possesses both high damage and high durability. We aim to slightly nerf him while preserving his high early-game damage."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "Improved the smoothness of casting follow-on skills"
+  },
+  {
+   "patch": "1.8.30b",
+   "type": "ADJ",
+   "date": "Nov 14, 2023",
+   "summary": "Khaleed shines with more flexibility, so we decided to focus on reducing his mid game damage to partially nerf his potential to achieve the snowball effect."
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "We're making Khaleed's skills easier to use."
+  },
+  {
+   "patch": "1.7.32c",
+   "type": "ADJ",
+   "date": "Nov 30, 2022",
+   "summary": "Unlike other Fighters, Khaleed doesn't have a clear role where he excels. We're now giving him stronger support and kiting abilities."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "Improved the feel of Khaleed's enhanced basic attack and skill 1, making it easier to hit targets. This will give Khaleed more presence in the early to mid game."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "Overall performance slightly increased, gameplay experience improved."
+  },
+  {
+   "patch": "1.5.38b",
+   "type": "ADJ",
+   "date": "Jan 4, 2021",
+   "summary": "We've slightly nerfed Khaleed in the early game but slightly improved his late-game performance."
+  },
+  {
+   "patch": "1.5.16b",
+   "type": "NERF",
+   "date": "Oct 11, 2020",
+   "summary": "Skill 1 Damage increase percentage"
+  },
+  {
+   "patch": "1.4.94",
+   "type": "NEW",
+   "date": "Jul 14, 2020",
+   "summary": "The new hero presale begins on July 31. Official launch on August 6th. Launch week 30% Diamonds OFF. Hero Feature: A swift and dauntless fighter who battles with the help of the Desert Power."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Sand Walk",
+   "desc": "Khaleed accumulates Desert Power while moving. After Desert Power is fully charged, Khaleed will slide on sand, increasing Movement Speed and enhancing his next Basic Attack. With the enhanced Basic Attack, Khaleed dashes to the target and raises a wave of surging sand, dealing damage to the target and enemies behind and leaving a pool of sand. Khaleed gains Movement Speed on the sand pool while his enemies are slowed on it."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Desert Tornado",
+   "desc": "Khaleed shoots sand knives, dealing damage to nearby enemies. Upon hitting the enemy, he leaps one time in the movement direction and casts this skill again for a maximum of 3 times."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Quicksand Guard",
+   "desc": "Khaleed protects himself with the power of quicksand restoring HP and Desert Power and reducing damage taken. Meanwhile, quicksand appears under his feet, slowing nearby enemies."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Raging Sandstorm",
+   "desc": "Khaleed summons a sandstorm and rushes toward a designated place, gaining Control Immunity, dealing damage to enemies on the path and constantly pushing them. Upon arriving at the destination, Khaleed shakes the ground, dealing great damage to enemies within the range and stunning them. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/khaleed",
+ "updated": "2026-12-19T00:25:19Z"
+}

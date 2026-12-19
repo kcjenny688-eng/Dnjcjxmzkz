@@ -1,0 +1,313 @@
+{
+ "slug": "julian",
+ "name": "Julian",
+ "title": "Scarlet Raven",
+ "roles": [
+  "Assassin",
+  "Fighter"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 49.47,
+ "pickRate": 0.68,
+ "banRate": 0.76,
+ "overview": "Julian is the hero you pick when your draft already has the crowd control and you want a jungler who turns a two-second window into three dead enemies. He is not a normal assassin. He is a combo-order puzzle wearing the jungle role tag, and he punishes every team that does not know which skill he still has ready.",
+ "glance": {
+  "durability": 60,
+  "offense": 60,
+  "control": 70,
+  "difficulty": 50
+ },
+ "image": {
+  "portrait": "images/heroes/julian.webp",
+  "banner": "images/banners/julian.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_5511ddc0ad2789b525f32ef572b017eb.png"
+ },
+ "build": {
+  "name": "Jungle Tempo",
+  "cost": 11620,
+  "items": [
+   {
+    "slug": "arcane-boots",
+    "name": "Arcane Boots",
+    "icon": "images/items/arcane-boots.webp"
+   },
+   {
+    "slug": "feather-of-heaven",
+    "name": "Feather of Heaven",
+    "icon": "images/items/feather-of-heaven.webp"
+   },
+   {
+    "slug": "windtalker",
+    "name": "Windtalker",
+    "icon": "images/items/windtalker.webp"
+   },
+   {
+    "slug": "concentrated-energy",
+    "name": "Concentrated Energy",
+    "icon": "images/items/concentrated-energy.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "swift",
+    "name": "Swift",
+    "icon": "images/talents/swift.webp"
+   },
+   {
+    "slug": "seasoned-hunter",
+    "name": "Seasoned Hunter",
+    "icon": "images/talents/seasoned-hunter.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "retribution",
+   "name": "Retribution",
+   "icon": "images/spells/retribution.webp"
+  },
+  "swaps": [
+   {
+    "item": "Winter Crown",
+    "over": "Holy Crystal",
+    "note": "Use when burst heroes can kill you before your skills come back. Frozen makes you untargetable and immune to damage for 2s (100s cooldown)."
+   },
+   {
+    "item": "Immortality",
+    "over": "Concentrated Energy",
+    "note": "Use in late objective fights where a revive (2.5s, 210s cooldown) is worth more than the Recharge bonus and 20% Hybrid Lifesteal."
+   },
+   {
+    "item": "Glowing Wand",
+    "over": "Holy Crystal",
+    "note": "Use when enemy shields or healing keep the first target alive. Lifebane cuts Shield and HP Regen effects on a target to 60% for 3s."
+   },
+   {
+    "item": "Tough Boots",
+    "over": "Arcane Boots",
+    "note": "Use against drafts with hard crowd control, such as Guinevere or Tigreal. Tough Boots reduce CC and Slow duration by 25%."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "guinevere",
+    "name": "Guinevere",
+    "delta": 1.9,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Guinevere's durability and kit give them a strong matchup advantage against Julian throughout the game."
+   },
+   {
+    "slug": "minsitthar",
+    "name": "Minsitthar",
+    "delta": 1.5,
+    "role": "Fighter",
+    "tier": "A",
+    "note": "Minsitthar's CC abilities disrupt Julian's aggressive playstyle, preventing clean dives and resets."
+   },
+   {
+    "slug": "lapu-lapu",
+    "name": "Lapu-Lapu",
+    "delta": 1.4,
+    "role": "Fighter",
+    "tier": "C",
+    "note": "Lapu-Lapu's durability and kit give them a strong matchup advantage against Julian throughout the game."
+   },
+   {
+    "slug": "beatrix",
+    "name": "Beatrix",
+    "delta": 1.4,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "tigreal",
+    "name": "Tigreal",
+    "delta": 1.4,
+    "role": "Tank",
+    "tier": "D",
+    "note": "Tigreal's crowd control can lock down Julian's mobility, shutting down engages before they start."
+   },
+   {
+    "slug": "faramis",
+    "name": "Faramis",
+    "delta": 3.5,
+    "role": "Support/Mage",
+    "tier": "C",
+    "note": "Julian can close the gap on Faramis and win fights at close range where mages are vulnerable."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.30a",
+   "type": "BUFF",
+   "date": "Nov 27, 2025",
+   "summary": "Partially reverted Julian's Jungle efficiency adjustments to help him gain momentum sooner."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "NERF",
+   "date": "Jun 18, 2025",
+   "summary": "We aim to balance creep-clearing speeds across all Junglers. Currently, Julian's creep-clearing speed is a bit too fast."
+  },
+  {
+   "patch": "1.9.64",
+   "type": "ADJ",
+   "date": "Mar 18, 2025",
+   "summary": "We noticed that the Rose Gold Meteor changes were overly beneficial for Julian, but we don't want to reduce his original strength. Meanwhile, we found that Julian's overall combat style is more like an Assassin, so we adjusted his role."
+  },
+  {
+   "patch": "1.9.20",
+   "type": "ADJ",
+   "date": "Sep 18, 2024",
+   "summary": "Slightly nerfed Julian's burst potential in early and mid game."
+  },
+  {
+   "patch": "1.8.78c",
+   "type": "ADJ",
+   "date": "May 27, 2024",
+   "summary": "Further increased Jungling Speed in the early game."
+  },
+  {
+   "patch": "1.8.78",
+   "type": "ADJ",
+   "date": "Apr 23, 2024",
+   "summary": "We want to speed up Julian's jungling and combat before Lv.3, while allowing him to be more flexible with his Basic Attacks between skills and reducing the damage of his enhanced Basic Attacks in the late game"
+  },
+  {
+   "patch": "1.8.30",
+   "type": "ADJ",
+   "date": "Nov 7, 2023",
+   "summary": "Slightly increased the cast range to make the Skills 2-3-1 combo easier to use."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Slightly reduced Julian's skill cooldown."
+  },
+  {
+   "patch": "1.7.58",
+   "type": "ADJ",
+   "date": "Feb 14, 2023",
+   "summary": "Julian has not seen much use lately, so we're upping his burst damage."
+  },
+  {
+   "patch": "1.7.20b",
+   "type": "ADJ",
+   "date": "Oct 24, 2022",
+   "summary": "Even after numerous nerfs, Julian still possessed an immense ability to snowball out of control. We have the following changes to remedy his overtuned burst potential."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "Julian was still rather durable in the early game despite the previous nerfs on him."
+  },
+  {
+   "patch": "1.7.08",
+   "type": "ADJ",
+   "date": "Aug 9, 2022",
+   "summary": "Julian's remained a force to be reckoned with early on. We're hitting his damage in the early to mid game to prevent him from easily snowballing and getting out of control."
+  },
+  {
+   "patch": "1.6.94b",
+   "type": "ADJ",
+   "date": "Jul 12, 2022",
+   "summary": "Julian's still overperforming in the early to mid game, so we're toning down his sustainability and the damage of his enhanced skills."
+  },
+  {
+   "patch": "1.6.94",
+   "type": "ADJ",
+   "date": "Jun 28, 2022",
+   "summary": "Left unfettered, Julian's arsenal of weapons has proved to be dreadfully lethal. We're nerfing his overall sustainability and base damage to allow opponents better room for counterplay."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "NEW",
+   "date": "May 23, 2022",
+   "summary": "A fighter/mage with a variety of skill combinations but no Ultimate. <p> With the arrival of the last member of the Forsaken Light quad, the gallery for the four heroes has also unlocked. A permanent avatar border is granted once you collect Yin, Melissa, Xavier, and Julian. </p>"
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Smith's Legacy",
+   "desc": "After casting two different skills, Julian enhances his third skill. He can upgrade each of his skills to Lv.5."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Scythe",
+   "desc": "Julian hurls a flying scythe in the target direction, dealing damage to enemies along the way and slowing them."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Scythe",
+   "desc": "Enhanced Scythe"
+  },
+  {
+   "label": "Skill 1",
+   "name": "Scythe",
+   "desc": "Julian hurls enhanced scythes in the target direction, dealing damage to enemies along the way and slowing them. Upon hitting a non-minion enemy, the scythes will continue to fly at a lower speed, dealing continuous damage to nearby enemies."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Sword",
+   "desc": "Julian summons a flying sword and dashes in the target direction, dealing damage to enemies along the way."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Sword",
+   "desc": "Enchanced Sword"
+  },
+  {
+   "label": "Skill 2",
+   "name": "Sword",
+   "desc": "Julian summons a large number of flying swords and dashes in the target direction, dealing damage to enemies along the way. Julian will briefly disappear and become invincible. After a short delay, he'll reappear at the farthest end."
+  },
+  {
+   "label": "Skill 3",
+   "name": "Chain",
+   "desc": "Julian casts chains at the target location, dealing damage to enemies hit after a short delay and immobilizing them."
+  },
+  {
+   "label": "Skill 3",
+   "name": "Chain",
+   "desc": "Enhanced Chain"
+  },
+  {
+   "label": "Skill 3",
+   "name": "Chain",
+   "desc": "Julian casts chains at the target location, dealing continuous damage to enemies in the area and slowing them. Enemies that are still in the area at the end of the skill duration will take extra damage and be knocked airborne. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/julian",
+ "updated": "2026-12-19T00:25:05Z"
+}

@@ -1,0 +1,262 @@
+{
+ "slug": "bruno",
+ "name": "Bruno",
+ "title": "The Protector",
+ "roles": [
+  "Marksman"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 54.91,
+ "pickRate": 0.91,
+ "banRate": 1.07,
+ "overview": "Bruno is a crit-stacking marksman who now wins fights before they start. The 2.2.16 rework turned Worldie into a long-range hook that drops its first target at the edge of his attack range. Pick him when your team can hold a line, and avoid him when the enemy out-ranges you.",
+ "glance": {
+  "durability": 20,
+  "offense": 60,
+  "control": 20,
+  "difficulty": 40
+ },
+ "image": {
+  "portrait": "images/heroes/bruno.webp",
+  "banner": "images/banners/bruno.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_2a733ac5b7d1f97093e82940af6f5008.png"
+ },
+ "build": {
+  "name": "Gold Lane Default",
+  "cost": 11160,
+  "items": [
+   {
+    "slug": "warrior-boots",
+    "name": "Warrior Boots",
+    "icon": "images/items/warrior-boots.webp"
+   },
+   {
+    "slug": "haass-claws",
+    "name": "Haas's Claws",
+    "icon": "images/items/haass-claws.webp"
+   },
+   {
+    "slug": "berserkers-fury",
+    "name": "Berserker's Fury",
+    "icon": "images/items/berserkers-fury.webp"
+   },
+   {
+    "slug": "malefic-gun",
+    "name": "Malefic Gun",
+    "icon": "images/items/malefic-gun.webp"
+   },
+   {
+    "slug": "windtalker",
+    "name": "Windtalker",
+    "icon": "images/items/windtalker.webp"
+   },
+   {
+    "slug": "rose-gold-meteor",
+    "name": "Rose Gold Meteor",
+    "icon": "images/items/rose-gold-meteor.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "marksman",
+   "name": "Emblem Marksman Emblem",
+   "icon": "images/emblems/marksman.webp"
+  },
+  "talents": [
+   {
+    "slug": "fatal",
+    "name": "Fatal",
+    "icon": "images/talents/fatal.webp"
+   },
+   {
+    "slug": "master-assassin",
+    "name": "Master Assassin",
+    "icon": "images/talents/master-assassin.webp"
+   },
+   {
+    "slug": "quantum-charge",
+    "name": "Quantum Charge",
+    "icon": "images/talents/quantum-charge.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Wind Of Nature",
+    "over": "Rose Gold Meteor",
+    "note": "Use against physical burst or dive, such as Saber or Lesley, that can reach you first. It blocks Physical Damage for 2s and does not block magic or True Damage."
+   },
+   {
+    "item": "Sea Halberd",
+    "over": "Rose Gold Meteor",
+    "note": "Use when enemy healing or shields erase your burst window. Sea Halberd cuts Shield and HP Regen effects on the target to 60% for 3s."
+   },
+   {
+    "item": "Great Dragon Spear",
+    "over": "Windtalker",
+    "note": "Use when you are ahead and want to chase after Worldie. Great Dragon Spear gives 30% Movement Speed for 7.5s after your ultimate, with a 15s cooldown."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 3.4,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Lolita's durability and kit give them a strong matchup advantage against Bruno throughout the game."
+   },
+   {
+    "slug": "lesley",
+    "name": "Lesley",
+    "delta": 3.2,
+    "role": "Marksman/Assassin",
+    "tier": "B",
+    "note": "Lesley's burst damage can eliminate Bruno before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "aamon",
+    "name": "Aamon",
+    "delta": 2.7,
+    "role": "Assassin",
+    "tier": "B",
+    "note": "Across Bruno's matchups, Bruno is weakest once matches pass 16 minutes. Take the game long with Aamon."
+   },
+   {
+    "slug": "odette",
+    "name": "Odette",
+    "delta": 2.5,
+    "role": "Mage",
+    "tier": "B",
+    "note": "Odette's burst damage can eliminate Bruno before they can deal sustained damage in team fights."
+   },
+   {
+    "slug": "saber",
+    "name": "Saber",
+    "delta": 2.5,
+    "role": "Assassin",
+    "tier": "A",
+    "note": null
+   },
+   {
+    "slug": "layla",
+    "name": "Layla",
+    "delta": 2.3,
+    "role": "Marksman",
+    "tier": "B",
+    "note": "Across Bruno's matchups, Bruno is weakest once matches pass 16 minutes. Take the game long with Layla."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.67",
+   "type": "BUFF",
+   "date": "Apr 22, 2026",
+   "summary": "Adjusted the hero to align with Marksman attributes and Mana Cost adjustments."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "BUFF",
+   "date": "Jun 18, 2025",
+   "summary": "Made it easier to stack Passive and optimized Mana Costs."
+  },
+  {
+   "patch": "1.9.42",
+   "type": "NERF",
+   "date": "Dec 18, 2024",
+   "summary": "As a Marksman with long-range mobility, Bruno's Attack Range significantly exceeds that of other Marksmen with dashing skills. We aim to tone down this advantage."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Bruno is too powerful with the revamped Crit equipment. We're slightly reducing his early and mid-game damage."
+  },
+  {
+   "patch": "1.7.20",
+   "type": "ADJ",
+   "date": "Sep 20, 2022",
+   "summary": "We've made Bruno somewhat easier to play and optimized how he catches the ball."
+  },
+  {
+   "patch": "1.6.84",
+   "type": "ADJ",
+   "date": "May 23, 2022",
+   "summary": "Bruno's laning performance is getting a slight assist with increased damage from his Powerball."
+  },
+  {
+   "patch": "1.6.26",
+   "type": "ADJ",
+   "date": "Oct 26, 2021",
+   "summary": "Bruno's able to infuse even more power into his Mecha Legs."
+  },
+  {
+   "patch": "1.6.18",
+   "type": "ADJ",
+   "date": "Sep 21, 2021",
+   "summary": "We're giving Bruno a boost in his Attack Range to hone his poking ability during the laning phase."
+  },
+  {
+   "patch": "1.5.38",
+   "type": "ADJ",
+   "date": "Dec 15, 2020",
+   "summary": "Through the previous patches the strength of most Marksmen in the early game has already been well-adjusted. However, because of their nerfed mid and late game capabilities, their performance has still been undesirable, including Bruno. Thus, we reverted the change we made to him."
+  },
+  {
+   "patch": "1.5.24",
+   "type": "ADJ",
+   "date": "Oct 25, 2020",
+   "summary": "Due to the changes in the latest patch, it is difficult for Bruno to take advantage by aggression. Thus, we've increased his early-game damage in order to help him regain his lane domination."
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.60",
+   "type": "ADJ",
+   "date": "Mar 18, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.50",
+   "type": "ADJ",
+   "date": "Feb 11, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.44",
+   "type": "ADJ",
+   "date": "Jan 14, 2020",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.20",
+   "type": "ADJ",
+   "date": "Oct 15, 2019",
+   "summary": "Skill 1 Note"
+  },
+  {
+   "patch": "1.4.06",
+   "type": "ADJ",
+   "date": "Aug 20, 2019",
+   "summary": "Available from August 20th to 26th (Server Time) with 30% Diamonds OFF."
+  }
+ ],
+ "skills": [],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/bruno",
+ "updated": "2026-12-19T00:23:54Z"
+}

@@ -1,0 +1,265 @@
+{
+ "slug": "luo-yi",
+ "name": "Luo Yi",
+ "title": "Yin-yang Geomancer",
+ "roles": [
+  "Mage"
+ ],
+ "lane": null,
+ "specialty": null,
+ "difficulty": null,
+ "tier": null,
+ "winRate": 46.61,
+ "pickRate": 0.14,
+ "banRate": 0.07,
+ "overview": "Luo Yi is a zone-control mage who wins by turning one caught target into two lost health bars. She is strongest when the draft gives her a front line to cast through and enemies who have to walk into choke points. She becomes a liability the moment the fight is all dashes and backline access.",
+ "glance": {
+  "durability": 20,
+  "offense": 100,
+  "control": 40,
+  "difficulty": 80
+ },
+ "image": {
+  "portrait": "images/heroes/luo-yi.webp",
+  "banner": "images/banners/luo-yi.webp",
+  "source": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_26e03fd72532d11c7b32911b95b8d559.png"
+ },
+ "build": {
+  "name": "Mid CDR Burn Control",
+  "cost": 12060,
+  "items": [
+   {
+    "slug": "magic-boots",
+    "name": "Magic Boots",
+    "icon": "images/items/magic-boots.webp"
+   },
+   {
+    "slug": "enchanted-talisman",
+    "name": "Enchanted Talisman",
+    "icon": "images/items/enchanted-talisman.webp"
+   },
+   {
+    "slug": "glowing-wand",
+    "name": "Glowing Wand",
+    "icon": "images/items/glowing-wand.webp"
+   },
+   {
+    "slug": "wishing-lantern",
+    "name": "Wishing Lantern",
+    "icon": "images/items/wishing-lantern.webp"
+   },
+   {
+    "slug": "divine-glaive",
+    "name": "Divine Glaive",
+    "icon": "images/items/divine-glaive.webp"
+   },
+   {
+    "slug": "holy-crystal",
+    "name": "Holy Crystal",
+    "icon": "images/items/holy-crystal.webp"
+   }
+  ],
+  "emblem": {
+   "slug": "mage",
+   "name": "Emblem Mage Emblem",
+   "icon": "images/emblems/mage.webp"
+  },
+  "talents": [
+   {
+    "slug": "inspire",
+    "name": "Inspire",
+    "icon": "images/talents/inspire.webp"
+   },
+   {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "icon": "images/talents/weapon-master.webp"
+   },
+   {
+    "slug": "lethal-ignition",
+    "name": "Lethal Ignition",
+    "icon": "images/talents/lethal-ignition.webp"
+   }
+  ],
+  "spell": {
+   "slug": "flicker",
+   "name": "Flicker",
+   "icon": "images/spells/flicker.webp"
+  },
+  "swaps": [
+   {
+    "item": "Winter Crown",
+    "over": "Divine Glaive",
+    "note": "Use when assassins keep reaching Luo Yi: Frozen makes her untargetable and immune to damage for 2s."
+   },
+   {
+    "item": "Blood Wings",
+    "over": "Wishing Lantern",
+    "note": "Use when enemy burst reaches Luo Yi early in fights and you need the Guard shield more than current-HP damage."
+   },
+   {
+    "item": "Arcane Boots",
+    "over": "Magic Boots",
+    "note": "Use when the enemy cannot chain crowd control onto Luo Yi and you want flat magic penetration and power more than cooldown and HP."
+   }
+  ]
+ },
+ "counters": {
+  "weak": [
+   {
+    "slug": "lolita",
+    "name": "Lolita",
+    "delta": 2.7,
+    "role": "Support/Tank",
+    "tier": "A",
+    "note": "Lolita's durability and kit give them a strong matchup advantage against Luo Yi throughout the game."
+   },
+   {
+    "slug": "joy",
+    "name": "Joy",
+    "delta": 2.4,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "beatrix",
+    "name": "Beatrix",
+    "delta": 2.3,
+    "role": "Marksman",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "helcurt",
+    "name": "Helcurt",
+    "delta": 2.3,
+    "role": "Assassin",
+    "tier": "C",
+    "note": null
+   },
+   {
+    "slug": "hanzo",
+    "name": "Hanzo",
+    "delta": 1.9,
+    "role": "Assassin",
+    "tier": "B",
+    "note": null
+   },
+   {
+    "slug": "novaria",
+    "name": "Novaria",
+    "delta": 1.8,
+    "role": "Mage",
+    "tier": "C",
+    "note": "Luo Yi performs well against these heroes. Consider picking Luo Yi when you see them on the enemy team."
+   }
+  ],
+  "strong": []
+ },
+ "patches": [
+  {
+   "patch": "2.1.61",
+   "type": "BUFF",
+   "date": "Mar 11, 2026",
+   "summary": "To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution and increased Skill 1 damage to improve wave clearing."
+  },
+  {
+   "patch": "1.9.90",
+   "type": "NERF",
+   "date": "Jun 18, 2025",
+   "summary": "Her Ultimate was too unexpected, so we want to give her enemies some warning."
+  },
+  {
+   "patch": "1.8.92",
+   "type": "ADJ",
+   "date": "Jun 19, 2024",
+   "summary": "Luo Yi's frequent use of her Ultimate makes it difficult for her opponents to predict her actions. Therefore, we have increased the cooldown on her Ultimate."
+  },
+  {
+   "patch": "1.8.20",
+   "type": "ADJ",
+   "date": "Sep 19, 2023",
+   "summary": "Luo Yi has learned new combat techniques from other Mages."
+  },
+  {
+   "patch": "1.7.32",
+   "type": "ADJ",
+   "date": "Nov 7, 2022",
+   "summary": "We hope the following change will improve Luo Yi's strategic significance."
+  },
+  {
+   "patch": "1.6.94",
+   "type": "ADJ",
+   "date": "Jun 28, 2022",
+   "summary": "Luo Yi's bending time to her will in this patch with an Ultimate cooldown reduction that will have her blitzing all over the map in no time!"
+  },
+  {
+   "patch": "1.5.96",
+   "type": "ADJ",
+   "date": "Jul 19, 2021",
+   "summary": "We slightly reduced Luo Yi's burst ability in the early game, but increased the functionality of her Ultimate in the early game and her burst ability in the late game."
+  },
+  {
+   "patch": "1.5.38b",
+   "type": "ADJ",
+   "date": "Jan 4, 2021",
+   "summary": "The damage of Luo Yi's Passive was relatively too high to deal with in the early game. so we made an adjustment to its damage in the early and late game."
+  },
+  {
+   "patch": "1.5.32",
+   "type": "ADJ",
+   "date": "Nov 24, 2020",
+   "summary": "We've optimized the hit rate and cooldown of her skills to offset her disadvantages during solo laning in early stages. Her damage has been slightly decreased to counterbalance the effect of the above changes."
+  },
+  {
+   "patch": "1.5.24",
+   "type": "ADJ",
+   "date": "Oct 25, 2020",
+   "summary": "We've buffed her core ability as a Mage."
+  },
+  {
+   "patch": "1.5.08",
+   "type": "ADJ",
+   "date": "Aug 25, 2020",
+   "summary": "Luo Yi is somehow overpowered in this patch. We have slightly reduced her damage and control ability. We hope other Mages can be used more frequently while she is still active in the matches."
+  },
+  {
+   "patch": "1.4.86",
+   "type": "ADJ",
+   "date": "Jun 16, 2020",
+   "summary": "Passive Note"
+  },
+  {
+   "patch": "1.4.76",
+   "type": "NEW",
+   "date": "May 12, 2020",
+   "summary": "Log in on May 16 and claim Luo Yi for free. A Mage who roams between the binary of Yin and Yang, excels at dealing damage and inflicting CC effects from distance."
+  }
+ ],
+ "skills": [
+  {
+   "label": "Passive",
+   "name": "Duality",
+   "desc": "Luo Yi's skills create marks of \"Yin\" and \"Yang\" on the battlefield. Yin-Yang Reaction happens whenever two bearers of opposite marks come close to each other, dragging them towards each other, causing Magic Damage and stun. Luo Yi gains a stack of Dispersion in the meantime. Each time Luo Yi applies a new mark to a mark bearer, she also gains shield and Movement Speed."
+  },
+  {
+   "label": "Skill 1",
+   "name": "Dispersion",
+   "desc": "Luo Yi casts the energy of \"Yang/Yin in a designated direction, dispersing upon the first target hit and dealing damage to the target and enemies behind in a fan-shaped area, applying Mark of \"Yang\"/\"Yin\" to enemy Heroes hit. This skill have multiple charges. Luo Yi Shifts the state of this skilt upon skill cast."
+  },
+  {
+   "label": "Skill 2",
+   "name": "Rotation",
+   "desc": "Luo Yi summons \"Fire of Yang\"/\"Aqua of Yin in a designated area, dealing continuous damage to enemies in the area and slowing them, causing continuous Yin-Yang Reaction with nearby heroes. Llio Yi shifts the state of this skill upon skill cast."
+  },
+  {
+   "label": "Ultimate",
+   "name": "Diversion",
+   "desc": "Luo Yi creates a teleport circle around herself and sends allied heroes to another location on the battlefield after a short channeling. Full patch notesSource"
+  }
+ ],
+ "skillsNote": "Skill text launch patch ke hisaab se hai; numbers badal chuke ho sakte hain.",
+ "source": "https://mlbbhub.com/heroes/luo-yi",
+ "updated": "2026-12-19T00:25:41Z"
+}
